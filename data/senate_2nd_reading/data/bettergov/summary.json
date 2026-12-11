@@ -1,0 +1,3781 @@
+{
+ "key": "dpwh",
+ "label": "DPWH projects",
+ "agency": "Department of Public Works and Highways",
+ "built_at": "2026-12-09T12:03:15Z",
+ "house_php": 587075661000,
+ "senate_php": 563000064790,
+ "change_php": -24075596210,
+ "nep_php": 572924074000,
+ "status": {
+  "cut": {
+   "count": 3540,
+   "nep_php": 28269613750,
+   "house_php": 107213886750,
+   "senate_php": 0
+  },
+  "reduced": {
+   "count": 4,
+   "nep_php": 12814382000,
+   "house_php": 7339382000,
+   "senate_php": 4824382000
+  },
+  "raised": {
+   "count": 23,
+   "nep_php": 105285807000,
+   "house_php": 38015735000,
+   "senate_php": 66730573000
+  },
+  "added": {
+   "count": 1066,
+   "nep_php": 0,
+   "house_php": 0,
+   "senate_php": 51508452540
+  },
+  "restored": {
+   "count": 23,
+   "nep_php": 5700000000,
+   "house_php": 0,
+   "senate_php": 5430000000
+  },
+  "renamed": {
+   "count": 5288,
+   "nep_php": 134375637250,
+   "house_php": 133710452250,
+   "senate_php": 133710452250
+  },
+  "unchanged": {
+   "count": 38,
+   "nep_php": 866500000,
+   "house_php": 873899000,
+   "senate_php": 873899000
+  },
+  "untouched": {
+   "count": 7379,
+   "nep_php": 215641905000,
+   "house_php": 299922306000,
+   "senate_php": 299922306000
+  },
+  "nep_only": {
+   "count": 1318,
+   "nep_php": 69970229000,
+   "house_php": 0,
+   "senate_php": 0
+  }
+ },
+ "regions": [
+  {
+   "label": "NCR",
+   "nep_php": 159059713000,
+   "house_php": 93011497000,
+   "senate_php": 115652598057,
+   "count": 1140,
+   "changed": 262
+  },
+  {
+   "label": "Region IV-A",
+   "nep_php": 51962504000,
+   "house_php": 64941503000,
+   "senate_php": 49700763000,
+   "count": 2331,
+   "changed": 807
+  },
+  {
+   "label": "Region III",
+   "nep_php": 42650551000,
+   "house_php": 56601770000,
+   "senate_php": 56244417250,
+   "count": 2148,
+   "changed": 299
+  },
+  {
+   "label": "Region X",
+   "nep_php": 42532381000,
+   "house_php": 47427169000,
+   "senate_php": 54260967000,
+   "count": 1482,
+   "changed": 446
+  },
+  {
+   "label": "Region V",
+   "nep_php": 33775677000,
+   "house_php": 43265576000,
+   "senate_php": 43910887354,
+   "count": 1154,
+   "changed": 280
+  },
+  {
+   "label": "Region I",
+   "nep_php": 24938582000,
+   "house_php": 37022074000,
+   "senate_php": 26512137129,
+   "count": 1464,
+   "changed": 653
+  },
+  {
+   "label": "Region II",
+   "nep_php": 24410793000,
+   "house_php": 33113827000,
+   "senate_php": 30601128000,
+   "count": 1417,
+   "changed": 248
+  },
+  {
+   "label": "Region VIII",
+   "nep_php": 27117994000,
+   "house_php": 30235339000,
+   "senate_php": 29786736000,
+   "count": 888,
+   "changed": 87
+  },
+  {
+   "label": "Region IX",
+   "nep_php": 19553593000,
+   "house_php": 22353877000,
+   "senate_php": 19056325000,
+   "count": 660,
+   "changed": 104
+  },
+  {
+   "label": "Region VII",
+   "nep_php": 17724460000,
+   "house_php": 20373258000,
+   "senate_php": 16330787000,
+   "count": 881,
+   "changed": 369
+  },
+  {
+   "label": "Region XII",
+   "nep_php": 18201245000,
+   "house_php": 20103830000,
+   "senate_php": 18260070000,
+   "count": 900,
+   "changed": 146
+  },
+  {
+   "label": "Region XIII",
+   "nep_php": 20745712000,
+   "house_php": 19630712000,
+   "senate_php": 20864264000,
+   "count": 536,
+   "changed": 176
+  },
+  {
+   "label": "Region VI",
+   "nep_php": 16331984000,
+   "house_php": 19603284000,
+   "senate_php": 13146601000,
+   "count": 916,
+   "changed": 303
+  },
+  {
+   "label": "NIR",
+   "nep_php": 17719399000,
+   "house_php": 19365299000,
+   "senate_php": 17981173000,
+   "count": 782,
+   "changed": 71
+  },
+  {
+   "label": "CAR",
+   "nep_php": 14983446000,
+   "house_php": 19080301000,
+   "senate_php": 17221841000,
+   "count": 684,
+   "changed": 98
+  },
+  {
+   "label": "Region XI",
+   "nep_php": 16548010000,
+   "house_php": 18777815000,
+   "senate_php": 17331540000,
+   "count": 609,
+   "changed": 128
+  },
+  {
+   "label": "MIMAROPA",
+   "nep_php": 17941630000,
+   "house_php": 18442130000,
+   "senate_php": 16099430000,
+   "count": 669,
+   "changed": 162
+  },
+  {
+   "label": "Nationwide",
+   "nep_php": 6726400000,
+   "house_php": 3726400000,
+   "senate_php": 38400000,
+   "count": 18,
+   "changed": 17
+  }
+ ],
+ "programs": [
+  {
+   "label": "Convergence and Special Support Program",
+   "nep_php": 155483648000,
+   "house_php": 231448287000,
+   "senate_php": 177205013250,
+   "count": 11824,
+   "changed": 2726
+  },
+  {
+   "label": "Network Development Program",
+   "nep_php": 173587644000,
+   "house_php": 122008853000,
+   "senate_php": 128570624000,
+   "count": 1201,
+   "changed": 180
+  },
+  {
+   "label": "Flood Management Program",
+   "nep_php": 102775431000,
+   "house_php": 96109265000,
+   "senate_php": 81559865000,
+   "count": 1737,
+   "changed": 314
+  },
+  {
+   "label": "Asset Preservation Program",
+   "nep_php": 76500584000,
+   "house_php": 82552591000,
+   "senate_php": 71775796000,
+   "count": 1677,
+   "changed": 203
+  },
+  {
+   "label": "Not recorded",
+   "nep_php": 5700000000,
+   "house_php": 0,
+   "senate_php": 56938452540,
+   "count": 1089,
+   "changed": 1089
+  },
+  {
+   "label": "Bridge Program",
+   "nep_php": 44410122000,
+   "house_php": 40897752000,
+   "senate_php": 39711597000,
+   "count": 921,
+   "changed": 65
+  },
+  {
+   "label": "Local Program",
+   "nep_php": 14283675000,
+   "house_php": 13875943000,
+   "senate_php": 7055747000,
+   "count": 229,
+   "changed": 79
+  },
+  {
+   "label": "National Building Program",
+   "nep_php": 182970000,
+   "house_php": 182970000,
+   "senate_php": 182970000,
+   "count": 1,
+   "changed": 0
+  }
+ ],
+ "offices": [
+  {
+   "label": "Central Office",
+   "nep_php": 448495965000,
+   "house_php": 410825229000,
+   "senate_php": 410380251540,
+   "count": 4303,
+   "changed": 980
+  },
+  {
+   "label": "Ilocos Norte 1st District Engineering Office",
+   "nep_php": 369432000,
+   "house_php": 4744932000,
+   "senate_php": 1041932000,
+   "count": 436,
+   "changed": 344
+  },
+  {
+   "label": "Nueva Ecija 1st District Engineering Office",
+   "nep_php": 2710413000,
+   "house_php": 3856983000,
+   "senate_php": 3588502250,
+   "count": 370,
+   "changed": 36
+  },
+  {
+   "label": "Bulacan 2nd District Engineering Office",
+   "nep_php": 3415490000,
+   "house_php": 3465490000,
+   "senate_php": 3703836000,
+   "count": 199,
+   "changed": 11
+  },
+  {
+   "label": "Metro Manila 3rd District Engineering Office",
+   "nep_php": 2858396000,
+   "house_php": 3086996000,
+   "senate_php": 3541996000,
+   "count": 237,
+   "changed": 30
+  },
+  {
+   "label": "Isabela 4th District Engineering Office",
+   "nep_php": 1542110000,
+   "house_php": 3066427000,
+   "senate_php": 1883027000,
+   "count": 266,
+   "changed": 66
+  },
+  {
+   "label": "Batangas 2nd District Engineering Office",
+   "nep_php": 2117929000,
+   "house_php": 2903491000,
+   "senate_php": 1604019000,
+   "count": 254,
+   "changed": 113
+  },
+  {
+   "label": "Bulacan 1st District Engineering Office",
+   "nep_php": 2322080000,
+   "house_php": 2632080000,
+   "senate_php": 2566080000,
+   "count": 160,
+   "changed": 23
+  },
+  {
+   "label": "Cavite 1st District Engineering Office",
+   "nep_php": 1747207000,
+   "house_php": 2593207000,
+   "senate_php": 1732002000,
+   "count": 240,
+   "changed": 124
+  },
+  {
+   "label": "Isabela 3rd District Engineering Office",
+   "nep_php": 1494251000,
+   "house_php": 2487561000,
+   "senate_php": 2171558000,
+   "count": 186,
+   "changed": 35
+  },
+  {
+   "label": "Isabela 1st District Engineering Office",
+   "nep_php": 1287225000,
+   "house_php": 2362740000,
+   "senate_php": 1700605000,
+   "count": 130,
+   "changed": 32
+  },
+  {
+   "label": "Davao de Oro 1st District Engineering Office",
+   "nep_php": 621160000,
+   "house_php": 2303900000,
+   "senate_php": 1808900000,
+   "count": 147,
+   "changed": 36
+  },
+  {
+   "label": "South Cotabato 2nd District Engineering Office",
+   "nep_php": 457770000,
+   "house_php": 2039270000,
+   "senate_php": 1340270000,
+   "count": 292,
+   "changed": 69
+  },
+  {
+   "label": "Batangas 4th District Engineering Office",
+   "nep_php": 1368839000,
+   "house_php": 1990044000,
+   "senate_php": 1431363000,
+   "count": 201,
+   "changed": 84
+  },
+  {
+   "label": "Batangas 3rd District Engineering Office",
+   "nep_php": 951921000,
+   "house_php": 1864651000,
+   "senate_php": 1164687000,
+   "count": 193,
+   "changed": 93
+  },
+  {
+   "label": "Misamis Occidental 2nd District Engineering Office",
+   "nep_php": 170180000,
+   "house_php": 1815180000,
+   "senate_php": 1587180000,
+   "count": 99,
+   "changed": 31
+  },
+  {
+   "label": "Laguna 2nd District Engineering Office",
+   "nep_php": 1367158000,
+   "house_php": 1764658000,
+   "senate_php": 1451158000,
+   "count": 107,
+   "changed": 15
+  },
+  {
+   "label": "Isabela 2nd District Engineering Office",
+   "nep_php": 1396720000,
+   "house_php": 1758350000,
+   "senate_php": 2213350000,
+   "count": 138,
+   "changed": 19
+  },
+  {
+   "label": "Rizal 1st District Engineering Office",
+   "nep_php": 1758844000,
+   "house_php": 1736844000,
+   "senate_php": 1713844000,
+   "count": 91,
+   "changed": 4
+  },
+  {
+   "label": "Metro Manila 1st District Engineering Office",
+   "nep_php": 1078537000,
+   "house_php": 1656113000,
+   "senate_php": 1669990000,
+   "count": 105,
+   "changed": 40
+  },
+  {
+   "label": "Quezon City 1st District Engineering Office",
+   "nep_php": 1278119000,
+   "house_php": 1643619000,
+   "senate_php": 1202119000,
+   "count": 72,
+   "changed": 19
+  },
+  {
+   "label": "Bohol 1st District Engineering Office",
+   "nep_php": 302697000,
+   "house_php": 1640625000,
+   "senate_php": 354200000,
+   "count": 131,
+   "changed": 115
+  },
+  {
+   "label": "Pampanga 1st District Engineering Office",
+   "nep_php": 768269000,
+   "house_php": 1581620000,
+   "senate_php": 1231356000,
+   "count": 161,
+   "changed": 35
+  },
+  {
+   "label": "Zambales 1st District Engineering Office",
+   "nep_php": 497700000,
+   "house_php": 1506400000,
+   "senate_php": 739700000,
+   "count": 84,
+   "changed": 46
+  },
+  {
+   "label": "Butuan City District Engineering Office",
+   "nep_php": 1034603000,
+   "house_php": 1498603000,
+   "senate_php": 812529000,
+   "count": 102,
+   "changed": 51
+  },
+  {
+   "label": "Zambales 2nd District Engineering Office",
+   "nep_php": 1520806000,
+   "house_php": 1488976000,
+   "senate_php": 1100212000,
+   "count": 114,
+   "changed": 10
+  },
+  {
+   "label": "Pangasinan 3rd District Engineering Office",
+   "nep_php": 921200000,
+   "house_php": 1483700000,
+   "senate_php": 915200000,
+   "count": 206,
+   "changed": 83
+  },
+  {
+   "label": "La Union 1st District Engineering Office",
+   "nep_php": 626011000,
+   "house_php": 1477811000,
+   "senate_php": 789011000,
+   "count": 83,
+   "changed": 40
+  },
+  {
+   "label": "Quezon 4th District Engineering Office",
+   "nep_php": 870399000,
+   "house_php": 1465516000,
+   "senate_php": 1377944000,
+   "count": 120,
+   "changed": 43
+  },
+  {
+   "label": "Cavite 2nd District Engineering Office",
+   "nep_php": 1381530000,
+   "house_php": 1406530000,
+   "senate_php": 1544718000,
+   "count": 90,
+   "changed": 18
+  },
+  {
+   "label": "Pangasinan 2nd District Engineering Office",
+   "nep_php": 935200000,
+   "house_php": 1381115000,
+   "senate_php": 874615000,
+   "count": 162,
+   "changed": 49
+  },
+  {
+   "label": "North Manila District Engineering Office",
+   "nep_php": 992400000,
+   "house_php": 1370800000,
+   "senate_php": 1140900000,
+   "count": 90,
+   "changed": 13
+  },
+  {
+   "label": "Iloilo 1st District Engineering Office",
+   "nep_php": 701193000,
+   "house_php": 1370736000,
+   "senate_php": 490422000,
+   "count": 94,
+   "changed": 42
+  },
+  {
+   "label": "Tarlac District Engineering Office",
+   "nep_php": 887118000,
+   "house_php": 1370118000,
+   "senate_php": 1583118000,
+   "count": 113,
+   "changed": 20
+  },
+  {
+   "label": "Eastern Samar District Engineering Office",
+   "nep_php": 622400000,
+   "house_php": 1354230000,
+   "senate_php": 1329730000,
+   "count": 99,
+   "changed": 22
+  },
+  {
+   "label": "Laguna 3rd District Engineering Office",
+   "nep_php": 1046829000,
+   "house_php": 1342829000,
+   "senate_php": 1225829000,
+   "count": 98,
+   "changed": 14
+  },
+  {
+   "label": "Masbate 3rd District Engineering Office",
+   "nep_php": 1340526000,
+   "house_php": 1332651000,
+   "senate_php": 1037651000,
+   "count": 71,
+   "changed": 22
+  },
+  {
+   "label": "La Union 2nd District Engineering Office",
+   "nep_php": 1018466000,
+   "house_php": 1325366000,
+   "senate_php": 1218516000,
+   "count": 97,
+   "changed": 8
+  },
+  {
+   "label": "Cebu 6th District Engineering Office",
+   "nep_php": 1485122000,
+   "house_php": 1322122000,
+   "senate_php": 893623000,
+   "count": 80,
+   "changed": 19
+  },
+  {
+   "label": "Las Piñas Muntinlupa District Engineering Office",
+   "nep_php": 1124050000,
+   "house_php": 1269050000,
+   "senate_php": 1200460000,
+   "count": 72,
+   "changed": 10
+  },
+  {
+   "label": "Camarines Sur 3rd District Engineering Office",
+   "nep_php": 462724000,
+   "house_php": 1260700000,
+   "senate_php": 970200000,
+   "count": 73,
+   "changed": 20
+  },
+  {
+   "label": "Sultan Kudarat 2nd District Engineering Office",
+   "nep_php": 892068000,
+   "house_php": 1253732000,
+   "senate_php": 1236679000,
+   "count": 115,
+   "changed": 8
+  },
+  {
+   "label": "Camiguin District Engineering Office",
+   "nep_php": 1155046000,
+   "house_php": 1253046000,
+   "senate_php": 1327046000,
+   "count": 68,
+   "changed": 5
+  },
+  {
+   "label": "Zamboanga del Sur 2nd District Engineering Office",
+   "nep_php": 912520000,
+   "house_php": 1211520000,
+   "senate_php": 1141520000,
+   "count": 54,
+   "changed": 4
+  },
+  {
+   "label": "Bacolod City District Engineering Office",
+   "nep_php": 889425000,
+   "house_php": 1170418000,
+   "senate_php": 986418000,
+   "count": 105,
+   "changed": 16
+  },
+  {
+   "label": "Palawan 3rd District Engineering Office",
+   "nep_php": 798172000,
+   "house_php": 1162672000,
+   "senate_php": 571172000,
+   "count": 85,
+   "changed": 44
+  },
+  {
+   "label": "Negros Occidental 1st District Engineering Office",
+   "nep_php": 748251000,
+   "house_php": 1142694000,
+   "senate_php": 1181694000,
+   "count": 109,
+   "changed": 6
+  },
+  {
+   "label": "Quezon 1st District Engineering Office",
+   "nep_php": 708201000,
+   "house_php": 1137682000,
+   "senate_php": 1121991000,
+   "count": 157,
+   "changed": 33
+  },
+  {
+   "label": "Davao del Norte District Engineering Office",
+   "nep_php": 559200000,
+   "house_php": 1130200000,
+   "senate_php": 982200000,
+   "count": 50,
+   "changed": 8
+  },
+  {
+   "label": "Negros Occidental 3rd District Engineering Office",
+   "nep_php": 869831000,
+   "house_php": 1123288000,
+   "senate_php": 1113288000,
+   "count": 77,
+   "changed": 5
+  },
+  {
+   "label": "Malabon Navotas District Engineering Office",
+   "nep_php": 777323000,
+   "house_php": 1115343000,
+   "senate_php": 1017343000,
+   "count": 39,
+   "changed": 4
+  },
+  {
+   "label": "Cebu City District Engineering Office",
+   "nep_php": 966400000,
+   "house_php": 1073400000,
+   "senate_php": 748400000,
+   "count": 67,
+   "changed": 13
+  },
+  {
+   "label": "Pampanga 2nd District Engineering Office",
+   "nep_php": 500683000,
+   "house_php": 1054683000,
+   "senate_php": 1435183000,
+   "count": 103,
+   "changed": 21
+  },
+  {
+   "label": "Leyte 3rd District Engineering Office",
+   "nep_php": 641690000,
+   "house_php": 1051690000,
+   "senate_php": 896690000,
+   "count": 63,
+   "changed": 11
+  },
+  {
+   "label": "Zamboanga del Norte 4th District Engineering Office",
+   "nep_php": 1224964000,
+   "house_php": 1046788000,
+   "senate_php": 1046788000,
+   "count": 47,
+   "changed": 0
+  },
+  {
+   "label": "Iloilo 2nd District Engineering Office",
+   "nep_php": 486535000,
+   "house_php": 1036052000,
+   "senate_php": 810892000,
+   "count": 77,
+   "changed": 27
+  },
+  {
+   "label": "Aklan District Engineering Office",
+   "nep_php": 892807000,
+   "house_php": 1024400000,
+   "senate_php": 1040450000,
+   "count": 161,
+   "changed": 67
+  },
+  {
+   "label": "Mindoro Oriental District Engineering Office",
+   "nep_php": 907997000,
+   "house_php": 1022997000,
+   "senate_php": 817997000,
+   "count": 136,
+   "changed": 41
+  },
+  {
+   "label": "Metro Manila 2nd District Engineering Office",
+   "nep_php": 924600000,
+   "house_php": 1004600000,
+   "senate_php": 1163600000,
+   "count": 56,
+   "changed": 10
+  },
+  {
+   "label": "Davao del Norte 2nd District Engineering Office",
+   "nep_php": 836804000,
+   "house_php": 997804000,
+   "senate_php": 829804000,
+   "count": 88,
+   "changed": 12
+  },
+  {
+   "label": "Pangasinan 4th District Engineering Office",
+   "nep_php": 625600000,
+   "house_php": 997748000,
+   "senate_php": 636600000,
+   "count": 85,
+   "changed": 35
+  },
+  {
+   "label": "Zamboanga del Sur 1st District Engineering Office",
+   "nep_php": 739585000,
+   "house_php": 989585000,
+   "senate_php": 774585000,
+   "count": 47,
+   "changed": 10
+  },
+  {
+   "label": "Cagayan 1st District Engineering Office",
+   "nep_php": 895400000,
+   "house_php": 960400000,
+   "senate_php": 1265400000,
+   "count": 155,
+   "changed": 26
+  },
+  {
+   "label": "Pampanga 3rd District Engineering Office",
+   "nep_php": 776293000,
+   "house_php": 959745000,
+   "senate_php": 924745000,
+   "count": 90,
+   "changed": 2
+  },
+  {
+   "label": "Zamboanga Sibugay 1st District Engineering Office",
+   "nep_php": 635587000,
+   "house_php": 959645000,
+   "senate_php": 878845000,
+   "count": 71,
+   "changed": 11
+  },
+  {
+   "label": "Mindoro Occidental District Engineering Office",
+   "nep_php": 926662000,
+   "house_php": 957662000,
+   "senate_php": 811462000,
+   "count": 87,
+   "changed": 21
+  },
+  {
+   "label": "Lanao del Norte 2nd District Engineering Office",
+   "nep_php": 981762000,
+   "house_php": 954627000,
+   "senate_php": 773627000,
+   "count": 115,
+   "changed": 25
+  },
+  {
+   "label": "Cotabato 3rd District Engineering Office",
+   "nep_php": 789088000,
+   "house_php": 910088000,
+   "senate_php": 865088000,
+   "count": 74,
+   "changed": 4
+  },
+  {
+   "label": "Northern Samar 2nd District Engineering Office",
+   "nep_php": 728196000,
+   "house_php": 908196000,
+   "senate_php": 890196000,
+   "count": 49,
+   "changed": 3
+  },
+  {
+   "label": "Dinagat Islands District Engineering Office",
+   "nep_php": 628929000,
+   "house_php": 898644000,
+   "senate_php": 284744000,
+   "count": 86,
+   "changed": 59
+  },
+  {
+   "label": "Bataan 3rd District Engineering Office",
+   "nep_php": 873532000,
+   "house_php": 898532000,
+   "senate_php": 898532000,
+   "count": 81,
+   "changed": 0
+  },
+  {
+   "label": "Albay 1st District Engineering Office",
+   "nep_php": 514428000,
+   "house_php": 892428000,
+   "senate_php": 610150000,
+   "count": 39,
+   "changed": 10
+  },
+  {
+   "label": "Davao del Sur District Engineering Office",
+   "nep_php": 989700000,
+   "house_php": 891700000,
+   "senate_php": 822700000,
+   "count": 86,
+   "changed": 10
+  },
+  {
+   "label": "Siquijor District Engineering Office",
+   "nep_php": 710400000,
+   "house_php": 888934000,
+   "senate_php": 815934000,
+   "count": 67,
+   "changed": 7
+  },
+  {
+   "label": "Leyte 4th District Engineering Office",
+   "nep_php": 667565000,
+   "house_php": 887565000,
+   "senate_php": 887565000,
+   "count": 37,
+   "changed": 0
+  },
+  {
+   "label": "Apayao 2nd District Engineering Office",
+   "nep_php": 776210000,
+   "house_php": 886210000,
+   "senate_php": 876210000,
+   "count": 45,
+   "changed": 2
+  },
+  {
+   "label": "Misamis Oriental 2nd District Engineering Office",
+   "nep_php": 488355000,
+   "house_php": 884705000,
+   "senate_php": 939705000,
+   "count": 77,
+   "changed": 9
+  },
+  {
+   "label": "Biliran District Engineering Office",
+   "nep_php": 743700000,
+   "house_php": 883400000,
+   "senate_php": 923400000,
+   "count": 65,
+   "changed": 4
+  },
+  {
+   "label": "Surigao del Sur 1st District Engineering Office",
+   "nep_php": 639560000,
+   "house_php": 869060000,
+   "senate_php": 569560000,
+   "count": 42,
+   "changed": 15
+  },
+  {
+   "label": "Quezon 2nd District Engineering Office",
+   "nep_php": 444800000,
+   "house_php": 859700000,
+   "senate_php": 776628000,
+   "count": 71,
+   "changed": 9
+  },
+  {
+   "label": "Pangasinan 1st District Engineering Office",
+   "nep_php": 317200000,
+   "house_php": 859200000,
+   "senate_php": 579200000,
+   "count": 95,
+   "changed": 33
+  },
+  {
+   "label": "Cavite 3rd District Engineering Office",
+   "nep_php": 809887000,
+   "house_php": 857587000,
+   "senate_php": 572857000,
+   "count": 84,
+   "changed": 30
+  },
+  {
+   "label": "Abra District Engineering Office",
+   "nep_php": 689484000,
+   "house_php": 839484000,
+   "senate_php": 739484000,
+   "count": 25,
+   "changed": 2
+  },
+  {
+   "label": "Cotabato 2nd District Engineering Office",
+   "nep_php": 832712000,
+   "house_php": 831712000,
+   "senate_php": 861712000,
+   "count": 62,
+   "changed": 3
+  },
+  {
+   "label": "Misamis Oriental 1st District Engineering Office",
+   "nep_php": 514046000,
+   "house_php": 830028000,
+   "senate_php": 839928000,
+   "count": 67,
+   "changed": 2
+  },
+  {
+   "label": "Cagayan de Oro City 2nd District Engineering Office",
+   "nep_php": 735086000,
+   "house_php": 829086000,
+   "senate_php": 699086000,
+   "count": 118,
+   "changed": 24
+  },
+  {
+   "label": "Cebu 2nd District Engineering Office",
+   "nep_php": 769080000,
+   "house_php": 827080000,
+   "senate_php": 779580000,
+   "count": 87,
+   "changed": 6
+  },
+  {
+   "label": "Capiz 1st District Engineering Office",
+   "nep_php": 536891000,
+   "house_php": 823891000,
+   "senate_php": 567350000,
+   "count": 66,
+   "changed": 28
+  },
+  {
+   "label": "Catanduanes District Engineering Office",
+   "nep_php": 519980000,
+   "house_php": 812480000,
+   "senate_php": 789200000,
+   "count": 88,
+   "changed": 7
+  },
+  {
+   "label": "Iloilo 6th District Engineering Office",
+   "nep_php": 400200000,
+   "house_php": 812200000,
+   "senate_php": 767200000,
+   "count": 60,
+   "changed": 4
+  },
+  {
+   "label": "Camarines Sur 4th District Engineering Office",
+   "nep_php": 495700000,
+   "house_php": 808200000,
+   "senate_php": 428700000,
+   "count": 73,
+   "changed": 24
+  },
+  {
+   "label": "South Manila District Engineering Office",
+   "nep_php": 749222000,
+   "house_php": 802222000,
+   "senate_php": 755222000,
+   "count": 40,
+   "changed": 3
+  },
+  {
+   "label": "Bukidnon 1st District Engineering Office",
+   "nep_php": 440600000,
+   "house_php": 800600000,
+   "senate_php": 835600000,
+   "count": 42,
+   "changed": 11
+  },
+  {
+   "label": "Cebu 7th District Engineering Office",
+   "nep_php": 747945000,
+   "house_php": 790945000,
+   "senate_php": 985227000,
+   "count": 95,
+   "changed": 40
+  },
+  {
+   "label": "Sorsogon 2nd District Engineering Office",
+   "nep_php": 371196000,
+   "house_php": 789656000,
+   "senate_php": 635196000,
+   "count": 62,
+   "changed": 11
+  },
+  {
+   "label": "Mountain Province 1st District Engineering Office",
+   "nep_php": 646820000,
+   "house_php": 785820000,
+   "senate_php": 795820000,
+   "count": 114,
+   "changed": 9
+  },
+  {
+   "label": "Negros Oriental 3rd District Engineering Office",
+   "nep_php": 569654000,
+   "house_php": 784654000,
+   "senate_php": 774654000,
+   "count": 47,
+   "changed": 1
+  },
+  {
+   "label": "Cagayan 3rd District Engineering Office",
+   "nep_php": 468155000,
+   "house_php": 775836000,
+   "senate_php": 793036000,
+   "count": 86,
+   "changed": 8
+  },
+  {
+   "label": "Lower Kalinga District Engineering Office",
+   "nep_php": 677733000,
+   "house_php": 774733000,
+   "senate_php": 627733000,
+   "count": 54,
+   "changed": 16
+  },
+  {
+   "label": "Iloilo 3rd District Engineering Office",
+   "nep_php": 313950000,
+   "house_php": 771912000,
+   "senate_php": 693128000,
+   "count": 95,
+   "changed": 9
+  },
+  {
+   "label": "Ilocos Norte 2nd District Engineering Office",
+   "nep_php": 596200000,
+   "house_php": 771200000,
+   "senate_php": 823200000,
+   "count": 55,
+   "changed": 6
+  },
+  {
+   "label": "Quezon 3rd District Engineering Office",
+   "nep_php": 574200000,
+   "house_php": 767700000,
+   "senate_php": 847700000,
+   "count": 64,
+   "changed": 8
+  },
+  {
+   "label": "Ifugao 1st District Engineering Office",
+   "nep_php": 604407000,
+   "house_php": 762007000,
+   "senate_php": 682007000,
+   "count": 60,
+   "changed": 6
+  },
+  {
+   "label": "Ifugao 2nd District Engineering Office",
+   "nep_php": 639131000,
+   "house_php": 749531000,
+   "senate_php": 602531000,
+   "count": 67,
+   "changed": 24
+  },
+  {
+   "label": "Cagayan de Oro City 1st District Engineering Office",
+   "nep_php": 383200000,
+   "house_php": 740700000,
+   "senate_php": 523200000,
+   "count": 69,
+   "changed": 35
+  },
+  {
+   "label": "Lanao del Norte 1st District Engineering Office",
+   "nep_php": 567821000,
+   "house_php": 729821000,
+   "senate_php": 702821000,
+   "count": 53,
+   "changed": 8
+  },
+  {
+   "label": "Capiz 2nd District Engineering Office",
+   "nep_php": 686797000,
+   "house_php": 728270000,
+   "senate_php": 658355000,
+   "count": 47,
+   "changed": 7
+  },
+  {
+   "label": "Romblon District Engineering Office",
+   "nep_php": 666730000,
+   "house_php": 713730000,
+   "senate_php": 679730000,
+   "count": 58,
+   "changed": 19
+  },
+  {
+   "label": "Baguio City District Engineering Office",
+   "nep_php": 483408000,
+   "house_php": 713408000,
+   "senate_php": 574408000,
+   "count": 38,
+   "changed": 8
+  },
+  {
+   "label": "Davao de Oro 2nd District Engineering Office",
+   "nep_php": 276480000,
+   "house_php": 695980000,
+   "senate_php": 498105000,
+   "count": 39,
+   "changed": 18
+  },
+  {
+   "label": "Negros Oriental 2nd District Engineering Office",
+   "nep_php": 603912000,
+   "house_php": 694320000,
+   "senate_php": 711320000,
+   "count": 59,
+   "changed": 3
+  },
+  {
+   "label": "Masbate 2nd District Engineering Office",
+   "nep_php": 691634000,
+   "house_php": 691634000,
+   "senate_php": 691634000,
+   "count": 27,
+   "changed": 0
+  },
+  {
+   "label": "Guimaras District Engineering Office",
+   "nep_php": 648800000,
+   "house_php": 688800000,
+   "senate_php": 503800000,
+   "count": 44,
+   "changed": 10
+  },
+  {
+   "label": "Sultan Kudarat 1st District Engineering Office",
+   "nep_php": 667766000,
+   "house_php": 684553000,
+   "senate_php": 684553000,
+   "count": 38,
+   "changed": 0
+  },
+  {
+   "label": "Northern Samar 1st District Engineering Office",
+   "nep_php": 614980000,
+   "house_php": 683980000,
+   "senate_php": 698980000,
+   "count": 74,
+   "changed": 2
+  },
+  {
+   "label": "Bataan 2nd District Engineering Office",
+   "nep_php": 308588000,
+   "house_php": 683588000,
+   "senate_php": 484188000,
+   "count": 47,
+   "changed": 21
+  },
+  {
+   "label": "Cebu 1st District Engineering Office",
+   "nep_php": 363200000,
+   "house_php": 682890000,
+   "senate_php": 463200000,
+   "count": 117,
+   "changed": 84
+  },
+  {
+   "label": "Samar 1st District Engineering Office",
+   "nep_php": 609977000,
+   "house_php": 673977000,
+   "senate_php": 723977000,
+   "count": 90,
+   "changed": 7
+  },
+  {
+   "label": "Leyte 2nd District Engineering Office",
+   "nep_php": 690072000,
+   "house_php": 673072000,
+   "senate_php": 673072000,
+   "count": 66,
+   "changed": 0
+  },
+  {
+   "label": "Iloilo City District Engineering Office",
+   "nep_php": 467470000,
+   "house_php": 672470000,
+   "senate_php": 467470000,
+   "count": 39,
+   "changed": 11
+  },
+  {
+   "label": "Iloilo 4th District Engineering Office",
+   "nep_php": 367300000,
+   "house_php": 667950000,
+   "senate_php": 400300000,
+   "count": 74,
+   "changed": 39
+  },
+  {
+   "label": "Zamboanga del Norte 3rd District Engineering Office",
+   "nep_php": 598225000,
+   "house_php": 661775000,
+   "senate_php": 631625000,
+   "count": 49,
+   "changed": 5
+  },
+  {
+   "label": "Surigao del Sur 2nd District Engineering Office",
+   "nep_php": 659706000,
+   "house_php": 659706000,
+   "senate_php": 709706000,
+   "count": 37,
+   "changed": 1
+  },
+  {
+   "label": "Southern Mindoro District Engineering Office",
+   "nep_php": 657615000,
+   "house_php": 657615000,
+   "senate_php": 672615000,
+   "count": 57,
+   "changed": 1
+  },
+  {
+   "label": "Cotabato 1st District Engineering Office",
+   "nep_php": 599323000,
+   "house_php": 632323000,
+   "senate_php": 617323000,
+   "count": 59,
+   "changed": 6
+  },
+  {
+   "label": "Bulacan 3rd District Engineering Office",
+   "nep_php": 567268000,
+   "house_php": 622268000,
+   "senate_php": 537268000,
+   "count": 56,
+   "changed": 8
+  },
+  {
+   "label": "Cagayan 2nd District Engineering Office",
+   "nep_php": 581200000,
+   "house_php": 616200000,
+   "senate_php": 766372000,
+   "count": 52,
+   "changed": 9
+  },
+  {
+   "label": "Laguna 1st District Engineering Office",
+   "nep_php": 527677000,
+   "house_php": 614177000,
+   "senate_php": 571177000,
+   "count": 56,
+   "changed": 4
+  },
+  {
+   "label": "Mountain Province 2nd District Engineering Office",
+   "nep_php": 718439000,
+   "house_php": 610197000,
+   "senate_php": 555197000,
+   "count": 49,
+   "changed": 3
+  },
+  {
+   "label": "Sorsogon District Engineering Office",
+   "nep_php": 31200000,
+   "house_php": 604700000,
+   "senate_php": 794700000,
+   "count": 40,
+   "changed": 10
+  },
+  {
+   "label": "Camarines Sur 2nd District Engineering Office",
+   "nep_php": 160293000,
+   "house_php": 603096000,
+   "senate_php": 139200000,
+   "count": 33,
+   "changed": 24
+  },
+  {
+   "label": "Negros Oriental 1st District Engineering Office",
+   "nep_php": 472612000,
+   "house_php": 600112000,
+   "senate_php": 597612000,
+   "count": 92,
+   "changed": 1
+  },
+  {
+   "label": "Zamboanga del Norte 2nd District Engineering Office",
+   "nep_php": 479169000,
+   "house_php": 599669000,
+   "senate_php": 449169000,
+   "count": 72,
+   "changed": 26
+  },
+  {
+   "label": "Iligan City District Engineering Office",
+   "nep_php": 346700000,
+   "house_php": 596200000,
+   "senate_php": 593200000,
+   "count": 49,
+   "changed": 5
+  },
+  {
+   "label": "Albay 3rd District Engineering Office",
+   "nep_php": 334865000,
+   "house_php": 595453000,
+   "senate_php": 530453000,
+   "count": 24,
+   "changed": 3
+  },
+  {
+   "label": "Palawan 1st District Engineering Office",
+   "nep_php": 383778000,
+   "house_php": 579213000,
+   "senate_php": 431778000,
+   "count": 55,
+   "changed": 12
+  },
+  {
+   "label": "Batanes District Engineering Office",
+   "nep_php": 414248000,
+   "house_php": 573248000,
+   "senate_php": 555248000,
+   "count": 49,
+   "changed": 2
+  },
+  {
+   "label": "Benguet 2nd District Engineering Office",
+   "nep_php": 544200000,
+   "house_php": 569200000,
+   "senate_php": 579200000,
+   "count": 27,
+   "changed": 4
+  },
+  {
+   "label": "Camarines Norte District Engineering Office",
+   "nep_php": 490834000,
+   "house_php": 560834000,
+   "senate_php": 662469000,
+   "count": 45,
+   "changed": 11
+  },
+  {
+   "label": "Palawan 2nd District Engineering Office",
+   "nep_php": 451982000,
+   "house_php": 541982000,
+   "senate_php": 451982000,
+   "count": 21,
+   "changed": 4
+  },
+  {
+   "label": "Camarines Sur 5th District Engineering Office",
+   "nep_php": 433731000,
+   "house_php": 532412000,
+   "senate_php": 532412000,
+   "count": 27,
+   "changed": 0
+  },
+  {
+   "label": "Zamboanga Sibugay 2nd District Engineering Office",
+   "nep_php": 376400000,
+   "house_php": 529400000,
+   "senate_php": 563400000,
+   "count": 35,
+   "changed": 4
+  },
+  {
+   "label": "Zamboanga City 1st District Engineering Office",
+   "nep_php": 291847000,
+   "house_php": 522683000,
+   "senate_php": 292683000,
+   "count": 32,
+   "changed": 9
+  },
+  {
+   "label": "Camarines Sur 1st District Engineering Office",
+   "nep_php": 453170000,
+   "house_php": 513670000,
+   "senate_php": 422670000,
+   "count": 46,
+   "changed": 12
+  },
+  {
+   "label": "Aurora District Engineering Office",
+   "nep_php": 420200000,
+   "house_php": 512200000,
+   "senate_php": 552200000,
+   "count": 69,
+   "changed": 3
+  },
+  {
+   "label": "Negros Occidental 5th District Engineering Office",
+   "nep_php": 503907000,
+   "house_php": 503907000,
+   "senate_php": 497407000,
+   "count": 29,
+   "changed": 1
+  },
+  {
+   "label": "Leyte 5th District Engineering Office",
+   "nep_php": 443150000,
+   "house_php": 503150000,
+   "senate_php": 418150000,
+   "count": 66,
+   "changed": 15
+  },
+  {
+   "label": "Nueva Vizcaya 2nd District Engineering Office",
+   "nep_php": 214992000,
+   "house_php": 499992000,
+   "senate_php": 499992000,
+   "count": 47,
+   "changed": 0
+  },
+  {
+   "label": "Upper Kalinga District Engineering Office",
+   "nep_php": 437169000,
+   "house_php": 495669000,
+   "senate_php": 460169000,
+   "count": 35,
+   "changed": 3
+  },
+  {
+   "label": "Surigao del Norte 1st District Engineering Office",
+   "nep_php": 416033000,
+   "house_php": 495033000,
+   "senate_php": 501033000,
+   "count": 53,
+   "changed": 4
+  },
+  {
+   "label": "Misamis Occidental 1st District Engineering Office",
+   "nep_php": 172860000,
+   "house_php": 492860000,
+   "senate_php": 507860000,
+   "count": 26,
+   "changed": 7
+  },
+  {
+   "label": "Bataan 1st District Engineering Office",
+   "nep_php": 404966000,
+   "house_php": 473966000,
+   "senate_php": 553966000,
+   "count": 73,
+   "changed": 4
+  },
+  {
+   "label": "Zamboanga del Norte 1st District Engineering Office",
+   "nep_php": 358855000,
+   "house_php": 470540000,
+   "senate_php": 421416000,
+   "count": 24,
+   "changed": 3
+  },
+  {
+   "label": "Marinduque District Engineering Office",
+   "nep_php": 456425000,
+   "house_php": 456425000,
+   "senate_php": 486425000,
+   "count": 27,
+   "changed": 1
+  },
+  {
+   "label": "South Cotabato 1st District Engineering Office",
+   "nep_php": 181401000,
+   "house_php": 433416000,
+   "senate_php": 247416000,
+   "count": 33,
+   "changed": 21
+  },
+  {
+   "label": "Apayao 1st District Engineering Office",
+   "nep_php": 210598000,
+   "house_php": 432998000,
+   "senate_php": 362998000,
+   "count": 31,
+   "changed": 4
+  },
+  {
+   "label": "Nueva Vizcaya District Engineering Office",
+   "nep_php": 39200000,
+   "house_php": 424200000,
+   "senate_php": 364200000,
+   "count": 64,
+   "changed": 12
+  },
+  {
+   "label": "Albay 2nd District Engineering Office",
+   "nep_php": 345700000,
+   "house_php": 415200000,
+   "senate_php": 306200000,
+   "count": 55,
+   "changed": 13
+  },
+  {
+   "label": "Quezon City 2nd District Engineering Office",
+   "nep_php": 203773000,
+   "house_php": 412773000,
+   "senate_php": 452773000,
+   "count": 19,
+   "changed": 3
+  },
+  {
+   "label": "Negros Occidental 2nd District Engineering Office",
+   "nep_php": 268132000,
+   "house_php": 398132000,
+   "senate_php": 552132000,
+   "count": 44,
+   "changed": 16
+  },
+  {
+   "label": "Sulu 1st District Engineering Office",
+   "nep_php": 364200000,
+   "house_php": 364200000,
+   "senate_php": 364200000,
+   "count": 9,
+   "changed": 0
+  },
+  {
+   "label": "Negros Occidental 4th District Engineering Office",
+   "nep_php": 350200000,
+   "house_php": 350200000,
+   "senate_php": 480200000,
+   "count": 38,
+   "changed": 5
+  },
+  {
+   "label": "Quirino District Engineering Office",
+   "nep_php": 323652000,
+   "house_php": 348652000,
+   "senate_php": 353652000,
+   "count": 25,
+   "changed": 3
+  },
+  {
+   "label": "Surigao del Norte 2nd District Engineering Office",
+   "nep_php": 318200000,
+   "house_php": 343200000,
+   "senate_php": 322200000,
+   "count": 31,
+   "changed": 11
+  },
+  {
+   "label": "Cebu 5th District Engineering Office",
+   "nep_php": 415090000,
+   "house_php": 304090000,
+   "senate_php": 304090000,
+   "count": 50,
+   "changed": 0
+  },
+  {
+   "label": "Benguet 1st District Engineering Office",
+   "nep_php": 156700000,
+   "house_php": 301700000,
+   "senate_php": 246700000,
+   "count": 12,
+   "changed": 5
+  },
+  {
+   "label": "Samar 2nd District Engineering Office",
+   "nep_php": 84200000,
+   "house_php": 298700000,
+   "senate_php": 343200000,
+   "count": 17,
+   "changed": 3
+  },
+  {
+   "label": "Masbate 1st District Engineering Office",
+   "nep_php": 284135000,
+   "house_php": 298135000,
+   "senate_php": 298135000,
+   "count": 10,
+   "changed": 0
+  },
+  {
+   "label": "Bohol 2nd District Engineering Office",
+   "nep_php": 269200000,
+   "house_php": 284200000,
+   "senate_php": 340083000,
+   "count": 14,
+   "changed": 4
+  },
+  {
+   "label": "Cebu 4th District Engineering Office",
+   "nep_php": 286510000,
+   "house_php": 264510000,
+   "senate_php": 265510000,
+   "count": 27,
+   "changed": 4
+  },
+  {
+   "label": "Nueva Ecija 2nd District Engineering Office",
+   "nep_php": 307978000,
+   "house_php": 257978000,
+   "senate_php": 207978000,
+   "count": 20,
+   "changed": 1
+  },
+  {
+   "label": "Sarangani District Engineering Office",
+   "nep_php": 264200000,
+   "house_php": 249200000,
+   "senate_php": 349200000,
+   "count": 15,
+   "changed": 2
+  },
+  {
+   "label": "Batangas 1st District Engineering Office",
+   "nep_php": 126200000,
+   "house_php": 239527000,
+   "senate_php": 88200000,
+   "count": 20,
+   "changed": 12
+  },
+  {
+   "label": "Sulu 2nd District Engineering Office",
+   "nep_php": 219200000,
+   "house_php": 219200000,
+   "senate_php": 219200000,
+   "count": 18,
+   "changed": 0
+  },
+  {
+   "label": "Tarlac 2nd District Engineering Office",
+   "nep_php": 144200000,
+   "house_php": 197200000,
+   "senate_php": 174200000,
+   "count": 16,
+   "changed": 1
+  },
+  {
+   "label": "Davao Oriental 1st District Engineering Office",
+   "nep_php": 225735000,
+   "house_php": 175735000,
+   "senate_php": 145735000,
+   "count": 7,
+   "changed": 2
+  },
+  {
+   "label": "Tacloban City District Engineering Office",
+   "nep_php": 169200000,
+   "house_php": 169200000,
+   "senate_php": 169200000,
+   "count": 5,
+   "changed": 0
+  },
+  {
+   "label": "Rizal 2nd District Engineering Office",
+   "nep_php": 130940000,
+   "house_php": 163940000,
+   "senate_php": 140940000,
+   "count": 10,
+   "changed": 2
+  },
+  {
+   "label": "Cebu 3rd District Engineering Office",
+   "nep_php": 186200000,
+   "house_php": 162200000,
+   "senate_php": 162200000,
+   "count": 16,
+   "changed": 0
+  },
+  {
+   "label": "Bukidnon 2nd District Engineering Office",
+   "nep_php": 156860000,
+   "house_php": 156860000,
+   "senate_php": 1753860000,
+   "count": 201,
+   "changed": 192
+  },
+  {
+   "label": "Bohol 3rd District Engineering Office",
+   "nep_php": 213003000,
+   "house_php": 143281000,
+   "senate_php": 813281000,
+   "count": 32,
+   "changed": 23
+  },
+  {
+   "label": "Antique District Engineering Office",
+   "nep_php": 99450000,
+   "house_php": 127950000,
+   "senate_php": 49950000,
+   "count": 16,
+   "changed": 11
+  },
+  {
+   "label": "Davao Occidental District Engineering Office",
+   "nep_php": 127372000,
+   "house_php": 127372000,
+   "senate_php": 127372000,
+   "count": 7,
+   "changed": 3
+  },
+  {
+   "label": "Davao City 2nd District Engineering Office",
+   "nep_php": 119740000,
+   "house_php": 119740000,
+   "senate_php": 119740000,
+   "count": 9,
+   "changed": 0
+  },
+  {
+   "label": "Davao Oriental 2nd District Engineering Office",
+   "nep_php": 144412000,
+   "house_php": 110812000,
+   "senate_php": 200812000,
+   "count": 9,
+   "changed": 4
+  },
+  {
+   "label": "Zamboanga City 2nd District Engineering Office",
+   "nep_php": 91887000,
+   "house_php": 109887000,
+   "senate_php": 104887000,
+   "count": 7,
+   "changed": 1
+  },
+  {
+   "label": "Agusan del Sur 2nd District Engineering Office",
+   "nep_php": 90200000,
+   "house_php": 104200000,
+   "senate_php": 104200000,
+   "count": 7,
+   "changed": 0
+  },
+  {
+   "label": "Bukidnon 4th District Engineering Office",
+   "nep_php": 100176000,
+   "house_php": 100176000,
+   "senate_php": 220176000,
+   "count": 13,
+   "changed": 6
+  },
+  {
+   "label": "Agusan del Norte District Engineering Office",
+   "nep_php": 94200000,
+   "house_php": 96700000,
+   "senate_php": 76700000,
+   "count": 11,
+   "changed": 1
+  },
+  {
+   "label": "Ilocos Sur 2nd District Engineering Office",
+   "nep_php": 94731000,
+   "house_php": 94731000,
+   "senate_php": 94731000,
+   "count": 8,
+   "changed": 0
+  },
+  {
+   "label": "Leyte 1st District Engineering Office",
+   "nep_php": 69780000,
+   "house_php": 69780000,
+   "senate_php": 69780000,
+   "count": 5,
+   "changed": 0
+  },
+  {
+   "label": "Ilocos Sur 1st District Engineering Office",
+   "nep_php": 64200000,
+   "house_php": 64200000,
+   "senate_php": 64200000,
+   "count": 3,
+   "changed": 0
+  },
+  {
+   "label": "Bukidnon 3rd District Engineering Office",
+   "nep_php": 28200000,
+   "house_php": 58950000,
+   "senate_php": 250950000,
+   "count": 17,
+   "changed": 11
+  },
+  {
+   "label": "Southern Leyte 1st District Engineering Office",
+   "nep_php": 134900000,
+   "house_php": 54200000,
+   "senate_php": 89200000,
+   "count": 6,
+   "changed": 2
+  },
+  {
+   "label": "Isabela City District Engineering Office",
+   "nep_php": 54200000,
+   "house_php": 54200000,
+   "senate_php": 54200000,
+   "count": 2,
+   "changed": 0
+  },
+  {
+   "label": "Agusan del Sur 1st District Engineering Office",
+   "nep_php": 49200000,
+   "house_php": 19200000,
+   "senate_php": 124200000,
+   "count": 7,
+   "changed": 4
+  },
+  {
+   "label": "Southern Leyte 2nd District Engineering Office",
+   "nep_php": 12708000,
+   "house_php": 12708000,
+   "senate_php": 12708000,
+   "count": 3,
+   "changed": 0
+  },
+  {
+   "label": "CAR Regional Office",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office MIMAROPA Region",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "NCR Regional Office",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "NIR Regional Office",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office I",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office II",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office III",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office IV-A",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office IX",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office V",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office VI",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office VII",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office VIII",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office X",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office XI",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office XII",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Regional Office XIII",
+   "nep_php": 9000000,
+   "house_php": 9000000,
+   "senate_php": 9000000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Davao City District Engineering Office",
+   "nep_php": 5200000,
+   "house_php": 5200000,
+   "senate_php": 5200000,
+   "count": 2,
+   "changed": 0
+  },
+  {
+   "label": "Camarines Norte Sub District Engineering Office",
+   "nep_php": 4200000,
+   "house_php": 4200000,
+   "senate_php": 4200000,
+   "count": 1,
+   "changed": 0
+  },
+  {
+   "label": "Davao City 3rd District Engineering Office",
+   "nep_php": 4200000,
+   "house_php": 4200000,
+   "senate_php": 54200000,
+   "count": 2,
+   "changed": 1
+  }
+ ],
+ "top": {
+  "cut": [
+   {
+    "id": "house-reading:8639",
+    "house_id": "house-reading:8639",
+    "title": "Construction of Tandu Bato -Tulayan Bridge, Barangay Tandu- Bato, Municipality of Luuk, Sulu",
+    "hb_title": "Construction of Tandu Bato -Tulayan Bridge, Barangay Tandu- Bato, Municipality of Luuk, Sulu",
+    "region": "Region IX",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 750000000,
+    "senate_php": 0,
+    "change_php": -750000000,
+    "status": "cut",
+    "senate_page": 90
+   },
+   {
+    "id": "house-reading:11763",
+    "house_id": "house-reading:11763",
+    "title": "Construction of Multi-Purpose Building, Barangay San Luis, Cauayan City, Isabela",
+    "hb_title": "Construction of Multi-Purpose Building, Barangay San Luis, Cauayan City, Isabela",
+    "region": "Region II",
+    "office": "Central Office",
+    "nep_php": 535000000,
+    "house_php": 535000000,
+    "senate_php": 0,
+    "change_php": -535000000,
+    "status": "cut",
+    "senate_page": 181
+   },
+   {
+    "id": "house-reading:3810",
+    "house_id": "house-reading:3810",
+    "title": "Repair/ Rehabilitation/ Improvement/ Maintenance of Flood Mitigation Structures and Drainage Systems (Oplan Kontra Baha)",
+    "hb_title": "Repair/ Rehabilitation/ Improvement/ Maintenance of Flood Mitigation Structures and Drainage Systems (Oplan Kontra Baha)",
+    "region": "Nationwide",
+    "office": "Central Office",
+    "nep_php": 500000000,
+    "house_php": 500000000,
+    "senate_php": 0,
+    "change_php": -500000000,
+    "status": "cut",
+    "senate_page": 40
+   },
+   {
+    "id": "house-reading:11072",
+    "house_id": "house-reading:11072",
+    "title": "Construction of Multi-Purpose Building within the PGLU-Sevilla Government Property Complex, Barangay Sevilla, City of San Fernando, La Union",
+    "hb_title": "Construction of Multi-Purpose Building within the PGLU-Sevilla Government Property Complex, Barangay Sevilla, City of San Fernando, La Union",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 500000000,
+    "senate_php": 0,
+    "change_php": -500000000,
+    "status": "cut",
+    "senate_page": 180
+   },
+   {
+    "id": "house-reading:10640",
+    "house_id": "house-reading:10640",
+    "title": "Construction of Multi-Purpose Building (PSRG Barracks), Manila (14.594293, 120.999409)",
+    "hb_title": "Construction of Multi-Purpose Building (PSRG Barracks), Manila",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 452190000,
+    "house_php": 452190000,
+    "senate_php": 0,
+    "change_php": -452190000,
+    "status": "cut",
+    "senate_page": 178
+   },
+   {
+    "id": "house-reading:2162",
+    "house_id": "house-reading:2162",
+    "title": "Metro Cebu Expressway, Sta. 1+387.5 - Sta. 1+700, Cebu",
+    "hb_title": "Metro Cebu Expressway, Sta. 1+387.5 - Sta. 1+700, Cebu",
+    "region": "Region VII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 420000000,
+    "senate_php": 0,
+    "change_php": -420000000,
+    "status": "cut",
+    "senate_page": 21
+   },
+   {
+    "id": "house-reading:3341",
+    "house_id": "house-reading:3341",
+    "title": "Baliacao Parallel Br. along Maharlika Highway (LT)",
+    "hb_title": "Baliacao Parallel Br. along Maharlika Highway (LT)",
+    "region": "Region VIII",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": 400000000,
+    "senate_php": 0,
+    "change_php": -400000000,
+    "status": "cut",
+    "senate_page": 31
+   },
+   {
+    "id": "house-reading:4076",
+    "house_id": "house-reading:4076",
+    "title": "Construction of Dupinga Sabo Dam, Gabadlon, Nueva Ecija",
+    "hb_title": "Construction of Dupinga Sabo Dam, Gabadlon, Nueva Ecija",
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 400000000,
+    "senate_php": 0,
+    "change_php": -400000000,
+    "status": "cut",
+    "senate_page": 34
+   },
+   {
+    "id": "house-reading:16101",
+    "house_id": "house-reading:16101",
+    "title": "Construction of DPWH Negros Island Region (NIR) Regional Office Building, Amlan, Negros Oriental (9.47117, 123.193393)",
+    "hb_title": "Construction of DPWH Negros Island Region (NIR) Regional Office Building, Amlan, Negros Oriental (9.47117, 123.193393)",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": 400000000,
+    "senate_php": 0,
+    "change_php": -400000000,
+    "status": "cut",
+    "senate_page": 296
+   },
+   {
+    "id": "house-reading:4100",
+    "house_id": "house-reading:4100",
+    "title": "Construction of Revetment at Barangay Dela Paz and San Pablo Libutad, San Simon, Pampanga",
+    "hb_title": "Construction of Revetment at Barangay Dela Paz and San Pablo Libutad, San Simon, Pampanga Start: 15.015403, 120.732547 End: 15.030658, 120.728061 & 15.038339. 120.734131",
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 365000000,
+    "senate_php": 0,
+    "change_php": -365000000,
+    "status": "cut",
+    "senate_page": 34
+   },
+   {
+    "id": "house-reading:1918",
+    "house_id": "house-reading:1918",
+    "title": "Bacolod Negros Occidental Economic Highway (BANOCEH), Sta. 20+680 - Sta. 20+950, Sta. 23+028 - Sta. 23+375, Sta. 23+745 - Sta. 24+245.33, Talisay City, Negros Occidental",
+    "hb_title": "Bacolod Negros Occidental Economic Highway (BANOCEH), Sta. 20+680 - Sta. 20+950, Sta. 23+028 - Sta. 23+375, Sta. 23+745 - Sta. 24+245.33, Talisay City, Negros Occidental",
+    "region": "NIR",
+    "office": "Central Office",
+    "nep_php": 360000000,
+    "house_php": 360000000,
+    "senate_php": 0,
+    "change_php": -360000000,
+    "status": "cut",
+    "senate_page": 21
+   },
+   {
+    "id": "house-reading:1920",
+    "house_id": "house-reading:1920",
+    "title": "Bacolod Negros Occidental Economic Highway (BANOCEH), Sta. 5+230 - Sta. 6+113, Sta. 14+450 - Sta. 14+750, Bacolod City",
+    "hb_title": "Bacolod Negros Occidental Economic Highway (BANOCEH), Sta. 5+230 - Sta. 6+113, Sta. 14+450 - Sta. 14+750, Bacolod City",
+    "region": "NIR",
+    "office": "Central Office",
+    "nep_php": 358750000,
+    "house_php": 358750000,
+    "senate_php": 0,
+    "change_php": -358750000,
+    "status": "cut",
+    "senate_page": 21
+   },
+   {
+    "id": "house-reading:6548",
+    "house_id": "house-reading:6548",
+    "title": "Construction (Completion) of Bridge connecting Bolinao to Santiago Island, Bolinao, Pangasinan, 6.38299, 119.92525 + 16.38329, 119.92648",
+    "hb_title": "Construction (Completion) of Bridge connecting Bolinao to Santiago Island, Bolinao, Pangasinan, 6.38299, 119.92525 + 16.38329, 119.92648",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 350000000,
+    "senate_php": 0,
+    "change_php": -350000000,
+    "status": "cut",
+    "senate_page": 78
+   },
+   {
+    "id": "house-reading:13144",
+    "house_id": "house-reading:13144",
+    "title": "Construction (Completion) of Multi-Purpose Building (Museo de Bacoor) at Barangay Poblacion, formerly Tabing Dagat, Camposanto and Daaang Bukid, Bacoor City, Cavite",
+    "hb_title": "Construction (Completion) of Multi-Purpose Building (Museo de Bacoor) at Barangay Poblacion, formerly Tabing Dagat, Camposanto and Daaang Bukid, Bacoor City, Cavite",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": 296500000,
+    "house_php": 334500000,
+    "senate_php": 0,
+    "change_php": -334500000,
+    "status": "cut",
+    "senate_page": 183
+   },
+   {
+    "id": "house-reading:8446",
+    "house_id": "house-reading:8446",
+    "title": "Construction of Road and Drainage along Barangays Langgam, Magsaysay, Narra, San Antonio, and San Vicente, San Pedro City, Laguna",
+    "hb_title": "Construction of Road and Drainage along Barangays Langgam, Magsaysay, Narra, San Antonio, and San Vicente, San Pedro City, Laguna",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 330500000,
+    "senate_php": 0,
+    "change_php": -330500000,
+    "status": "cut",
+    "senate_page": 83
+   },
+   {
+    "id": "house-reading:3781",
+    "house_id": "house-reading:3781",
+    "title": "Oriental",
+    "hb_title": "Construction of Drainage Structures along Luzuriaga Street - Palanca Street - Burgos Street (inlcuding Pumping Station), Bacolod City",
+    "region": "NIR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 302100000,
+    "senate_php": 0,
+    "change_php": -302100000,
+    "status": "cut",
+    "senate_page": 38
+   },
+   {
+    "id": "house-reading:2036",
+    "house_id": "house-reading:2036",
+    "title": "Guinayangan-Tagkawayan Diversion Road (Bridge 1), Sta. 0 + 448 - 0 +848",
+    "hb_title": "Guinayangan-Tagkawayan Diversion Road (Bridge 1), Sta. 0 + 448 - 0 +848",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 21
+   },
+   {
+    "id": "house-reading:2050",
+    "house_id": "house-reading:2050",
+    "title": "Manila-Cavite Bypass Road, Sta. 24 + 685 - Sta. 25 + 555, Cavite",
+    "hb_title": "Manila-Cavite Bypass Road, Sta. 24 + 685 - Sta. 25 + 555, Cavite",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:2052",
+    "house_id": "house-reading:2052",
+    "title": "Manila-Cavite Bypass Road, Sta. 25 + 555 - Sta. 26 + 425, Cavite",
+    "hb_title": "Manila-Cavite Bypass Road, Sta. 25 + 555 - Sta. 26 + 425, Cavite",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:2330",
+    "house_id": "house-reading:2330",
+    "title": "Atimonan-Mauban Road, Sta. 11 + 554 - Sta. 11 + 674 , Mauban, Quezon",
+    "hb_title": "Atimonan-Mauban Road, Sta. 11 + 554 - Sta. 11 + 674 , Mauban, Quezon",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 23
+   },
+   {
+    "id": "house-reading:2347",
+    "house_id": "house-reading:2347",
+    "title": "Mauban-Tignoan Road, Sta. 0+265 - Sta. 1+745 , Mauban, Quezon",
+    "hb_title": "Mauban-Tignoan Road, Sta. 0+265 - Sta. 1+745 , Mauban, Quezon",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 23
+   },
+   {
+    "id": "house-reading:4058",
+    "house_id": "house-reading:4058",
+    "title": "Construction of Bugnan Sabo Dam, Gabadlon, Nueva Ecija",
+    "hb_title": "Construction of Bugnan Sabo Dam, Gabadlon, Nueva Ecija",
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 34
+   },
+   {
+    "id": "house-reading:4274",
+    "house_id": "house-reading:4274",
+    "title": "Construction of Drainage Structure, Barangay Paiisa - San Juan - Cabay - Del Rosario, Sta. 0 + 000 - Sta. 5 + 610, Tiaong, Quezon",
+    "hb_title": "Construction of Drainage Structure, Barangay Paiisa - San Juan - Cabay - Del Rosario, Sta. 0 + 000 - Sta. 5 + 610, Tiaong, Quezon",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 35
+   },
+   {
+    "id": "house-reading:4573",
+    "house_id": "house-reading:4573",
+    "title": "Construction of Parian Urban Drainage System, Cebu City (Section 1: Sta. 0+000.00 - Sta. 0+205.00, Section 2: Sta. 0+000.00 - Sta. 0+220.00, Section 3: Sta. 0+000.00 - Sta. 0+273.00, Section 4: Sta. 0+000.00 - Sta. 0+932.00, Section 5: Sta. 0+000.00 - Sta. 1+110.00)",
+    "hb_title": "Construction of Parian Urban Drainage System, Cebu City (Section 1: Sta. 0+000.00 - Sta. 0+205.00, Section 2: Sta. 0+000.00 - Sta. 0+220.00, Section 3: Sta. 0+000.00 - Sta. 0+273.00, Section 4: Sta. 0+000.00 - Sta. 0+932.00, Section 5: Sta. 0+000.00 - Sta. 1+110.00)",
+    "region": "Region VII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 38
+   },
+   {
+    "id": "house-reading:4895",
+    "house_id": "house-reading:4895",
+    "title": "Construction of Water Impounding Structure along Cotcot River, Compostela, Cebu",
+    "hb_title": "Construction of Water Impounding Structure along Cotcot River, Compostela, Cebu",
+    "region": "Region VII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 300000000,
+    "senate_php": 0,
+    "change_php": -300000000,
+    "status": "cut",
+    "senate_page": 60
+   }
+  ],
+  "reduced": [
+   {
+    "id": "house-reading:19",
+    "house_id": "house-reading:19",
+    "title": "Davao City Bypass Construction Project (III) (South and Center Sections), Package I, JICA Loan No. PH-P282",
+    "hb_title": "Davao City Bypass Construction Project (III) (South and Center Sections), Package I, JICA Loan No. PH-P282",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 7420440000,
+    "house_php": 3920440000,
+    "senate_php": 2670440000,
+    "change_php": -1250000000,
+    "status": "reduced",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:20",
+    "house_id": "house-reading:20",
+    "title": "Davao City Bypass Construction Project (II) (South and Center Sections), Package 1, JICA Loan No. PH-P273",
+    "hb_title": "Davao City Bypass Construction Project (II) (South and Center Sections), Package 1, JICA Loan No. PH-P273",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 4393942000,
+    "house_php": 2393942000,
+    "senate_php": 1643942000,
+    "change_php": -750000000,
+    "status": "reduced",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:16062",
+    "house_id": "house-reading:16062",
+    "title": "Tarlac-Pangasinan-La Union Expressway; NLEX-SLEX Connector Road Project; Cavite- Laguna Expressway Project; Muntinlupa-Cavite Expressway (Daang Hari-SLEX Link Road); NAIA Expressway; Quirino Highway Project; DPWH Central Office Building; Central Luzon Link Expressway (CLLEX), Phase II (PPP hybrid modality) (Region III); North Luzon Expressway East (NLEE) Phase I and II (Region III); Metro Cebu Expressway (Region VII); Iloilo-Capiz-Aklan Expressway (ICAX) (Region VI); Naawan- Opol-Cagayan de Oro-Villanueva Expressway Project (Region X); Dingalan-Capas- Botolan Expressway Project (Region III); Pangasinan-Nueva Ecija Expressway (PaNEX) (Region I & III); Cavite-Tagaytay-Batangas Expressway (CTBEX) (Region IV- A); Tarlac-Pangasinan-La Union Expressway (TPLEX) Extension Project (Region I); Boracay Bridge Projects (Region VI); Pacific Eastern Seaboard Expressway (Region III & IV-A); Mindoro-Batangas Super Bridge (Region IV-A & IV-B); Rehabilitation/ Reconstruction/ Improvement, Operation & Maintenance of Kennon Road Project (CAR); and such other priority Public-Private Partnership Infrastructure Projects",
+    "hb_title": "Tarlac-Pangasinan-La Union Expressway; NLEX-SLEX Connector Road Project; Cavite- Laguna Expressway Project; Muntinlupa-Cavite Expressway (Daang Hari-SLEX Link Road); NAIA Expressway; Quirino Highway Project; DPWH Central Office Building; Central Luzon Link Expressway (CLLEX), Phase II (PPP hybrid modality) (Region III); North Luzon Expressway East (NLEE) Phase I and II (Region III); Metro Cebu Expressway (Region VII); Iloilo-Capiz-Aklan Expressway (ICAX) (Region VI); Naawan- Opol-Cagayan de Oro-Villanueva Expressway Project (Region X); Dingalan-Capas- Botolan Expressway Project (Region III); Pangasinan-Nueva Ecija Expressway (PaNEX) (Region I & III); Cavite-Tagaytay-Batangas Expressway (CTBEX) (Region IV-A); Tarlac- Pangasinan-La Union Expressway (TPLEX) Extension Project (Region I); Boracay Bridge Projects (Region VI); Pacific Eastern Seaboard Expressway (Region III & IV-A); Mindoro-Batangas Super Bridge (Region IV-A & IV-B); Rehabilitation/ Reconstruction/ Improvement, Operation & Maintenance of Kennon Road Project (CAR); and such other priority Public-Private Partnership Infrastructure Projects",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1000000000,
+    "house_php": 1000000000,
+    "senate_php": 500000000,
+    "change_php": -500000000,
+    "status": "reduced",
+    "senate_page": 295
+   },
+   {
+    "id": "house-reading:12949",
+    "house_id": "house-reading:12949",
+    "title": "Construction of Multi-Purpose Building, Poblacion West, Taysan, Batangas",
+    "hb_title": "Construction of Multi-Purpose Building, Poblacion West, Taysan, Batangas",
+    "region": "Region IV-A",
+    "office": "Batangas 4th District Engineering Office",
+    "nep_php": null,
+    "house_php": 25000000,
+    "senate_php": 10000000,
+    "change_php": -15000000,
+    "status": "reduced",
+    "senate_page": 230
+   }
+  ],
+  "raised": [
+   {
+    "id": "house-reading:24",
+    "house_id": "house-reading:24",
+    "title": "Laguna Lakeshore Road Network (LLRN) Project - Phase I, KEDCF Loan No. PHL-27, ADB Loan No. 4523-PHI and AIIB Loan No. L0725A",
+    "hb_title": "Laguna Lakeshore Road Network (LLRN) Project - Phase I, KEDCF Loan No. PHL-27, ADB Loan No. 4523-PHI and AIIB Loan No. L0725A",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 35209919000,
+    "house_php": 8209919000,
+    "senate_php": 24209919000,
+    "change_php": 16000000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:15",
+    "house_id": "house-reading:15",
+    "title": "Bataan-Cavite Interlink Bridge (BCIB) Project, ADB Loan No. 4432-PHI and AIIB Loan No. L0724A",
+    "hb_title": "Bataan-Cavite Interlink Bridge (BCIB) Project, ADB Loan No. 4432-PHI and AIIB Loan No. L0724A",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 22494406000,
+    "house_php": 8494406000,
+    "senate_php": 16494406000,
+    "change_php": 8000000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:13",
+    "house_id": "house-reading:13",
+    "title": "Pasig - Marikina River Channel Improvement Project (PMRCIP), Phase IV, JICA Loan Nos. PH-P271 and PH-P283",
+    "hb_title": "Pasig - Marikina River Channel Improvement Project (PMRCIP), Phase IV, JICA Loan Nos. PH-P271 and PH-P283",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 8539933000,
+    "house_php": 3039933000,
+    "senate_php": 5139933000,
+    "change_php": 2100000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:4",
+    "house_id": "house-reading:4",
+    "title": "Metro Manila Priority Bridges Seismic Improvement Project (MMPBSIP), JICA Loan No. PH-P260",
+    "hb_title": "Metro Manila Priority Bridges Seismic Improvement Project (MMPBSIP), JICA Loan No. PH-P260",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 2864678000,
+    "house_php": 864678000,
+    "senate_php": 1924678000,
+    "change_php": 1060000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:16087",
+    "house_id": "house-reading:16087",
+    "title": "Construction (Continuation) of Multi-Purpose Building (RFU-NCR Mega Laboratory Building), 1st Quadrant of Camp Bagong Diwa Along Gen. Santos Ave., Bicutan, Taguig City, 14.48801, 121.05723",
+    "hb_title": "Construction (Continuation) of Multi-Purpose Building (RFU-NCR Mega Laboratory Building), 1st Quadrant of Camp Bagong Diwa Along Gen. Santos Ave., Bicutan, Taguig City, 14.48801, 121.05723",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 200000000,
+    "senate_php": 500000000,
+    "change_php": 300000000,
+    "status": "raised",
+    "senate_page": 296
+   },
+   {
+    "id": "house-reading:2702",
+    "house_id": "house-reading:2702",
+    "title": "Dancalan Br. (B05019LZ) along Dancalan-Sta. Cruz, Donsol-Pio Duran Road, Sorsogon",
+    "hb_title": "Dancalan Br. (B05019LZ) along Dancalan-Sta. Cruz, Donsol-Pio Duran Road, Sorsogon",
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 200000000,
+    "senate_php": 450000000,
+    "change_php": 250000000,
+    "status": "raised",
+    "senate_page": 28
+   },
+   {
+    "id": "house-reading:0",
+    "house_id": "house-reading:0",
+    "title": "Mindanao Transport Connectivity Improvement Project, IBRD Loan No. 9775-PH",
+    "hb_title": "Mindanao Transport Connectivity Improvement Project, IBRD Loan No. 9775-PH",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 5211754000,
+    "house_php": 1711754000,
+    "senate_php": 1811754000,
+    "change_php": 100000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:1",
+    "house_id": "house-reading:1",
+    "title": "Reconstruction and Development Plan for Greater Marawi, Stage 2, (Bangon Marawi Output 2), ADB Loan No. 3769-PHI",
+    "hb_title": "Reconstruction and Development Plan for Greater Marawi, Stage 2, (Bangon Marawi Output 2), ADB Loan No. 3769-PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 2870547000,
+    "house_php": 1120547000,
+    "senate_php": 1220547000,
+    "change_php": 100000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:9",
+    "house_id": "house-reading:9",
+    "title": "Cavite Industrial Area Flood Risk Management Project (CIA-FRIMP), JICA Loan Nos. PH-P265 and PH-P284",
+    "hb_title": "Cavite Industrial Area Flood Risk Management Project (CIA-FRIMP), JICA Loan Nos. PH- P265 and PH-P284",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 6566805000,
+    "house_php": 3066805000,
+    "senate_php": 3166805000,
+    "change_php": 100000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:16",
+    "house_id": "house-reading:16",
+    "title": "Cebu-Mactan Bridge (4th Bridge) and Coastal Road Construction Project, JICA Loan No. PH-P274",
+    "hb_title": "Cebu-Mactan Bridge (4th Bridge) and Coastal Road Construction Project, JICA Loan No. PH-P274",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 8570911000,
+    "house_php": 2570911000,
+    "senate_php": 2670911000,
+    "change_php": 100000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:22",
+    "house_id": "house-reading:22",
+    "title": "Improving Growth Corridors in Mindanao Road Sector Project (IGCMRSP), ADB Loan No. 3631-PHI",
+    "hb_title": "Improving Growth Corridors in Mindanao Road Sector Project (IGCMRSP), ADB Loan No. 3631-PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 2112530000,
+    "house_php": 1362530000,
+    "senate_php": 1462530000,
+    "change_php": 100000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:2",
+    "house_id": "house-reading:2",
+    "title": "Accelerated Bridge Construction Project for Greater Economic Mobility and Calamity Response, France-Assisted",
+    "hb_title": "Accelerated Bridge Construction Project for Greater Economic Mobility and Calamity Response, France-Assisted",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1764891000,
+    "house_php": 957981000,
+    "senate_php": 1007981000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:3",
+    "house_id": "house-reading:3",
+    "title": "Metro Manila Bridges Project, ADB 4168-PHI",
+    "hb_title": "Metro Manila Bridges Project, ADB 4168-PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 310763000,
+    "senate_php": 360763000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:6",
+    "house_id": "house-reading:6",
+    "title": "Priority Bridges Crossing Pasig-Marikina and Manggahan Floodway Bridges Construction Project, under China Government Financing Facility",
+    "hb_title": "Priority Bridges Crossing Pasig-Marikina and Manggahan Floodway Bridges Construction Project, under China Government Financing Facility",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": 326075000,
+    "senate_php": 376075000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:10",
+    "house_id": "house-reading:10",
+    "title": "Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 2; Water Projects, ADB Loan No. 4424 - PHI",
+    "hb_title": "Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 2; Water Projects, ADB Loan No. 4424 - PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1148904000,
+    "house_php": 898904000,
+    "senate_php": 948904000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:12",
+    "house_id": "house-reading:12",
+    "title": "Integrated Flood Resilience and Adaptation 1 (InFRA 1) Project, ADB Loan No. 4345- PHI",
+    "hb_title": "Integrated Flood Resilience and Adaptation 1 (InFRA 1) Project, ADB Loan No. 4345- PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 3081329000,
+    "house_php": 1581329000,
+    "senate_php": 1631329000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:18",
+    "house_id": "house-reading:18",
+    "title": "Dalton Pass East Alignment Road Project, JICA Loan No. PH-P280",
+    "hb_title": "Dalton Pass East Alignment Road Project, JICA Loan No. PH-P280",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1054475000,
+    "house_php": 554475000,
+    "senate_php": 604475000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:23",
+    "house_id": "house-reading:23",
+    "title": "Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 1: Roads and Bridges, ADB 4424-PHI",
+    "hb_title": "Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 1: Roads and Bridges, ADB 4424-PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1057967000,
+    "house_php": 557967000,
+    "senate_php": 607967000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:26",
+    "house_id": "house-reading:26",
+    "title": "Philippines-Korea Project Preparation Facility (PK-PPF), KEDCF PHL-20, Roads and Bridges Facility",
+    "hb_title": "Philippines-Korea Project Preparation Facility (PK-PPF), KEDCF PHL-20, Roads and Bridges Facility",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 283528000,
+    "house_php": 283528000,
+    "senate_php": 333528000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:28",
+    "house_id": "house-reading:28",
+    "title": "Samar Pacific Coastal Road II Project (Laoang II Bridge and Calomotan Bridge), KEDCF Loan No. PHL-26",
+    "hb_title": "Samar Pacific Coastal Road II Project (Laoang II Bridge and Calomotan Bridge), KEDCF Loan No. PHL-26",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 1460372000,
+    "house_php": 710372000,
+    "senate_php": 760372000,
+    "change_php": 50000000,
+    "status": "raised",
+    "senate_page": 300
+   },
+   {
+    "id": "house-reading:2769",
+    "house_id": "house-reading:2769",
+    "title": "Tagoloan Br. (B01116MN) along Butuan City-Cagayan de Oro City-Iligan City Rd",
+    "hb_title": "Tagoloan Br. (B01116MN) along Butuan City-Cagayan de Oro City-Iligan City Rd",
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 712000000,
+    "house_php": 712000000,
+    "senate_php": 746838000,
+    "change_php": 34838000,
+    "status": "raised",
+    "senate_page": 28
+   },
+   {
+    "id": "house-reading:11",
+    "house_id": "house-reading:11",
+    "title": "Infrastructure Preparation and Innovation Facility (IPIF), Additional Financing, Output 2: Water Projects, ADB 3886-PHI",
+    "hb_title": "Infrastructure Preparation and Innovation Facility (IPIF), Additional Financing, Output 2: Water Projects, ADB 3886-PHI",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 193636000,
+    "house_php": 193636000,
+    "senate_php": 203636000,
+    "change_php": 10000000,
+    "status": "raised",
+    "senate_page": 301
+   },
+   {
+    "id": "house-reading:17",
+    "house_id": "house-reading:17",
+    "title": "Central Mindanao High Standard Highway, Cagayan de Oro-Malaybalay Section, JICA PH-P287",
+    "hb_title": "Central Mindanao High Standard Highway, Cagayan de Oro-Malaybalay Section, JICA PH-P287",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 87222000,
+    "house_php": 87222000,
+    "senate_php": 97222000,
+    "change_php": 10000000,
+    "status": "raised",
+    "senate_page": 300
+   }
+  ],
+  "added": [
+   {
+    "id": "senate-r2-dpwh-16993",
+    "house_id": null,
+    "title": "CONSTRUCTION (COMPLETION) OF MULTI PURPOSE BUILDING, CABALANTIAN, BACOLOR, PAMPANGA (15.00241667, 120.6690833)",
+    "hb_title": null,
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 1000000000,
+    "change_php": 1000000000,
+    "status": "added",
+    "senate_page": 183
+   },
+   {
+    "id": "senate-r2-dpwh-16984",
+    "house_id": null,
+    "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING (VALENZUELA MEDICAL CENTER), BRGY. KARUHATAN, VALENZUELA CITY 14.689788, 120.977977",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 700000000,
+    "change_php": 700000000,
+    "status": "added",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-16983",
+    "house_id": null,
+    "title": "CONSTRUCTION OF LAON MULTI PURPOSE BUILDING WITH SITE DEVELOPMENT, BARANGAY VEINTE REALES, VALENZUELA CITY 14.716272, 120.967328",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 550000000,
+    "change_php": 550000000,
+    "status": "added",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-16980",
+    "house_id": null,
+    "title": "CONSTRUCTION OF PLV ICT ACADEMY WITH GROUND IMPROVEMENT, BRGY. KARUHATAN, VALENZUELA CITY 14.691101, 120.973925",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 420000000,
+    "change_php": 420000000,
+    "status": "added",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-16604",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROAD, MALAYBALAY CIRCUMFERENTIAL ROAD, BARANGAY KALASUNGAY - BARANGAY SUMPONG-BARANGAY CANAYAN, STA. 4+750-STA. 5+500, STA. 8+200 - STA. 11+700, CITY OF MALAYBALAY, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 400000000,
+    "change_php": 400000000,
+    "status": "added",
+    "senate_page": 92
+   },
+   {
+    "id": "senate-r2-dpwh-16967",
+    "house_id": null,
+    "title": "CONSTRUCTION OF COASTAL ROAD, STA. 0+000 - STA. 0+1400, BARANGAY PALAKA SUR, PULUPANDAN, NEGROS OCCIDENTAL",
+    "hb_title": null,
+    "region": "NIR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 334250000,
+    "change_php": 334250000,
+    "status": "added",
+    "senate_page": 178
+   },
+   {
+    "id": "senate-r2-dpwh-16550",
+    "house_id": null,
+    "title": "CONSTRUCTION OF DONPICASO ROAD, BONGA – COGON – PANDAN – QUIRAPI – MACALAYA – BUENAVISTA SECTION, CASTILLA, SORSOGON STA. 0+000-STA. 4+869",
+    "hb_title": null,
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 330000000,
+    "change_php": 330000000,
+    "status": "added",
+    "senate_page": 87
+   },
+   {
+    "id": "senate-r2-dpwh-16551",
+    "house_id": null,
+    "title": "CONSTRUCTION OF DONPICASO ROAD, CASTILLA, SORSOGON STA. 0+000- STA. 4+005",
+    "hb_title": null,
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 330000000,
+    "change_php": 330000000,
+    "status": "added",
+    "senate_page": 87
+   },
+   {
+    "id": "senate-r2-dpwh-16342",
+    "house_id": null,
+    "title": "MANILA NORTH RD - K0067+476 - K0071+575",
+    "hb_title": null,
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 16
+   },
+   {
+    "id": "senate-r2-dpwh-16594",
+    "house_id": null,
+    "title": "CONSTRUCTION OF JCT. SAYRE HIGHWAY, BRGY. CAMP I, MARAMAG -JCT. BUKIDNON-DAVAO CITY ROAD, BRGY. SAN JOSE, QUEZON, BUKIDNON, STA.0+000 - STA. 3+750",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 91
+   },
+   {
+    "id": "senate-r2-dpwh-16597",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROAD (JCT. BUKIDNON-DAVAO CITY ROAD, BRGY. TAWAS-SITIO BALAKBAKAN-SITIO UPPER NARULASAN-SITIO LOWER NARULASAN - JCT. (SINUDA - OMONAY) BYPASS ROAD, KITAOTAO, BUKIDNON, STA. 5+950 - STA. 9+700",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 91
+   },
+   {
+    "id": "senate-r2-dpwh-16624",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROAD, NRJ BCIR – JCT LOGISTICAL HIGHWAYS (TINIWISAN - CABCABON - BONBON - BANZA - NEW BAAN 3 SECTION), STA. 0+740.00 - STA. 1+700.00, STA. 2+952.10 - STA. 3+360.00, STA. 4+111.50 - STA. 4+740.00, BUTUAN CITY",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 94
+   },
+   {
+    "id": "senate-r2-dpwh-16625",
+    "house_id": null,
+    "title": "CONSTRUCTION OF SAN LUIS - BINICALAN - ZAMBOANGUITA ROAD, STA. 48+200.00 - STA. 52+000.00, BRGY. MAHAYAHAY, SAN LUIS, AGUSAN DEL SUR (PACKAGE 3)",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 94
+   },
+   {
+    "id": "senate-r2-dpwh-16626",
+    "house_id": null,
+    "title": "CONSTRUCTION OF SIBAGAT - ESPERANZA BYPASS ROAD (DAANG MAHARLIKA ALTERNATE ROUTE), STA 10+000.00 - STA. 13+000.00, AGUSAN DEL SUR (PACKAGE 6)",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 94
+   },
+   {
+    "id": "senate-r2-dpwh-17008",
+    "house_id": null,
+    "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING (IMUS AUDITORIUM) AT MALAGASANG I-G, CITY OF IMUS, CAVITE, 14.390278, 120.921944",
+    "hb_title": null,
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 184
+   },
+   {
+    "id": "senate-r2-dpwh-17010",
+    "house_id": null,
+    "title": "CONSTRUCTION/COMPLETION OF MULTI-PURPOSE BUILDING, SOUTHERN LUZON MULTI-SPECIALTY MEDICAL CENTER, TAYABAS CITY, QUEZON (14.002589°, 121.576748°)",
+    "hb_title": null,
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 184
+   },
+   {
+    "id": "senate-r2-dpwh-17018",
+    "house_id": null,
+    "title": "CONSTRUCTION OF 3-STOREY MULTI-PURPOSE BUILDING, MASBATE CITY, MASBATE (12.372083, 123.623476)",
+    "hb_title": null,
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "added",
+    "senate_page": 186
+   },
+   {
+    "id": "senate-r2-dpwh-16373",
+    "house_id": null,
+    "title": "CONSTRUCTION OF DONA REMEDIOS TRINIDAD TO SAN JOSE ROAD DEL MONTE CITY BYPASS ROAD, BULACAN (STA. 000+537 - STA 000+777.80) - CONSTRUCTION OF BRIDGE",
+    "hb_title": null,
+    "region": "Region III",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 20
+   },
+   {
+    "id": "senate-r2-dpwh-16529",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROSARIO-SAN JUAN-LAIYA TOURISM BYPASS ROAD, STA.139 + 000 - STA.140 + 000, SAN JUAN, BATANGAS",
+    "hb_title": null,
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 85
+   },
+   {
+    "id": "senate-r2-dpwh-16530",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROSARIO-SAN JUAN-LAIYA TOURISM BYPASS ROAD, STA.140 + 000 - STA.141 + 000, SAN JUAN, BATANGAS",
+    "hb_title": null,
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 85
+   },
+   {
+    "id": "senate-r2-dpwh-16601",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROAD, JCT SH (JCT BUDA-QUEZON-MANUTO- MINSAMONGAN-C-HANDUMANAN-BALANGIGAY-TANDONG-SAN VICENTE- KIANGGAT-DANGCAGAN-JCT SH (DANGCAGAN SECTION), BRGY. BALANGIGAY-BRGY. TANDONG-SAN VICENTE JCT SH (DANGCAGAN SECTION), BRGY. BALANGIGAY-BRGY. TANDONG-SAN VICENTE SECTION, STA. 15+900 - STA. 19+900, QUEZON, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 92
+   },
+   {
+    "id": "senate-r2-dpwh-16970",
+    "house_id": null,
+    "title": "CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING, GOVERNMENT CENTER, BARANGAY LOWER BICUTAN, TAGUIG CITY 14.491033,121.062747",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-16976",
+    "house_id": null,
+    "title": "CONSTRUCTION (CONTINUATION) OF MUTLI-PURPOSE BUILDING (CITY VET COMPOUND), BARANGAY NEW LOWER BICUTAN, TAGUIG CITY (14.506068465401865, 121.06765837884784)",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-17022",
+    "house_id": null,
+    "title": "COMPLETION OF MULTI-PURPOSE BUILDING, BARANGAY POBLACION, DUMALAG, CAPIZ, (11.305660N, 122.623142E)",
+    "hb_title": null,
+    "region": "Region VI",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "added",
+    "senate_page": 186
+   },
+   {
+    "id": "senate-r2-dpwh-16969",
+    "house_id": null,
+    "title": "CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING AT PAMAYANANG DIEGO SILANG AT BRGY. USUSAN, TAGUIG CITY 121.06156 14.526059",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": null,
+    "house_php": null,
+    "senate_php": 232000000,
+    "change_php": 232000000,
+    "status": "added",
+    "senate_page": 179
+   }
+  ],
+  "restored": [
+   {
+    "id": "senate-r2-dpwh-16458",
+    "house_id": null,
+    "title": "CONSTRUCTION OF BREAKWATER AT THE PROPOSED BUTUAN LOGISTICAL SEAPORT, SECTION 1, BRGY. LUMBOCAN, BUTUAN CITY (9.009179, 125.496049 - 9.012349, 125.501526)",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": null,
+    "senate_php": 400000000,
+    "change_php": 400000000,
+    "status": "restored",
+    "senate_page": 40
+   },
+   {
+    "id": "senate-r2-dpwh-16621",
+    "house_id": null,
+    "title": "CONSTRUCTION OF LUMBOCAN BR. (6-LANES) STA. 11+342.54 - STA. 11+447.54, ALONG BUTUAN CITY-AGUSAN DEL NORTE LOGISTICAL HIGHWAY, BUTUAN CITY",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": null,
+    "senate_php": 400000000,
+    "change_php": 400000000,
+    "status": "restored",
+    "senate_page": 94
+   },
+   {
+    "id": "senate-r2-dpwh-16611",
+    "house_id": null,
+    "title": "BUKIDNON - COMPOSTELA VALLEY ROAD, NAMNAM, SAN FERNANDO, BUKIDNON - LAAK, COMPOSTELA VALLEY, BRGY. DAGOHOY SECTION, STA. 1580+280.00 -STA. 1583+147.072, STA. 1583+194.332 - STA. 1584+296.650 TALAINGOD, DAVAO DEL NORTE",
+    "hb_title": null,
+    "region": "Region XI",
+    "office": "Central Office",
+    "nep_php": 350000000,
+    "house_php": null,
+    "senate_php": 350000000,
+    "change_php": 350000000,
+    "status": "restored",
+    "senate_page": 93
+   },
+   {
+    "id": "senate-r2-dpwh-16612",
+    "house_id": null,
+    "title": "CONSTRUCTION OF BUKIDNON-COMPOSTELA VALLEY ROAD, NAMNAM, SAN FERNANDO, BUKIDNON-LAAK, COMPOSTELA VALLEY, BRGY. GUPITAN, KAPALONG TO BRGY. DAGOHOY, TALAINGOD SECTION, STA. 1571 + 317 - STA. 1574 + 049.85, STA. 1579 + 115.375 - STA. 1580 + 280, KAPALONG, DAVAO DEL NORTE",
+    "hb_title": null,
+    "region": "Region XI",
+    "office": "Central Office",
+    "nep_php": 350000000,
+    "house_php": null,
+    "senate_php": 350000000,
+    "change_php": 350000000,
+    "status": "restored",
+    "senate_page": 93
+   },
+   {
+    "id": "senate-r2-dpwh-16393",
+    "house_id": null,
+    "title": "JCT. BUDA, QUEZON-JCT. VALENCIA-TALAINGOD ROAD-KALAGANGAN, SAN FERNANDO ALTERNATE/BYPASS ROAD, BRGY. CABULING SECTION, STA. 10+500 - STA. 14+260, SAN FERNANDO, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16394",
+    "house_id": null,
+    "title": "JCT. BUDA, QUEZON-JCT. VALENCIA-TALAINGOD ROAD-KALAGANGAN, SAN FERNANDO ALTERNATE/BYPASS ROAD, BRGY. CABULING SECTION, STA. 8+000 - STA. 10+500, SAN FERNANDO, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16404",
+    "house_id": null,
+    "title": "MALAYBALAY-GINGOOG ROAD (GINGOOG CITY- KALHAAN, CLAVERIA- BULONAY-MALAYBALAY CITY), BARANGAY KALABUGAO, STA. 66+750 - STA. 70+950, IMPASUG-ONG, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 24
+   },
+   {
+    "id": "senate-r2-dpwh-16405",
+    "house_id": null,
+    "title": "MALAYBALAY-GINGOOG ROAD (GINGOOG CITY-KALHAAN, CLAVERIA- BULONAY-MALAYBALAY CITY), BRGY. HAGPA, STA. 30+055. - STA. 33+855, IMPASUG-ONG, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 24
+   },
+   {
+    "id": "senate-r2-dpwh-16590",
+    "house_id": null,
+    "title": "CONSTRUCTION OF BUKIDNON-DAVAO (JCT. SINUDA-KALAGANGAN, SAN FERNANDO), BRGY. KIULOM SECTION, STA. 20+052 - STA. 22+052, KITAOTAO, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 91
+   },
+   {
+    "id": "senate-r2-dpwh-16591",
+    "house_id": null,
+    "title": "CONSTRUCTION OF GINGOOG CITY-MEDINA ALTERNATE ROAD, STA. 10+500 - STA. 14+000, BRGY. BANTAAWAN TO BRGY. KIBUGING, GINGOOG, MISAMIS ORIENTAL",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 91
+   },
+   {
+    "id": "senate-r2-dpwh-16603",
+    "house_id": null,
+    "title": "CONSTRUCTION OF ROAD, MALAYBALAY CIRCUMFERENTIAL ROAD, BARANGAY KALASUNGAY - BARANGAY SUMPONG, STA. 2+083 - STA. 4+250, CITY OF MALAYBALAY, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 92
+   },
+   {
+    "id": "senate-r2-dpwh-16971",
+    "house_id": null,
+    "title": "CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE FACILITIES AND SITE DEVELOPMENT (JLO) AT BARANGAY LOWER BICUTAN, TAGUIG CITY 14.490562,121.062552",
+    "hb_title": null,
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 150000000,
+    "house_php": null,
+    "senate_php": 300000000,
+    "change_php": 300000000,
+    "status": "restored",
+    "senate_page": 179
+   },
+   {
+    "id": "senate-r2-dpwh-16457",
+    "house_id": null,
+    "title": "REHABILITATION OF DRAINAGE SYSTEM ALONG FELIX AVENUE (VILLAGE EAST TO JUNCTION), BARNAGAY SAN ISIDRO, CAINTA, RIZAL",
+    "hb_title": null,
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": 275000000,
+    "house_php": null,
+    "senate_php": 275000000,
+    "change_php": 275000000,
+    "status": "restored",
+    "senate_page": 36
+   },
+   {
+    "id": "senate-r2-dpwh-16406",
+    "house_id": null,
+    "title": "EAST-WEST LATERAL ROAD CONNECTING AGUSAN DEL SUR / AGUSAN DEL NORTE TO BUKIDNON, SAMPAGUITA - MAKILOS (AGUSAN DEL SUR/ BUKIDNON BOUNDARY), (STA. 72+020 - STA. 74+520),AGUSAN DEL SUR",
+    "hb_title": null,
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 250000000,
+    "house_php": null,
+    "senate_php": 250000000,
+    "change_php": 250000000,
+    "status": "restored",
+    "senate_page": 25
+   },
+   {
+    "id": "senate-r2-dpwh-16390",
+    "house_id": null,
+    "title": "CDOC - ILIGAN HINTERLAND ROAD, JCT. CDO - CAMP KIBARITAN / DANSOLIHON - JCT. BCIR / LAGUINDINGAN AIRPORT ROAD EXTENSION, LOURDES BRIDGE, BRGY. LOURDES, STA. 48+800 - STA. 48+900, MISAMIS ORIENTAL",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 200000000,
+    "change_php": 200000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16392",
+    "house_id": null,
+    "title": "CDO-OPOL-EL SALVADOR-ALUBIJID-LAGUINDINGAN AIRPORT (PUEBLO DE ORO/CDO AIRPORT TO JCT. BCIR LAGUINDINGAN) MOUNTAIN DIVERSION ROAD, BRGY. BOLISONG SECTION, STA. 22+672 - STA. 23+992, EL SALVADOR CITY, MISAMIS ORIENTAL",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 200000000,
+    "house_php": null,
+    "senate_php": 200000000,
+    "change_php": 200000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16595",
+    "house_id": null,
+    "title": "CONSTRUCTION OF KIBAWE - ARAKAN ROAD, BARANGAY TANGKULAN SECTION, STA. 19+550 - STA. 24+050, DAMULOG, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 200000000,
+    "house_php": null,
+    "senate_php": 200000000,
+    "change_php": 200000000,
+    "status": "restored",
+    "senate_page": 91
+   },
+   {
+    "id": "senate-r2-dpwh-16391",
+    "house_id": null,
+    "title": "CDOC-ILIGAN CITY HINTERLAND ROAD (JCT. CDO CAMP KIBARITAN ROAD- DOMINOROG ROAD, DANSOLIHON-JCT. IBR, ROGONGON, ILIGAN CITY) ALTERNATE ROAD, ROGONGON BRIDGE, BRGY. ROGONGON, STA. 4+300- STA. 4+400, ILIGAN CITY",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": null,
+    "senate_php": 150000000,
+    "change_php": 150000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16389",
+    "house_id": null,
+    "title": "CAGAYAN DE ORO (PCE) BYPASS/ ALTERNATE ROAD EXTENSION (JCT. LUMBIA/ CDO-CAMP KIBARITAN ROAD-PAGATPAT-JCT. BCIR), BRGY. PAGALUNGAN- BRGY. TAGLIMAO, STA. 5+220 - STA. 6+370 (SEC. A), STA. 6+886 - STA. 8+084 (SEC. B), CAGAYAN DE ORO CITY",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 200000000,
+    "house_php": null,
+    "senate_php": 100000000,
+    "change_php": 100000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-16395",
+    "house_id": null,
+    "title": "MANGIMA-AGUSAN CANYON BYPASS ROAD, BRGY. TANKULAN SECTION, STA. 1+753 - STA. 2+488, MANOLO FORTICH, BUKIDNON",
+    "hb_title": null,
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 200000000,
+    "house_php": null,
+    "senate_php": 100000000,
+    "change_php": 100000000,
+    "status": "restored",
+    "senate_page": 22
+   },
+   {
+    "id": "senate-r2-dpwh-17353",
+    "house_id": null,
+    "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING, PALIMBANG, SULTAN KUDARAT (6.20658, 124.20289)",
+    "hb_title": null,
+    "region": "Region XII",
+    "office": "Sultan Kudarat 2nd District Engineering Office",
+    "nep_php": 10000000,
+    "house_php": null,
+    "senate_php": 30000000,
+    "change_php": 30000000,
+    "status": "restored",
+    "senate_page": 289
+   },
+   {
+    "id": "senate-r2-dpwh-17068",
+    "house_id": null,
+    "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING AT BARANGAY NAGSAING, CALASIAO PANGASINAN, 15.975102, 120.336467",
+    "hb_title": null,
+    "region": "Region I",
+    "office": "Pangasinan 4th District Engineering Office",
+    "nep_php": 10000000,
+    "house_php": null,
+    "senate_php": 20000000,
+    "change_php": 20000000,
+    "status": "restored",
+    "senate_page": 205
+   },
+   {
+    "id": "senate-r2-dpwh-17072",
+    "house_id": null,
+    "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING, BARANGAY DODAN, APARRI, CAGAYAN",
+    "hb_title": null,
+    "region": "Region II",
+    "office": "Cagayan 1st District Engineering Office",
+    "nep_php": 5000000,
+    "house_php": null,
+    "senate_php": 5000000,
+    "change_php": 5000000,
+    "status": "restored",
+    "senate_page": 210
+   }
+  ],
+  "renamed": [
+   {
+    "id": "house-reading:3444",
+    "house_id": "house-reading:3444",
+    "title": "Pancian Viaduct along Manila North Road, Ilocos Norte K0 578+755 - K0 579+295",
+    "hb_title": "Pancian Viaduct along Manila North Road, Ilocos Norte",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 2088668000,
+    "house_php": 2088668000,
+    "senate_php": 2088668000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 31
+   },
+   {
+    "id": "house-reading:10203",
+    "house_id": "house-reading:10203",
+    "title": "Construction of Daang Maharlika Alternate Route (Jct. BCIR-Baan Tiniwisan-NRJ Daang Maharlika, RTR), Sta. 4+200 - Sta. 13+200, Butuan City",
+    "hb_title": "Construction of Daang Maharlika Alternate Route (Jct. BCIR-Baan Tiniwisan-NRJ Daang Maharlika, RTR), Butuan City",
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 1200000000,
+    "house_php": 1200000000,
+    "senate_php": 1200000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 94
+   },
+   {
+    "id": "house-reading:11071",
+    "house_id": "house-reading:11071",
+    "title": "Construction of Multi-Purpose Building (INSPIRE BUILDING), 18.206803 120.592328, Laoag City, Ilocos Norte",
+    "hb_title": "Construction of Multi-Purpose Building (INSPIRE BUILDING), Laoag City, Ilocos Norte",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 835000000,
+    "house_php": 835000000,
+    "senate_php": 835000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 180
+   },
+   {
+    "id": "house-reading:3364",
+    "house_id": "house-reading:3364",
+    "title": "Atugan Parallel Br. Along Sayre Highway, Sta. 1482+205.50 - Sta. 1482+436.50",
+    "hb_title": "Atugan Parallel Br. Along Sayre Highway",
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 600000000,
+    "house_php": 600000000,
+    "senate_php": 600000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 31
+   },
+   {
+    "id": "house-reading:16089",
+    "house_id": "house-reading:16089",
+    "title": "Construction of 10-Storey Department of Migrant Workers (DMW) Building, Agham Building Project, Quezon City (14.653819, 121.037770)",
+    "hb_title": "Construction of 10-Storey Department of Migrant Workers (DMW) Building, Agham Building Project, Quezon City",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 500000000,
+    "house_php": 500000000,
+    "senate_php": 500000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 296
+   },
+   {
+    "id": "house-reading:1928",
+    "house_id": "house-reading:1928",
+    "title": "Binalonan-Laoac-Villasis (BLV) Bypass Road, Sta 0+000 -Sta 2+380, Sta 6+196 - Sta 8+236.5 Pangasinan",
+    "hb_title": "Binalonan-Laoac-Villasis (BLV) Bypass Road, Pangasinan",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 480000000,
+    "house_php": 480000000,
+    "senate_php": 480000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:4299",
+    "house_id": "house-reading:4299",
+    "title": "Construction of Revetment along Zapote River, Barangay Molino III, Sta. 12 + 665 - Sta. 14 + 059, Bacoor City, Cavite",
+    "hb_title": "Construction of Revetment along Zapote River, Barangay Molino III, Bacoor City, Cavite",
+    "region": "Region IV-A",
+    "office": "Central Office",
+    "nep_php": 450000000,
+    "house_php": 450000000,
+    "senate_php": 450000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 36
+   },
+   {
+    "id": "house-reading:10269",
+    "house_id": "house-reading:10269",
+    "title": "Construction of Gingoog Coastal Road, Sta. 0+000 - Sta. 0+500, Barangay 14 - Barangay 18 Section, Gingoog City, Misamis Oriental",
+    "hb_title": "Construction of Gingoog Coastal Road, Misamis Oriental",
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 450000000,
+    "house_php": 450000000,
+    "senate_php": 450000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 178
+   },
+   {
+    "id": "house-reading:1938",
+    "house_id": "house-reading:1938",
+    "title": "Pangasinan-Zambales Road to Judge Jose De Venecia Boulevard Ext'n Road, Binmaley, Sta 1+180 - Sta 3+900, Pangasinan",
+    "hb_title": "Pangasinan-Zambales Road to Judge Jose De Venecia Boulevard Ext'n Road, Binmaley, Pangasinan",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 438930000,
+    "house_php": 438930000,
+    "senate_php": 438930000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:4879",
+    "house_id": "house-reading:4879",
+    "title": "Construction of Sabo Dam Structures, Kabang (Masarawag) River, Main Dam per Final Master Plan Report for the Bicol River Basin, Guinobatan, Albay (13.219640N, 123.629143E)",
+    "hb_title": "Construction of Sabo Dam Structures, Kabang (Masarawag) River, Main Dam per Final Master Plan Report for the Bicol River Basin, Guinobatan, Albay",
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": 400000000,
+    "senate_php": 400000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 59
+   },
+   {
+    "id": "house-reading:9741",
+    "house_id": "house-reading:9741",
+    "title": "Construction of Kibungsod, Magsaysay to Talisayan, Gingoog City Circumferential Road, Magsaysay, Sta. 0+000 - Sta. 9+000, Barangay Kibungsod to Barangay Cabalawan, Magsaysay, Misamis Oriental",
+    "hb_title": "Construction of Kibungsod, Magsaysay to Talisayan, Gingoog City Circumferential Road, Magsaysay, Misamis Oriental",
+    "region": "Region X",
+    "office": "Central Office",
+    "nep_php": 400000000,
+    "house_php": 400000000,
+    "senate_php": 400000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 90
+   },
+   {
+    "id": "house-reading:60",
+    "house_id": "house-reading:60",
+    "title": "Manila North Rd -K0212+(-294) - K0212+001, K0213+497- K0213+675, K0213+688 -K0213+696, K0215+(-969) - K0215+896, K0218+000 - K0219+076, K0219+776 - K0219+899, K0219+1021 - K0219+1058, K0220+279 - K0220+571, K0220+618 - K0221+657, K0222+000 - K0222+661, K0222+674 - K0223+010, K0223+589 - K0223+906, K0224+1045 - K0226+144, K0226+550 - K0226+919, K0227+000 - K0227+480, K0227+994 - K0228+724, K0229+000 - K0229+160, K0229+493 - K0229+753, K0231+576 - K0232+174, K0233+212 - K0233+383",
+    "hb_title": "Manila North Rd - K0212 + 007 - K0213 + 497, K0215 + (-927) - K0215 + (-837), K0215 + (-808) - K0215 + (-077), K0217 + 1010 - K0218 + 333, K0218 + 655 - K0219 + 076, K0220 + 418 - K0220 + 571, K0220 + 618 - K0220 + 857, K0222 + 000 - K0222 + 661, K0223 + 589 - K0223 + 906, K0225 + 870 - K0226 + 144, K0227 + 994 - K0229 + 753, K0231 + 576 - K0232 + 174, K0233 + 212 - K0233 + 383",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 377931000,
+    "house_php": 377931000,
+    "senate_php": 377931000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 6
+   },
+   {
+    "id": "house-reading:13903",
+    "house_id": "house-reading:13903",
+    "title": "Construction of Camarines Sur Iconic Capitol Building, CamSur Uptown Center, Pili, Camarines Sur (13.589646N, 123.257036E)",
+    "hb_title": "Construction of Camarines Sur Iconic Capitol Building, CamSur Uptown Center, Pili, Camarines Sur",
+    "region": "Region V",
+    "office": "Central Office",
+    "nep_php": 360000000,
+    "house_php": 360000000,
+    "senate_php": 360000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 184
+   },
+   {
+    "id": "house-reading:2654",
+    "house_id": "house-reading:2654",
+    "title": "Carlos P. Romulo Br. (B00885LZ) along Camiling-Wawa-Bayambang- Malasiqui-Sta Barbara Rd (Continuation)",
+    "hb_title": "Carlos P. Romulo Br. (B00885LZ) along Camiling-Wawa-Bayambang-Malasiqui-Sta Barbara Rd",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 356047000,
+    "house_php": 356047000,
+    "senate_php": 356047000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 28
+   },
+   {
+    "id": "house-reading:4841",
+    "house_id": "house-reading:4841",
+    "title": "Construction of Flood Mitigation Structure along Cagayan River (Sta. 3+300 - Sta. 4+000), Barangay Casibarag Norte, Cabagan, Isabela",
+    "hb_title": "Construction of Flood Mitigation Structure along Cagayan River, Barangay Casibarag Norte, Cabagan, Isabela",
+    "region": "Region II",
+    "office": "Central Office",
+    "nep_php": 200000000,
+    "house_php": 352000000,
+    "senate_php": 352000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 59
+   },
+   {
+    "id": "house-reading:10198",
+    "house_id": "house-reading:10198",
+    "title": "Butuan City - Gingoog City Alternate Route, Sta. 0+000 - Sta. 3+500 , Butuan City",
+    "hb_title": "Butuan City - Gingoog City Alternate Route, Sta. 0+000 - Sta. 1+714 , Butuan City",
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 350000000,
+    "house_php": 350000000,
+    "senate_php": 350000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 94
+   },
+   {
+    "id": "house-reading:10201",
+    "house_id": "house-reading:10201",
+    "title": "Construction of Babag-Lumbocan road leading to proposed Butuan Logistical Seaport, Sta. 0+000 - Sta. 2+700, Babag-Lumbocan Section, Butuan City",
+    "hb_title": "Construction of Babag-Lumbocan road leading to proposed Butuan Logistical Seaport, Babag-Lumbocan Section, Butuan City",
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 350000000,
+    "house_php": 350000000,
+    "senate_php": 350000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 94
+   },
+   {
+    "id": "house-reading:11037",
+    "house_id": "house-reading:11037",
+    "title": "Construction of Ecotourism Building, Mount Sicapo Reserve, 18.094128, 120.8705, Nueva Era, Ilocos Norte",
+    "hb_title": "Construction of Ecotourism Building, Mount Sicapo Reserve, Nueva Era, Ilocos Norte",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 350000000,
+    "house_php": 350000000,
+    "senate_php": 350000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 180
+   },
+   {
+    "id": "house-reading:1941",
+    "house_id": "house-reading:1941",
+    "title": "San Carlos City Bypass Road, Sta 4+860 - Sta 5+100, Sta 9+500 - Sta 12+016, Pangasinan",
+    "hb_title": "San Carlos City Bypass Road, Pangasinan",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 346000000,
+    "house_php": 346000000,
+    "senate_php": 346000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:2444",
+    "house_id": "house-reading:2444",
+    "title": "Interchange along Cebu North Hagnaya Wharf Road (M.C. Briones Street) corner U.N. Avenue, Sta. 0+272 - Sta. 0+520.00, Mandaue City",
+    "hb_title": "Interchange along Cebu North Hagnaya Wharf Road (M.C. Briones Street) corner U.N. Avenue, Mandaue City",
+    "region": "Region VII",
+    "office": "Central Office",
+    "nep_php": 315000000,
+    "house_php": 315000000,
+    "senate_php": 315000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 25
+   },
+   {
+    "id": "house-reading:1925",
+    "house_id": "house-reading:1925",
+    "title": "Bauang-San Fernando-San Juan Bypass Road, Bauang, Sta 3+003 - Sta 7+797.87, La Union",
+    "hb_title": "Bauang-San Fernando-San Juan Bypass Road, Bauang, La Union",
+    "region": "Region I",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": 300000000,
+    "senate_php": 300000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 20
+   },
+   {
+    "id": "house-reading:2262",
+    "house_id": "house-reading:2262",
+    "title": "Butuan City West Diversion Road, Sta. 0+000 - Sta. 6+006.701, Butuan City",
+    "hb_title": "Butuan City West Diversion Road, Butuan City",
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": 300000000,
+    "senate_php": 300000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 22
+   },
+   {
+    "id": "house-reading:3545",
+    "house_id": "house-reading:3545",
+    "title": "Construction/ Upgrading/ Rehabilitation of Drainage along National Roads - Secondary Roads - G. Araneta Avenue (S05617LZ) - K0009 + (-1592) - K0009 + (-891), (S05620LZ) - K0009 + 862 - K0009 + 1519, Quezon City",
+    "hb_title": "Construction of Flood Mitigation Structure, G. Araneta Avenue to San Juan River, Quezon City",
+    "region": "NCR",
+    "office": "Central Office",
+    "nep_php": 330000000,
+    "house_php": 300000000,
+    "senate_php": 300000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 32
+   },
+   {
+    "id": "house-reading:4580",
+    "house_id": "house-reading:4580",
+    "title": "Lapu-lapu Urban Drainage System Section 1 Beginning: 10.291458, 123.966944 Section 2 Beginning: 10.296572, 124.000636 Section 3 Beginning: 10.280658, 123.944692 Section 4 Beginning: 10.307158, 123.961033 Section 5 Beginning: 10.305772, 123.945089",
+    "hb_title": "Lapu-lapu Urban Drainage System",
+    "region": "Region VII",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": 300000000,
+    "senate_php": 300000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 39
+   },
+   {
+    "id": "house-reading:5446",
+    "house_id": "house-reading:5446",
+    "title": "Construction of Butuan City Water System, Main Bypass Pipeline, Relief Pipe (Baan to Macapagal Br. To Villa Kanangga ), (Start: 8.93096, 125.572755, End: 8.952644, 125.550104), Butuan City,",
+    "hb_title": "Construction of Butuan City Water System, Main Bypass Pipeline , Relief Pipe (Baan to Macapagal Br. To Villa Kanangga ), Butuan City,",
+    "region": "Region XIII",
+    "office": "Central Office",
+    "nep_php": 300000000,
+    "house_php": 300000000,
+    "senate_php": 300000000,
+    "change_php": 0,
+    "status": "renamed",
+    "senate_page": 62
+   }
+  ]
+ },
+ "senate_doc": "senate-r2-annex-a5"
+}

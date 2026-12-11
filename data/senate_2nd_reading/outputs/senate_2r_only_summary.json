@@ -1,0 +1,404 @@
+{
+  "definition": "Senate 2R-only = Annex A-5 Operations row with blank/zero House amount and positive Senate amount (added or restored)",
+  "built_at": "2026-12-10T03:44:06.444Z",
+  "inputs": {
+    "dpwh_json_sha256": "d797df0e2582635e5c53864aaa3bff0acac7863bee805ec46a60c0c10a851c8b",
+    "annex_a5_sha256": "ab3d6b0cb9f2c5b4513fd3b3c5c05041651208a97bd7fcfe77069aa4e335fbfb",
+    "bettergov_projects_sha256": "7e257bff1882ed71d4a08052086cbe93631ee47bdf26ecd6b46826dcea1b925b",
+    "restorations": 23
+  },
+  "totals": {
+    "count": 1089,
+    "senate_php": 56938452540,
+    "added": {
+      "count": 1066,
+      "senate_php": 51508452540
+    },
+    "restored": {
+      "count": 23,
+      "senate_php": 5430000000
+    }
+  },
+  "by_program": [
+    {
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "count": 457,
+      "senate_php": 23911077354,
+      "added": 450,
+      "restored": 7
+    },
+    {
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "count": 389,
+      "senate_php": 15139930000,
+      "added": 385,
+      "restored": 4
+    },
+    {
+      "program": "Construction of By-Pass and Diversion Roads",
+      "count": 25,
+      "senate_php": 3615000000,
+      "added": 18,
+      "restored": 7
+    },
+    {
+      "program": "Construction/ Maintenance of Flood Mitigation Structures and Drainage Systems",
+      "count": 22,
+      "senate_php": 2048369129,
+      "added": 20,
+      "restored": 2
+    },
+    {
+      "program": "Preventive Maintenance - Secondary Roads",
+      "count": 24,
+      "senate_php": 1859931000,
+      "added": 24,
+      "restored": 0
+    },
+    {
+      "program": "Construction of Missing Links/ New Roads",
+      "count": 11,
+      "senate_php": 1760000000,
+      "added": 8,
+      "restored": 3
+    },
+    {
+      "program": "Preventive Maintenance - Primary Roads",
+      "count": 14,
+      "senate_php": 1302167057,
+      "added": 14,
+      "restored": 0
+    },
+    {
+      "program": "Road Widening - Secondary Roads",
+      "count": 15,
+      "senate_php": 1132861000,
+      "added": 15,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction of Roads with Slips, Slope Collapse, and Landslide - Secondary Roads",
+      "count": 11,
+      "senate_php": 677000000,
+      "added": 11,
+      "restored": 0
+    },
+    {
+      "program": "Preventive Maintenance - Tertiary Roads",
+      "count": 8,
+      "senate_php": 584539000,
+      "added": 8,
+      "restored": 0
+    },
+    {
+      "program": "Construction/ Upgrading/ Rehabilitation of Drainage along National Roads - Primary Roads",
+      "count": 6,
+      "senate_php": 536500000,
+      "added": 6,
+      "restored": 0
+    },
+    {
+      "program": "Water Supply System",
+      "count": 37,
+      "senate_php": 493198000,
+      "added": 37,
+      "restored": 0
+    },
+    {
+      "program": "BIP - Coastal Roads to augment Resiliency of Coastal Communities",
+      "count": 2,
+      "senate_php": 490310000,
+      "added": 2,
+      "restored": 0
+    },
+    {
+      "program": "Off-Carriageway Improvement - Tertiary Roads",
+      "count": 20,
+      "senate_php": 432665000,
+      "added": 20,
+      "restored": 0
+    },
+    {
+      "program": "Construction/ Upgrading/ Rehabilitation of Drainage along National Roads - Secondary Roads",
+      "count": 7,
+      "senate_php": 406840000,
+      "added": 7,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Secondary Roads",
+      "count": 5,
+      "senate_php": 370000000,
+      "added": 5,
+      "restored": 0
+    },
+    {
+      "program": "Paving of Unpaved Roads - Primary Roads",
+      "count": 3,
+      "senate_php": 340000000,
+      "added": 3,
+      "restored": 0
+    },
+    {
+      "program": "Off-Carriageway Improvement - Primary Roads",
+      "count": 4,
+      "senate_php": 232086000,
+      "added": 4,
+      "restored": 0
+    },
+    {
+      "program": "Widening of Permanent Bridges",
+      "count": 2,
+      "senate_php": 210000000,
+      "added": 2,
+      "restored": 0
+    },
+    {
+      "program": "Multipurpose / Facilities",
+      "count": 2,
+      "senate_php": 170002000,
+      "added": 2,
+      "restored": 0
+    },
+    {
+      "program": "Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins and Principal Rivers",
+      "count": 1,
+      "senate_php": 150000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "BIP - Local Ports and Boat Landing",
+      "count": 1,
+      "senate_php": 150000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Primary Roads",
+      "count": 2,
+      "senate_php": 150000000,
+      "added": 2,
+      "restored": 0
+    },
+    {
+      "program": "Road Widening - Tertiary Roads",
+      "count": 1,
+      "senate_php": 145000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Tertiary Roads",
+      "count": 3,
+      "senate_php": 112560000,
+      "added": 3,
+      "restored": 0
+    },
+    {
+      "program": "Retrofitting/ Strengthening of Permanent Bridges",
+      "count": 5,
+      "senate_php": 108000000,
+      "added": 5,
+      "restored": 0
+    },
+    {
+      "program": "Off-Carriageway Improvement - Secondary Roads",
+      "count": 4,
+      "senate_php": 104917000,
+      "added": 4,
+      "restored": 0
+    },
+    {
+      "program": "Road Widening - Primary Roads",
+      "count": 2,
+      "senate_php": 80000000,
+      "added": 2,
+      "restored": 0
+    },
+    {
+      "program": "Construction of Flyovers/ Interchanges/ Underpasses/ Long Span Bridges",
+      "count": 1,
+      "senate_php": 50000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Replacement of Permanent Weak Bridges",
+      "count": 1,
+      "senate_php": 50000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Construction of New Bridges",
+      "count": 1,
+      "senate_php": 50000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction of Roads with Slips, Slope Collapse, and Landslide - Tertiary Roads",
+      "count": 1,
+      "senate_php": 34500000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Rehabilitation/ Reconstruction of Roads with Slips, Slope Collapse, and Landslide - Primary Roads",
+      "count": 1,
+      "senate_php": 21000000,
+      "added": 1,
+      "restored": 0
+    },
+    {
+      "program": "Paving of Unpaved Roads - Tertiary Roads",
+      "count": 1,
+      "senate_php": 20000000,
+      "added": 1,
+      "restored": 0
+    }
+  ],
+  "top20": [
+    {
+      "status": "added",
+      "senate_php": 1000000000,
+      "annex_page": 183,
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "title": "CONSTRUCTION (COMPLETION) OF MULTI PURPOSE BUILDING, CABALANTIAN, BACOLOR, PAMPANGA (15.00241667, 120.6690833)"
+    },
+    {
+      "status": "added",
+      "senate_php": 700000000,
+      "annex_page": 179,
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING (VALENZUELA MEDICAL CENTER), BRGY. KARUHATAN, VALENZUELA CITY 14.689788, 120.977977"
+    },
+    {
+      "status": "added",
+      "senate_php": 550000000,
+      "annex_page": 179,
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "title": "CONSTRUCTION OF LAON MULTI PURPOSE BUILDING WITH SITE DEVELOPMENT, BARANGAY VEINTE REALES, VALENZUELA CITY 14.716272, 120.967328"
+    },
+    {
+      "status": "added",
+      "senate_php": 420000000,
+      "annex_page": 179,
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "title": "CONSTRUCTION OF PLV ICT ACADEMY WITH GROUND IMPROVEMENT, BRGY. KARUHATAN, VALENZUELA CITY 14.691101, 120.973925"
+    },
+    {
+      "status": "restored",
+      "senate_php": 400000000,
+      "annex_page": 40,
+      "program": "Construction/ Maintenance of Flood Mitigation Structures and Drainage Systems",
+      "title": "CONSTRUCTION OF BREAKWATER AT THE PROPOSED BUTUAN LOGISTICAL SEAPORT, SECTION 1, BRGY. LUMBOCAN, BUTUAN CITY (9.009179, 125.496049 - 9.012349, 125.501526)"
+    },
+    {
+      "status": "added",
+      "senate_php": 400000000,
+      "annex_page": 92,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF ROAD, MALAYBALAY CIRCUMFERENTIAL ROAD, BARANGAY KALASUNGAY - BARANGAY SUMPONG-BARANGAY CANAYAN, STA. 4+750-STA. 5+500, STA. 8+200 - STA. 11+700, CITY OF MALAYBALAY, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 400000000,
+      "annex_page": 94,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF LUMBOCAN BR. (6-LANES) STA. 11+342.54 - STA. 11+447.54, ALONG BUTUAN CITY-AGUSAN DEL NORTE LOGISTICAL HIGHWAY, BUTUAN CITY"
+    },
+    {
+      "status": "restored",
+      "senate_php": 350000000,
+      "annex_page": 93,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "BUKIDNON - COMPOSTELA VALLEY ROAD, NAMNAM, SAN FERNANDO, BUKIDNON - LAAK, COMPOSTELA VALLEY, BRGY. DAGOHOY SECTION, STA. 1580+280.00 -STA. 1583+147.072, STA. 1583+194.332 - STA. 1584+296.650 TALAINGOD, DAVAO DEL NORTE"
+    },
+    {
+      "status": "restored",
+      "senate_php": 350000000,
+      "annex_page": 93,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF BUKIDNON-COMPOSTELA VALLEY ROAD, NAMNAM, SAN FERNANDO, BUKIDNON-LAAK, COMPOSTELA VALLEY, BRGY. GUPITAN, KAPALONG TO BRGY. DAGOHOY, TALAINGOD SECTION, STA. 1571 + 317 - STA. 1574 + 049.85, STA. 1579 + 115.375 - STA. 1580 + 280, KAPALONG, DAVAO DEL NORTE"
+    },
+    {
+      "status": "added",
+      "senate_php": 334250000,
+      "annex_page": 178,
+      "program": "BIP - Coastal Roads to augment Resiliency of Coastal Communities",
+      "title": "CONSTRUCTION OF COASTAL ROAD, STA. 0+000 - STA. 0+1400, BARANGAY PALAKA SUR, PULUPANDAN, NEGROS OCCIDENTAL"
+    },
+    {
+      "status": "added",
+      "senate_php": 330000000,
+      "annex_page": 87,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF DONPICASO ROAD, BONGA – COGON – PANDAN – QUIRAPI – MACALAYA – BUENAVISTA SECTION, CASTILLA, SORSOGON STA. 0+000-STA. 4+869"
+    },
+    {
+      "status": "added",
+      "senate_php": 330000000,
+      "annex_page": 87,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF DONPICASO ROAD, CASTILLA, SORSOGON STA. 0+000- STA. 4+005"
+    },
+    {
+      "status": "added",
+      "senate_php": 300000000,
+      "annex_page": 16,
+      "program": "Construction/ Upgrading/ Rehabilitation of Drainage along National Roads - Primary Roads",
+      "title": "MANILA NORTH RD - K0067+476 - K0071+575"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 22,
+      "program": "Construction of By-Pass and Diversion Roads",
+      "title": "JCT. BUDA, QUEZON-JCT. VALENCIA-TALAINGOD ROAD-KALAGANGAN, SAN FERNANDO ALTERNATE/BYPASS ROAD, BRGY. CABULING SECTION, STA. 10+500 - STA. 14+260, SAN FERNANDO, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 22,
+      "program": "Construction of By-Pass and Diversion Roads",
+      "title": "JCT. BUDA, QUEZON-JCT. VALENCIA-TALAINGOD ROAD-KALAGANGAN, SAN FERNANDO ALTERNATE/BYPASS ROAD, BRGY. CABULING SECTION, STA. 8+000 - STA. 10+500, SAN FERNANDO, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 24,
+      "program": "Construction of Missing Links/ New Roads",
+      "title": "MALAYBALAY-GINGOOG ROAD (GINGOOG CITY- KALHAAN, CLAVERIA- BULONAY-MALAYBALAY CITY), BARANGAY KALABUGAO, STA. 66+750 - STA. 70+950, IMPASUG-ONG, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 24,
+      "program": "Construction of Missing Links/ New Roads",
+      "title": "MALAYBALAY-GINGOOG ROAD (GINGOOG CITY-KALHAAN, CLAVERIA- BULONAY-MALAYBALAY CITY), BRGY. HAGPA, STA. 30+055. - STA. 33+855, IMPASUG-ONG, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 91,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF BUKIDNON-DAVAO (JCT. SINUDA-KALAGANGAN, SAN FERNANDO), BRGY. KIULOM SECTION, STA. 20+052 - STA. 22+052, KITAOTAO, BUKIDNON"
+    },
+    {
+      "status": "restored",
+      "senate_php": 300000000,
+      "annex_page": 91,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF GINGOOG CITY-MEDINA ALTERNATE ROAD, STA. 10+500 - STA. 14+000, BRGY. BANTAAWAN TO BRGY. KIBUGING, GINGOOG, MISAMIS ORIENTAL"
+    },
+    {
+      "status": "added",
+      "senate_php": 300000000,
+      "annex_page": 91,
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/",
+      "title": "CONSTRUCTION OF JCT. SAYRE HIGHWAY, BRGY. CAMP I, MARAMAG -JCT. BUKIDNON-DAVAO CITY ROAD, BRGY. SAN JOSE, QUEZON, BUKIDNON, STA.0+000 - STA. 3+750"
+    }
+  ]
+}

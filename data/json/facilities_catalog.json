@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T01:35:49.620464+00:00",
+  "generated_at": "2026-11-26T22:53:02.754217+00:00",
   "counts": {
     "total_facilities": 757,
     "downloaded_facilities": 263,
@@ -2803,7 +2803,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -2865,7 +2865,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -2927,7 +2927,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -2989,7 +2989,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -3051,7 +3051,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -3254,7 +3254,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -3754,7 +3754,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -3816,7 +3816,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -3878,7 +3878,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5013,7 +5013,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5075,7 +5075,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5137,7 +5137,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5199,7 +5199,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5261,7 +5261,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5323,7 +5323,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5478,7 +5478,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5540,7 +5540,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5719,7 +5719,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5781,7 +5781,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5843,7 +5843,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -5964,7 +5964,9 @@
             "ext": "jpg",
             "bytes": 408141
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -6073,7 +6075,9 @@
             "ext": "pdf",
             "bytes": 1263765
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -6182,7 +6186,9 @@
             "ext": "pdf",
             "bytes": 1263765
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -6275,7 +6281,9 @@
             "ext": "jpg",
             "bytes": 1483191
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -6334,7 +6342,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -6847,7 +6855,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -6909,7 +6917,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -6971,7 +6979,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7033,7 +7041,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7095,7 +7103,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7157,7 +7165,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7219,7 +7227,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7281,7 +7289,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -7809,7 +7817,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -8147,7 +8155,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -8607,7 +8615,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -9368,7 +9376,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -10414,7 +10422,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -10750,7 +10758,9 @@
             "ext": "pdf",
             "bytes": 3509639
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -10966,7 +10976,9 @@
             "ext": "jpg",
             "bytes": 454284
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11125,7 +11137,9 @@
             "ext": "pdf",
             "bytes": 2250326
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11284,7 +11298,9 @@
             "ext": "pdf",
             "bytes": 2250326
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11420,7 +11436,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -11540,7 +11556,9 @@
             "ext": "pdf",
             "bytes": 163687
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11674,7 +11692,9 @@
             "ext": "pdf",
             "bytes": 11171628
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11783,7 +11803,9 @@
             "ext": "pdf",
             "bytes": 998268
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11884,7 +11906,9 @@
             "ext": "pdf",
             "bytes": 998268
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -11985,7 +12009,9 @@
             "ext": "pdf",
             "bytes": 998268
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12086,7 +12112,9 @@
             "ext": "pdf",
             "bytes": 998268
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12145,7 +12173,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -12249,7 +12277,9 @@
             "ext": "",
             "bytes": 102264
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12383,7 +12413,9 @@
             "ext": "pdf",
             "bytes": 825608
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12484,7 +12516,9 @@
             "ext": "jpg",
             "bytes": 103517
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12569,7 +12603,9 @@
             "ext": "pdf",
             "bytes": 40980384
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12654,7 +12690,9 @@
             "ext": "pdf",
             "bytes": 40980384
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12739,7 +12777,9 @@
             "ext": "pdf",
             "bytes": 131979
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -12840,7 +12880,9 @@
             "ext": "pdf",
             "bytes": 998268
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -13000,7 +13042,9 @@
             "ext": "pdf",
             "bytes": 267891
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -13085,7 +13129,9 @@
             "ext": "pdf",
             "bytes": 40980384
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -13144,7 +13190,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13206,7 +13252,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13268,7 +13314,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13330,7 +13376,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13392,7 +13438,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13454,7 +13500,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -13968,7 +14014,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14030,7 +14076,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14092,7 +14138,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14239,7 +14285,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14301,7 +14347,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14363,7 +14409,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14425,7 +14471,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14487,7 +14533,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14549,7 +14595,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14611,7 +14657,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14673,7 +14719,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -14797,7 +14843,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -15100,7 +15146,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -15609,7 +15655,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -15671,7 +15717,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -16031,7 +16077,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -16194,7 +16240,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -16256,7 +16302,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -16459,7 +16505,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -16614,7 +16660,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -17051,7 +17097,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -17113,7 +17159,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -17175,7 +17221,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -17525,7 +17571,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -17587,7 +17633,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18155,7 +18201,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18217,7 +18263,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18490,7 +18536,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18552,7 +18598,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18731,7 +18777,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18793,7 +18839,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18855,7 +18901,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18917,7 +18963,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -18979,7 +19025,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19041,7 +19087,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19220,7 +19266,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19282,7 +19328,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19344,7 +19390,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19406,7 +19452,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19468,7 +19514,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19530,7 +19576,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19592,7 +19638,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19654,7 +19700,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19716,7 +19762,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19778,7 +19824,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19840,7 +19886,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -19944,7 +19990,9 @@
             "ext": "pdf",
             "bytes": 369532
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -20003,7 +20051,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20065,7 +20113,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20127,7 +20175,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20189,7 +20237,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20251,7 +20299,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20313,7 +20361,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20468,7 +20516,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20530,7 +20578,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20592,7 +20640,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20654,7 +20702,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20716,7 +20764,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20778,7 +20826,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20840,7 +20888,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20902,7 +20950,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -20964,7 +21012,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21026,7 +21074,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21088,7 +21136,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21268,7 +21316,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21392,7 +21440,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21454,7 +21502,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21516,7 +21564,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21578,7 +21626,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21640,7 +21688,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21702,7 +21750,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21764,7 +21812,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21826,7 +21874,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21888,7 +21936,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -21950,7 +21998,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22012,7 +22060,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22074,7 +22122,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22136,7 +22184,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22198,7 +22246,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22260,7 +22308,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22322,7 +22370,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22384,7 +22432,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22446,7 +22494,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22508,7 +22556,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22570,7 +22618,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22632,7 +22680,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22694,7 +22742,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22756,7 +22804,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22818,7 +22866,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -22957,7 +23005,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23112,7 +23160,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23174,7 +23222,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23236,7 +23284,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23298,7 +23346,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23360,7 +23408,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23422,7 +23470,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23484,7 +23532,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23632,7 +23680,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23694,7 +23742,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23756,7 +23804,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23818,7 +23866,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -23880,7 +23928,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24019,7 +24067,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24081,7 +24129,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24143,7 +24191,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24205,7 +24253,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24267,7 +24315,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24329,7 +24377,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24391,7 +24439,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24530,7 +24578,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24592,7 +24640,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24654,7 +24702,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24817,7 +24865,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24879,7 +24927,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -24941,7 +24989,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25003,7 +25051,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25363,7 +25411,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25425,7 +25473,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25487,7 +25535,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25549,7 +25597,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25611,7 +25659,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25673,7 +25721,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25735,7 +25783,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25797,7 +25845,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25859,7 +25907,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25921,7 +25969,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -25983,7 +26031,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26045,7 +26093,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26107,7 +26155,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26169,7 +26217,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26231,7 +26279,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26293,7 +26341,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26355,7 +26403,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26417,7 +26465,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26479,7 +26527,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26541,7 +26589,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26712,7 +26760,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26774,7 +26822,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26836,7 +26884,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26898,7 +26946,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -26960,7 +27008,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27022,7 +27070,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27084,7 +27132,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27231,7 +27279,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27293,7 +27341,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27355,7 +27403,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27417,7 +27465,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27479,7 +27527,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27541,7 +27589,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27603,7 +27651,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27665,7 +27713,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27727,7 +27775,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27789,7 +27837,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27928,7 +27976,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -27990,7 +28038,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -28052,7 +28100,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -28114,7 +28162,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -28806,7 +28854,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29062,7 +29110,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29124,7 +29172,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29279,7 +29327,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29341,7 +29389,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29480,7 +29528,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29542,7 +29590,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29604,7 +29652,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29692,7 +29740,9 @@
             "ext": "jpg",
             "bytes": 296523
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -29846,7 +29896,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29908,7 +29958,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -29970,7 +30020,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30032,7 +30082,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30094,7 +30144,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30156,7 +30206,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30218,7 +30268,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30280,7 +30330,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30385,7 +30435,9 @@
             "ext": "pdf",
             "bytes": 1372088
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -30444,7 +30496,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30542,7 +30594,9 @@
             "ext": "pdf",
             "bytes": 10997237
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -30601,7 +30655,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30663,7 +30717,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30725,7 +30779,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30787,7 +30841,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30849,7 +30903,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -30911,7 +30965,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -31052,7 +31106,9 @@
             "ext": "pdf",
             "bytes": 5724792
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -31111,7 +31167,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -31173,7 +31229,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -31270,7 +31326,9 @@
             "ext": "pdf",
             "bytes": 131121
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -31460,7 +31518,9 @@
             "ext": "pdf",
             "bytes": 283010
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -31537,7 +31597,9 @@
             "ext": "jpg",
             "bytes": 66616
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -31638,7 +31700,9 @@
             "ext": "pdf",
             "bytes": 1090562
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -31697,7 +31761,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -31970,7 +32034,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32032,7 +32096,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32211,7 +32275,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32647,7 +32711,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32709,7 +32773,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32771,7 +32835,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32833,7 +32897,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32895,7 +32959,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -32957,7 +33021,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -33657,7 +33721,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -33719,7 +33783,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34037,7 +34101,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34099,7 +34163,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34161,7 +34225,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34223,7 +34287,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34285,7 +34349,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34448,7 +34512,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34510,7 +34574,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34572,7 +34636,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34719,7 +34783,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34781,7 +34845,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34843,7 +34907,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34905,7 +34969,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -34967,7 +35031,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35029,7 +35093,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35362,7 +35426,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35424,7 +35488,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35486,7 +35550,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35548,7 +35612,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35610,7 +35674,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35672,7 +35736,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35734,7 +35798,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35796,7 +35860,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -35959,7 +36023,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36253,7 +36317,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36315,7 +36379,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36377,7 +36441,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36439,7 +36503,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36709,7 +36773,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -36771,7 +36835,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37133,7 +37197,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37195,7 +37259,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37257,7 +37321,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37548,7 +37612,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37797,7 +37861,9 @@
             "ext": "jfif",
             "bytes": 79417
           }
-        ]
+        ],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -37856,7 +37922,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -37918,7 +37984,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -38073,7 +38139,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -38220,7 +38286,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -39224,7 +39290,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -39453,7 +39519,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -39515,7 +39581,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -40007,7 +40073,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -40756,7 +40822,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -40818,7 +40884,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -40880,7 +40946,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41127,7 +41193,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41189,7 +41255,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41251,7 +41317,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41375,7 +41441,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41437,7 +41503,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41576,7 +41642,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41638,7 +41704,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41700,7 +41766,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41762,7 +41828,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41824,7 +41890,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41886,7 +41952,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -41948,7 +42014,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42149,7 +42215,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42211,7 +42277,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42273,7 +42339,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42335,7 +42401,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42397,7 +42463,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42459,7 +42525,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42521,7 +42587,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42583,7 +42649,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -42786,7 +42852,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -43074,7 +43140,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -43245,7 +43311,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -43530,7 +43596,9 @@
         "file_count": 0,
         "total_bytes": 0,
         "zip_path": "downloads/RES-0110.zip",
-        "files": []
+        "files": [],
+        "remote_updated": false,
+        "missing_file_count": 0
       }
     },
     {
@@ -43882,7 +43950,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -43944,7 +44012,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44006,7 +44074,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44068,7 +44136,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44130,7 +44198,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44192,7 +44260,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44316,7 +44384,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44540,7 +44608,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44679,7 +44747,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -44888,7 +44956,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45027,7 +45095,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45151,7 +45219,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45213,7 +45281,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45352,7 +45420,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45414,7 +45482,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45476,7 +45544,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45623,7 +45691,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45685,7 +45753,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45747,7 +45815,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45809,7 +45877,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45871,7 +45939,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45933,7 +46001,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -45995,7 +46063,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46057,7 +46125,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46119,7 +46187,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46181,7 +46249,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46305,7 +46373,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46367,7 +46435,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46514,7 +46582,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46576,7 +46644,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46638,7 +46706,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46700,7 +46768,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46762,7 +46830,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46824,7 +46892,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46886,7 +46954,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -46948,7 +47016,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47151,7 +47219,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47213,7 +47281,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47509,7 +47577,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47725,7 +47793,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47787,7 +47855,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47849,7 +47917,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -47988,7 +48056,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48050,7 +48118,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48112,7 +48180,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48174,7 +48242,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48313,7 +48381,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48375,7 +48443,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48437,7 +48505,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48499,7 +48567,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48561,7 +48629,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -48623,7 +48691,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -49623,7 +49691,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -49794,7 +49862,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -49856,7 +49924,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -49980,7 +50048,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50042,7 +50110,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50344,7 +50412,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50406,7 +50474,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50468,7 +50536,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50623,7 +50691,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -50685,7 +50753,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51281,7 +51349,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51343,7 +51411,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51405,7 +51473,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51467,7 +51535,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51529,7 +51597,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51591,7 +51659,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51653,7 +51721,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51715,7 +51783,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51777,7 +51845,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51839,7 +51907,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -51901,7 +51969,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52080,7 +52148,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52307,7 +52375,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52369,7 +52437,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52431,7 +52499,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52493,7 +52561,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52555,7 +52623,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52617,7 +52685,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52679,7 +52747,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52741,7 +52809,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52803,7 +52871,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52865,7 +52933,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52927,7 +52995,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -52989,7 +53057,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53051,7 +53119,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53113,7 +53181,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53175,7 +53243,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53237,7 +53305,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53299,7 +53367,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53361,7 +53429,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53423,7 +53491,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53485,7 +53553,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53547,7 +53615,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53609,7 +53677,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53671,7 +53739,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53733,7 +53801,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53795,7 +53863,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53857,7 +53925,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53919,7 +53987,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -53981,7 +54049,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54043,7 +54111,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54182,7 +54250,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54361,7 +54429,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54548,7 +54616,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54610,7 +54678,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54922,7 +54990,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -54984,7 +55052,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55123,7 +55191,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55185,7 +55253,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55247,7 +55315,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55371,7 +55439,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55534,7 +55602,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55798,7 +55866,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -55961,7 +56029,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56023,7 +56091,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56085,7 +56153,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56490,7 +56558,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56552,7 +56620,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56614,7 +56682,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56676,7 +56744,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56738,7 +56806,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -56800,7 +56868,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57124,7 +57192,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57186,7 +57254,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57442,7 +57510,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57504,7 +57572,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57566,7 +57634,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57628,7 +57696,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57791,7 +57859,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57853,7 +57921,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -57992,7 +58060,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -58745,7 +58813,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -59102,7 +59170,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -59690,7 +59758,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -59845,7 +59913,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60077,7 +60145,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60232,7 +60300,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60294,7 +60362,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60433,7 +60501,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60525,7 +60593,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60587,7 +60655,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60649,7 +60717,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60711,7 +60779,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60773,7 +60841,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60835,7 +60903,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60897,7 +60965,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -60959,7 +61027,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61021,7 +61089,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61083,7 +61151,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61145,7 +61213,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61207,7 +61275,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61269,7 +61337,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61331,7 +61399,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61393,7 +61461,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61455,7 +61523,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61517,7 +61585,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61579,7 +61647,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61641,7 +61709,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []
@@ -61703,7 +61771,7 @@
       },
       "download": {
         "downloaded": false,
-        "reason": "auth_required",
+        "reason": "view_only_no_download",
         "file_count": 0,
         "total_bytes": 0,
         "files": []

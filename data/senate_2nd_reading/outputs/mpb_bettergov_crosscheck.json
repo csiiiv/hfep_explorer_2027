@@ -1,0 +1,149 @@
+{
+  "projects_path": "/home/temp/Code/BetterGovPH/provenance-explorers/senate_2nd_reading/data/bettergov/projects.parquet",
+  "projects_sha256": "7e257bff1882ed71d4a08052086cbe93631ee47bdf26ecd6b46826dcea1b925b",
+  "summary_path": "/home/temp/Code/BetterGovPH/provenance-explorers/senate_2nd_reading/data/bettergov/summary.json",
+  "summary_sha256": "2cc1b5b0394b57db6cd58f3e1f18c9e689da6269a3bf10978a1dcacf5f0ebe7f",
+  "pap": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+  "note": "BetterGov leaves pap/program null on added rows, so pap-filtered counts miss New Senate projects. Local classifier assigns program from Annex A-5 and is the source of the published sample lists.",
+  "pap_filtered": {
+    "count": 6072,
+    "r2_status": {
+      "renamed": 2022,
+      "unchanged": 1952,
+      "restored": 3,
+      "reduced": 1,
+      "cut": 1788,
+      "nep_only": 306
+    },
+    "status": {
+      "renamed": 2022,
+      "unchanged": 1952,
+      "restored": 3,
+      "reduced": 1,
+      "cut": 1788,
+      "nep_only": 306
+    }
+  },
+  "added_title_heuristic": {
+    "pattern": "multi[\\s-]*purpose|multipurpose|\\bmpb\\b|evacuation center|auditorium",
+    "count": 364,
+    "top10": [
+      {
+        "r2_php": 1000000000,
+        "r2_page": 183,
+        "r2_title": "CONSTRUCTION (COMPLETION) OF MULTI PURPOSE BUILDING, CABALANTIAN, BACOLOR, PAMPANGA (15.00241667, 120.6690833)",
+        "r2_id": "senate-r2-dpwh-16993"
+      },
+      {
+        "r2_php": 700000000,
+        "r2_page": 179,
+        "r2_title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING (VALENZUELA MEDICAL CENTER), BRGY. KARUHATAN, VALENZUELA CITY 14.689788, 120.977977",
+        "r2_id": "senate-r2-dpwh-16984"
+      },
+      {
+        "r2_php": 550000000,
+        "r2_page": 179,
+        "r2_title": "CONSTRUCTION OF LAON MULTI PURPOSE BUILDING WITH SITE DEVELOPMENT, BARANGAY VEINTE REALES, VALENZUELA CITY 14.716272, 120.967328",
+        "r2_id": "senate-r2-dpwh-16983"
+      },
+      {
+        "r2_php": 300000000,
+        "r2_page": 184,
+        "r2_title": "CONSTRUCTION OF MULTI-PURPOSE BUILDING (IMUS AUDITORIUM) AT MALAGASANG I-G, CITY OF IMUS, CAVITE, 14.390278, 120.921944",
+        "r2_id": "senate-r2-dpwh-17008"
+      },
+      {
+        "r2_php": 300000000,
+        "r2_page": 184,
+        "r2_title": "CONSTRUCTION/COMPLETION OF MULTI-PURPOSE BUILDING, SOUTHERN LUZON MULTI-SPECIALTY MEDICAL CENTER, TAYABAS CITY, QUEZON (14.002589\u00b0, 121.576748\u00b0)",
+        "r2_id": "senate-r2-dpwh-17010"
+      },
+      {
+        "r2_php": 300000000,
+        "r2_page": 186,
+        "r2_title": "CONSTRUCTION OF 3-STOREY MULTI-PURPOSE BUILDING, MASBATE CITY, MASBATE (12.372083, 123.623476)",
+        "r2_id": "senate-r2-dpwh-17018"
+      },
+      {
+        "r2_php": 250000000,
+        "r2_page": 186,
+        "r2_title": "COMPLETION OF MULTI-PURPOSE BUILDING, BARANGAY POBLACION, DUMALAG, CAPIZ, (11.305660N, 122.623142E)",
+        "r2_id": "senate-r2-dpwh-17022"
+      },
+      {
+        "r2_php": 250000000,
+        "r2_page": 179,
+        "r2_title": "CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING, GOVERNMENT CENTER, BARANGAY LOWER BICUTAN, TAGUIG CITY 14.491033,121.062747",
+        "r2_id": "senate-r2-dpwh-16970"
+      },
+      {
+        "r2_php": 232000000,
+        "r2_page": 179,
+        "r2_title": "CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING AT PAMAYANANG DIEGO SILANG AT BRGY. USUSAN, TAGUIG CITY 121.06156 14.526059",
+        "r2_id": "senate-r2-dpwh-16969"
+      },
+      {
+        "r2_php": 200000000,
+        "r2_page": 185,
+        "r2_title": "REHABILITATION OF MULTI-PURPOSE BUILDING (NAGA CITY PUBLIC MARKET), BARANGAYS SABANG AND IGUALDAD, NAGA CITY, CAMARINES SUR (13.621237, 123.183761)",
+        "r2_id": "senate-r2-dpwh-17015"
+      }
+    ]
+  },
+  "agency_status": {
+    "cut": {
+      "count": 3540,
+      "nep_php": 28269613750,
+      "house_php": 107213886750,
+      "senate_php": 0
+    },
+    "reduced": {
+      "count": 4,
+      "nep_php": 12814382000,
+      "house_php": 7339382000,
+      "senate_php": 4824382000
+    },
+    "raised": {
+      "count": 23,
+      "nep_php": 105285807000,
+      "house_php": 38015735000,
+      "senate_php": 66730573000
+    },
+    "added": {
+      "count": 1066,
+      "nep_php": 0,
+      "house_php": 0,
+      "senate_php": 51508452540
+    },
+    "restored": {
+      "count": 23,
+      "nep_php": 5700000000,
+      "house_php": 0,
+      "senate_php": 5430000000
+    },
+    "renamed": {
+      "count": 5288,
+      "nep_php": 134375637250,
+      "house_php": 133710452250,
+      "senate_php": 133710452250
+    },
+    "unchanged": {
+      "count": 38,
+      "nep_php": 866500000,
+      "house_php": 873899000,
+      "senate_php": 873899000
+    },
+    "untouched": {
+      "count": 7379,
+      "nep_php": 215641905000,
+      "house_php": 299922306000,
+      "senate_php": 299922306000
+    },
+    "nep_only": {
+      "count": 1318,
+      "nep_php": 69970229000,
+      "house_php": 0,
+      "senate_php": 0
+    }
+  }
+}

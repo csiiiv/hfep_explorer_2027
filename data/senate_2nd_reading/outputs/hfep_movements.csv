@@ -1,0 +1,236 @@
+status,category,region,scr_page,r2_page,scr_infra,scr_equip,scr_vehicle,scr_total,r2_infra,r2_equip,r2_vehicle,r2_total,delta_total,name,basis
+added,2. LGU Hospitals,National Capital Region,,2,0,0,0,0,500000000,0,0,500000000,500000000,Taguig-Pateros District Hospital,no SCR counterpart
+added,3. DOH Hospitals,National Capital Region,,5,0,0,0,0,0,200000000,0,200000000,200000000,National Kidney and Transplant Institute,no SCR counterpart
+added,3. DOH Hospitals,National Capital Region,,5,0,0,0,0,0,200000000,0,200000000,200000000,Philippine Heart Center,no SCR counterpart
+added,3. DOH Hospitals,Region V,,5,0,0,0,0,200000000,0,0,200000000,200000000,Bicol Regional Hospital and Medical Center,no SCR counterpart
+added,2. LGU Hospitals,Region V,,3,0,0,0,0,150000000,0,0,150000000,150000000,Camarines Norte Provincial Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region X,,4,0,0,0,0,150000000,0,0,150000000,150000000,Bukidnon Provincial Hospital - Maramag,no SCR counterpart
+added,2. LGU Hospitals,Region III,,3,0,0,0,0,100000000,0,0,100000000,100000000,Casiguran District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region III,,3,0,0,0,0,-50000000,-50000000,0,-100000000,-100000000,Guimba District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region V,,4,0,0,0,0,100000000,0,0,100000000,100000000,Labo District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region V,,4,0,0,0,0,100000000,0,0,100000000,100000000,Eastern Bicol Medical Center,no SCR counterpart
+dropped,3. DOH Hospitals,National Capital Region,5,,-100000000,0,0,-100000000,0,0,0,0,100000000,Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium,no 2R counterpart
+raised,2. LGU Hospitals,Region VII,3,4,15000000,0,0,15000000,100000000,0,0,100000000,85000000,Cebu Provincial Hospital - Carcar,same_name
+reduced,2. LGU Hospitals,Region VII,3,4,100000000,0,0,100000000,15000000,0,0,15000000,-85000000,Minglanilla District Hospital,same_name
+added,2. LGU Hospitals,Region III,,3,0,0,0,0,80000000,0,0,80000000,80000000,Sta. Maria Bulacan General Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region IV-B,,3,0,0,0,0,0,80000000,0,80000000,80000000,Sta. Cruz District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Negros Island Region,,4,0,0,0,0,0,70000000,0,70000000,70000000,Gov. Valeriano M. Gatuslao Memorial District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region X,,4,0,0,0,0,20000000,37690000,0,57690000,57690000,Bukidnon Provincial Hospital - Kalilangan,no SCR counterpart
+raised,3. DOH Hospitals,Region IV-A,5,5,50000000,0,0,50000000,100000000,0,0,100000000,50000000,Laguna Regional Hospital,same_name
+added,2. LGU Hospitals,Region III,,3,0,0,0,0,0,50000000,0,50000000,50000000,Batang Gapan Medical Center,no SCR counterpart
+added,2. LGU Hospitals,Region X,,4,0,0,0,0,50000000,0,0,50000000,50000000,Don Gregorio T. Lluch Hospital,no SCR counterpart
+added,2. LGU Hospitals,National Capital Region,,2,0,0,0,0,30000000,0,0,30000000,30000000,Ospital ng Maynila,no SCR counterpart
+added,2. LGU Hospitals,Region II,,3,0,0,0,0,30000000,0,0,30000000,30000000,Northwestern Cagayan District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region III,,3,0,0,0,0,0,30000000,0,30000000,30000000,City of San Fernando People's Hospital,no SCR counterpart
+reduced,2. LGU Hospitals,Region II,4,3,75000000,0,0,75000000,50000000,0,0,50000000,-25000000,Tumauini Community Hospital,same_name
+reduced,2. LGU Hospitals,Region III,2,3,100000000,0,0,100000000,75000000,0,0,75000000,-25000000,Bustos Community Hospital,same_name
+reduced,2. LGU Hospitals,Region III,2,3,100000000,0,0,100000000,75000000,0,0,75000000,-25000000,Ospital ng Marilao,same_name
+added,2. LGU Hospitals,Negros Island Region,,4,0,0,0,0,25000000,0,0,25000000,25000000,Bacolod City General Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region VII,,4,0,0,0,0,25000000,0,0,25000000,25000000,Cebu City Medical Center,no SCR counterpart
+added,3. DOH Hospitals,Region II,,5,0,0,0,0,25000000,0,0,25000000,25000000,Cagayan Valley Medical Center,no SCR counterpart
+added,8. Provision of Motor Vehicle,National Capital Region,,6,0,0,0,0,0,0,25000000,25000000,25000000,Central Office,no SCR counterpart
+dropped,2. LGU Hospitals,Region IV-A,3,,0,25000000,0,25000000,0,0,0,0,-25000000,Mauban Medical Center,no 2R counterpart
+reduced,2. LGU Hospitals,Region III,3,3,50000000,0,0,50000000,30000000,0,0,30000000,-20000000,Subic General Hospital,same_name
+reduced,2. LGU Hospitals,Region IV-A,3,3,0,100000000,0,100000000,0,80000000,0,80000000,-20000000,Rizal Provincial Hospital System,same_name
+reduced,2. LGU Hospitals,Region VIII,4,4,0,50000000,0,50000000,0,30000000,0,30000000,-20000000,Biliran Provincial Hospital,same_name
+raised,2. LGU Hospitals,Region VIII,3,4,0,20000000,0,20000000,0,40000000,0,40000000,20000000,Northern Samar Provincial Hospital,same_name
+raised,2. LGU Hospitals,Region X,4,4,30000000,0,0,30000000,50000000,0,0,50000000,20000000,Lanao del Norte Provincial Hospital,same_name
+raised,2. LGU Hospitals,Bangsamoro Autonomous Region In Muslim Mindanao,5,5,30000000,0,0,30000000,50000000,0,0,50000000,20000000,Lanao del Sur Provincial Hospital,same_name
+reduced,3. DOH Hospitals,National Capital Region,5,5,50000000,0,0,50000000,30000000,0,0,30000000,-20000000,East Avenue Medical Center,same_name
+reduced,2. LGU Hospitals,Cordillera Administrative Region (CAR),2,2,40000000,0,0,40000000,20000000,0,0,20000000,-20000000,Gabriela Mija Kim Medical Center Hospital,similar:81
+added,1. Primary Care Facilities,Region VI,,1,0,0,0,0,20000000,0,0,20000000,20000000,Maayon Primary Care Facility,no SCR counterpart
+added,2. LGU Hospitals,National Capital Region,,2,0,0,0,0,20000000,0,0,20000000,20000000,Ospital ng Sampaloc,no SCR counterpart
+added,2. LGU Hospitals,National Capital Region,,2,0,0,0,0,0,20000000,0,20000000,20000000,San Juan Medical Center,no SCR counterpart
+added,2. LGU Hospitals,Region IV-A,,3,0,0,0,0,0,20000000,0,20000000,20000000,Santa Rosa Community Hospital,no SCR counterpart
+added,1. Primary Care Facilities,Region III,,1,0,0,0,0,18000000,0,0,18000000,18000000,"Brgy San Rafael, San Narciso Super Health Center",no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,0,18000000,0,18000000,18000000,Metro Manila Center for Health Development,no SCR counterpart
+added,2. LGU Hospitals,Region VII,,4,0,0,0,0,15000000,0,0,15000000,15000000,Mandaue City Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region XI,,4,0,0,0,0,15000000,0,0,15000000,15000000,Carmen District Hospital,no SCR counterpart
+added,3. DOH Hospitals,National Capital Region,,5,0,0,0,0,15000000,0,0,15000000,15000000,Las Piñas General Hospital and Satellite Trauma Center,no SCR counterpart
+added,8. Provision of Motor Vehicle,Region VII,,6,0,0,0,0,0,0,15000000,15000000,15000000,Municipality of Catigbian,no SCR counterpart
+added,1. Primary Care Facilities,Region VII,,2,0,0,0,0,0,13800000,0,13800000,13800000,"Brgy. Poblacion Norte, Carmen, Bohol Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region IV-A,,1,0,0,0,0,0,12000000,0,12000000,12000000,"Poblacion 1, San Jose, Batangas Rural Health Unit",no SCR counterpart
+reduced,2. LGU Hospitals,Cordillera Administrative Region (CAR),2,2,50000000,0,0,50000000,40000000,0,0,40000000,-10000000,Benguet General Hospital,same_name
+raised,2. LGU Hospitals,Region II,4,3,0,50000000,0,50000000,0,60000000,0,60000000,10000000,"Gov. Faustino N. Dy, Sr. Memorial Hospital",same_name
+raised,2. LGU Hospitals,Region IV-A,3,3,0,20000000,0,20000000,0,30000000,0,30000000,10000000,Cainta Municipal Hospital,same_name
+reduced,2. LGU Hospitals,Region IX,4,4,30000000,20000000,0,50000000,20000000,20000000,0,40000000,-10000000,Mahayag Municipal Hospital,same_name
+raised,3. DOH Hospitals,National Capital Region,5,5,5000000,0,0,5000000,0,15000000,0,15000000,10000000,Lung Center of the Philippines,same_name
+reduced,2. LGU Hospitals,Region XIII,4,5,40000000,0,0,40000000,30000000,0,0,30000000,-10000000,Valentina Galido Plaza Memorial Hospital Main Building,same_name
+reduced,2. LGU Hospitals,Region XIII,4,5,40000000,0,0,40000000,30000000,0,0,30000000,-10000000,Democrito O. Plaza Memorial Hospital Annex Building I,same_name
+added,2. LGU Hospitals,Region IV-A,,3,0,0,0,0,0,10000000,0,10000000,10000000,Ospital ng Imus,no SCR counterpart
+added,2. LGU Hospitals,Region VII,,4,0,0,0,0,10000000,0,0,10000000,10000000,Tuburan District Hospital,no SCR counterpart
+added,2. LGU Hospitals,Region XI,,4,0,0,0,0,10000000,0,0,10000000,10000000,Samal District Hospital,no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,10000000,0,0,10000000,10000000,East Avenue Medical Center,no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,10000000,0,0,10000000,10000000,Jose R. Reyes Memorial Medical Center,no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,10000000,0,0,10000000,10000000,Lung Center of the Philippines,no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,10000000,0,0,10000000,10000000,Philippine Orthopedic Center,no SCR counterpart
+added,7. Other Health Care Facilities,National Capital Region,,6,0,0,0,0,10000000,0,0,10000000,10000000,San Lazaro Hospital,no SCR counterpart
+added,7. Other Health Care Facilities,Region VII,,6,0,0,0,0,10000000,0,0,10000000,10000000,Cebu South Medical Center,no SCR counterpart
+added,7. Other Health Care Facilities,Region VII,,6,0,0,0,0,10000000,0,0,10000000,10000000,Eversley Childs Sanitarium and General Hospital,no SCR counterpart
+added,3. DOH Hospitals,National Capital Region,,5,0,0,0,0,0,360000,8000000,8360000,8360000,Philippine Children's Medical Center,no SCR counterpart
+added,1. Primary Care Facilities,Region V,,1,0,0,0,0,8000000,0,0,8000000,8000000,"Batuan, Masbate Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region X,,1,0,0,0,0,8000000,0,0,8000000,8000000,"Damulog, Bukidnon Super Health Center",no SCR counterpart
+added,8. Provision of Motor Vehicle,Region XIII,,6,0,0,0,0,0,0,6000000,6000000,6000000,Municipality of Del Carmen,no SCR counterpart
+raised,3. DOH Hospitals,Region XI,5,5,25000000,0,0,25000000,30000000,0,0,30000000,5000000,Davao Regional Medical Center - Sawata,same_name
+added,1. Primary Care Facilities,Region IV-A,,1,0,0,0,0,5000000,0,0,5000000,5000000,"Cuenca, Batangas Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region VII,,2,0,0,0,0,5000000,0,0,5000000,5000000,"Ubay, Bohol Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region VII,,2,0,0,0,0,5000000,0,0,5000000,5000000,"Dauis, Bohol Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region VIII,,2,0,0,0,0,5000000,0,0,5000000,5000000,"Laoang, Northern Samar Super Health Center",no SCR counterpart
+added,8. Provision of Motor Vehicle,Region XI,,6,0,0,0,0,0,0,5000000,5000000,5000000,Municipality of Baganga,no SCR counterpart
+added,1. Primary Care Facilities,Region X,,1,0,0,0,0,4000000,0,0,4000000,4000000,"Brgy. Concepcion, Valencia, Bukidnon Barangay Health Station",no SCR counterpart
+added,2. LGU Hospitals,Region XIII,,5,0,0,0,0,4000000,0,0,4000000,4000000,Albor District Hospital,no SCR counterpart
+added,1. Primary Care Facilities,Region X,,2,0,0,0,0,0,2500000,0,2500000,2500000,"Pangantucan, Bukidnon Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region X,,2,0,0,0,0,0,2500000,0,2500000,2500000,"Balubal, Cagayan de Oro Super Health Center",no SCR counterpart
+added,1. Primary Care Facilities,Region X,,2,0,0,0,0,0,2500000,0,2500000,2500000,"Kauswagan, Cagayan de Oro Super Health Center",no SCR counterpart
+added,8. Provision of Motor Vehicle,Cordillera Administrative Region (CAR),,6,0,0,0,0,0,0,2500000,2500000,2500000,Municipality of Alfonso Lista,no SCR counterpart
+added,8. Provision of Motor Vehicle,Region VII,,6,0,0,0,0,0,0,2500000,2500000,2500000,Municipality of Maribojoc,no SCR counterpart
+renamed,1. Primary Care Facilities,Region V,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Brgy Fabrica, San Vicente, Camarines Norte BHS → Brgy Fabrica, San Vicente, Camarines Norte Barangay Health Station",same_name
+renamed,1. Primary Care Facilities,Region V,1,1,15000000,0,0,15000000,15000000,0,0,15000000,0,Labo BHS → Labo Barangay Health Station,same_name
+renamed,1. Primary Care Facilities,Region VI,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Brgy. Cadagmayan, Sta. Barbara, Iloilo BHS → Brgy. Cadagmayan, Sta. Barbara, Iloilo Barangay Health Station",same_name
+renamed,1. Primary Care Facilities,Region VI,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Brgy Punong, Iloilo City BHS → Brgy Punong, Iloilo City Barangay Health Station",same_name
+renamed,1. Primary Care Facilities,Region XI,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Brgy Zaragosa, Manay, Davao Oriental BHS → Brgy Zaragosa, Manay, Davao Oriental Barangay Health Station",same_name
+renamed,1. Primary Care Facilities,Region X,2,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Brgy Poblacion, Lagonglong, Misamis Oriental BHS → Brgy Poblacion, Lagonglong, Misamis Oriental Barangay Health Station",same_name
+same,1. Primary Care Facilities,Cordillera Administrative Region (CAR),1,1,20000000,0,0,20000000,20000000,0,0,20000000,0,Bangon Pilipinas Health Center,same_name
+renamed,1. Primary Care Facilities,Region V,1,1,15000000,0,0,15000000,15000000,0,0,15000000,0,Basud RHU → Basud Rural Health Unit,same_name
+renamed,1. Primary Care Facilities,Region V,1,1,15000000,0,0,15000000,15000000,0,0,15000000,0,Mercedes RHU → Mercedes Rural Health Unit,same_name
+renamed,1. Primary Care Facilities,Region X,1,1,10000000,0,0,10000000,10000000,0,0,10000000,0,Tudela RHU → Tudela Rural Health Unit,same_name
+renamed,1. Primary Care Facilities,Cordillera Administrative Region (CAR),1,1,0,10000000,0,10000000,0,10000000,0,10000000,0,Conner RHU → Conner Rural Health Unit,same_name
+renamed,1. Primary Care Facilities,Cordillera Administrative Region (CAR),1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Lagawe, Ifugao SHC → Lagawe, Ifugao Super Health Center",same_name
+renamed,1. Primary Care Facilities,Cordillera Administrative Region (CAR),1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Paracelis, Mt. Province SHC → Paracelis, Mt. Province Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region III,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Brgy. Sampaloc, San Miguel, Bulacan SHC → Brgy. Sampaloc, San Miguel, Bulacan Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"San Jose, Batangas SHC → San Jose, Batangas Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Balayan, Batangas SHC → Balayan, Batangas Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Famy, Laguna RHU → Famy, Laguna Rural Health Unit",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Buenavista, Quezon SHC → Buenavista, Quezon Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Mulanay, Quezon SHC → Mulanay, Quezon Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-A,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Baras, Rizal SHC → Baras, Rizal Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-B,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Mamburao, Occidental Mindoro SHC → Mamburao, Occidental Mindoro Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region IV-B,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Araceli , Palawan SHC → Araceli, Palawan Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region V,1,1,0,15000000,0,15000000,0,15000000,0,15000000,0,Manito RHU → Manito Rural Health Unit,same_name
+renamed,1. Primary Care Facilities,Region V,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Milaor, Camariens Sur RHU → Milaor, Camarines Sur Rural Health Unit",same_name
+renamed,1. Primary Care Facilities,Region V,1,1,0,2500000,0,2500000,0,2500000,0,2500000,0,"Caramoran, Catanduanes SHC → Caramoran, Catanduanes Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VI,1,1,5000000,0,0,5000000,5000000,0,0,5000000,0,"Batan, Aklan SHC → Batan, Aklan Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Brgy. Indayagan, Ma-ayon, Capiz SHC → Brgy. Indayagan, Ma-ayon, Capiz Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Brgy. Pawa, Panay, Capiz SHC → Brgy. Pawa, Panay, Capiz Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Tapaz, Capiz RHU → Tapaz, Capiz Rural Health Unit",same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,8000000,0,8000000,0,8000000,0,8000000,0,Mambusao SHC → Mambusao Super Health Center,same_name
+same,1. Primary Care Facilities,Region VI,1,2,0,10000000,0,10000000,0,10000000,0,10000000,0,San Dionisio Primary Care Facility,same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Oton, Iloilo SHC → Oton, Iloilo Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VI,1,2,0,5000000,0,5000000,0,5000000,0,5000000,0,Barotac Viejo SHC → Barotac Viejo Super Health Center,same_name
+renamed,1. Primary Care Facilities,Negros Island Region,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,Salvador Benedicto Super Health Center SHC → Salvador Benedicto Super Health Center Super Health Center,same_name
+renamed,1. Primary Care Facilities,Negros Island Region,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Ayungon, Negros Oriental SHC → Ayungon, Negros Oriental Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Mabini, Bohol SHC → Mabini, Bohol Super Health Center",same_name
+same,1. Primary Care Facilities,Region VII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,Tagbuelan Cebu Polyclinic,same_name
+renamed,1. Primary Care Facilities,Region VIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Lavezares, Northern Samar SHC → Lavezares, Northern Samar Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Hinundangan, Southern Leyte SHC → Hinundangan, Southern Leyte Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region VIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"St. Bernard, Southern Leyte SHC → St. Bernard, Southern Leyte Super Health Center",same_name
+same,1. Primary Care Facilities,Region IX,2,2,0,5000000,0,5000000,0,5000000,0,5000000,0,La Libertad Super Health Center,same_name
+renamed,1. Primary Care Facilities,Region X,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Kapatagan, Lanao del Norte SHC → Kapatagan, Lanao del Norte Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region X,2,2,5000000,0,0,5000000,5000000,0,0,5000000,0,"Poona Piagapo, Lanao del Norte RHU → Poona Piagapo, Lanao del Norte Rural Health Unit",same_name
+renamed,1. Primary Care Facilities,Region X,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Tagoloan, Lanao del Norte SHC → Tagoloan, Lanao del Norte Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region XI,2,2,5000000,0,0,5000000,5000000,0,0,5000000,0,"Calapagan, Lupon, Davao Oriental SHC → Calapagan, Lupon, Davao Oriental Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region XI,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Baganga, Davao Oriental SHC → Baganga, Davao Oriental Super Health Center",same_name
+same,1. Primary Care Facilities,Region XII,2,2,5000000,0,0,5000000,5000000,0,0,5000000,0,Norala Municipal Health Unit,same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,5000000,0,0,5000000,5000000,0,0,5000000,0,"Buevavista, Agusan del Norte RHU → Buenavista, Agusan del Norte Rural Health Unit",same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Veruela, Agusan del Sur SHC → Veruela, Agusan del Sur Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Sta. Josefa, Agusan del Sur SHC → Sta. Josefa, Agusan del Sur Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,2500000,0,2500000,0,2500000,0,2500000,0,"Alegria, Surigao del Norte SHC → Alegria, Surigao del Norte Super Health Center",same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,12500000,0,12500000,0,12500000,0,12500000,0,Washington PCF → Washington Primary Care Facility,same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,12500000,0,12500000,0,12500000,0,12500000,0,Taft PCF → Taft Primary Care Facility,same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,12500000,0,12500000,0,12500000,0,12500000,0,San Juan PCF → San Juan Primary Care Facility,same_name
+renamed,1. Primary Care Facilities,Region XIII,2,2,0,12492000,0,12492000,0,12492000,0,12492000,0,Luna PCF → Luna Primary Care Facility,same_name
+same,2. LGU Hospitals,Cordillera Administrative Region (CAR),2,2,0,10000000,0,10000000,0,10000000,0,10000000,0,Ifugao General Hospital,same_name
+same,2. LGU Hospitals,Cordillera Administrative Region (CAR),2,2,20000000,10000000,0,30000000,20000000,10000000,0,30000000,0,Bontoc General Hospital,same_name
+same,2. LGU Hospitals,Region I,2,3,0,50000000,0,50000000,0,50000000,0,50000000,0,Governor Roque B. Ablan Sr. Memorial Hospital,same_name
+same,2. LGU Hospitals,Region I,2,3,10000000,0,0,10000000,10000000,0,0,10000000,0,Lidlidda Infirmary Hospital,same_name
+same,2. LGU Hospitals,Region I,2,3,50000000,0,0,50000000,50000000,0,0,50000000,0,La Union Medical Hub,same_name
+renamed,2. LGU Hospitals,Region I,2,3,150000000,0,0,150000000,150000000,0,0,150000000,0,Eastern Pagasinan District Hospital Annex → Eastern Pangasinan District Hospital Annex,same_name
+same,2. LGU Hospitals,Region II,4,3,20000000,0,0,20000000,20000000,0,0,20000000,0,Alfonso Ponce Enrile Memorial District Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,15000000,0,0,15000000,15000000,0,0,15000000,0,Aparri Provincial Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,10000000,0,0,10000000,10000000,0,0,10000000,0,Gattaran Emergency Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,20000000,0,0,20000000,20000000,0,0,20000000,0,Matilde Olivas District Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,0,10000000,0,10000000,0,10000000,0,10000000,0,Roxas Community Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,50000000,0,0,50000000,50000000,0,0,50000000,0,Nueva Vizcaya Provincial Hospital,same_name
+same,2. LGU Hospitals,Region II,4,3,0,50000000,0,50000000,0,50000000,0,50000000,0,Diffun District Hospital,same_name
+same,2. LGU Hospitals,Region III,2,3,0,10000000,0,10000000,0,10000000,0,10000000,0,Mayor Isagani C. Pascual Hospital,same_name
+same,2. LGU Hospitals,Region III,2,3,60000000,0,0,60000000,60000000,0,0,60000000,0,Bongabon District Hospital,same_name
+same,2. LGU Hospitals,Region III,2,3,0,40000000,0,40000000,0,40000000,0,40000000,0,Eduardo L. Joson Memorial Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,50000000,56150000,0,106150000,50000000,56150000,0,106150000,0,Jose Songco Lapid District Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,15000000,0,0,15000000,15000000,0,0,15000000,0,Cojuangco Memorial District Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,15000000,0,0,15000000,15000000,0,0,15000000,0,Conception District Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,15000000,0,0,15000000,15000000,0,0,15000000,0,Gilberto O. Teodoro Memorial Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,15000000,0,0,15000000,15000000,0,0,15000000,0,La Paz Medicare and Community Hospital,same_name
+same,2. LGU Hospitals,Region III,3,3,50000000,0,0,50000000,50000000,0,0,50000000,0,Tarlac Provincial Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,0,42000000,0,42000000,0,42000000,0,42000000,0,Rosario District Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,75000000,0,0,75000000,75000000,0,0,75000000,0,General Emilio Aguinaldo Provincial Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,50000000,0,0,50000000,50000000,0,0,50000000,0,Silang Public Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,0,30000000,0,30000000,0,30000000,0,30000000,0,Calamba City Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,0,30000000,0,30000000,0,30000000,0,30000000,0,JP Rizal District Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,50000000,10000000,0,60000000,50000000,10000000,0,60000000,0,Laguna Medical Center,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,50000000,0,0,50000000,50000000,0,0,50000000,0,Luisiana District Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,0,30000000,0,30000000,0,30000000,0,30000000,0,San Pablo City District Hospital,same_name
+same,2. LGU Hospitals,Region IV-A,3,3,100000000,100000000,0,200000000,100000000,100000000,0,200000000,0,Quezon Provincial Hospital Network,same_name
+same,2. LGU Hospitals,Region IV-B,3,3,20000000,0,0,20000000,20000000,0,0,20000000,0,MIMAROPA Regional Hospital,same_name
+same,2. LGU Hospitals,Region IV-B,3,3,0,27550000,0,27550000,0,27550000,0,27550000,0,Naujan Community Hospital,same_name
+same,2. LGU Hospitals,Region IV-B,3,3,0,30000000,0,30000000,0,30000000,0,30000000,0,Oriental Mindoro Provincial Hospital,same_name
+same,2. LGU Hospitals,Region IV-B,3,3,0,16890000,0,16890000,0,16890000,0,16890000,0,Oriental Mindoro Southern District Hospital,same_name
+renamed,2. LGU Hospitals,Region IV-B,3,3,0,2500000,0,2500000,0,2500000,0,2500000,0,Araceli Dumaran District Hospital → Araceli-Dumaran District Hospital,same_name
+same,2. LGU Hospitals,Region V,3,3,10000000,1000000,0,11000000,10000000,1000000,0,11000000,0,Batan Infirmary,same_name
+same,2. LGU Hospitals,Region V,3,3,25000000,62000000,0,87000000,25000000,62000000,0,87000000,0,Dr. Lorenzo Ziga Memorial District Hospital,same_name
+same,2. LGU Hospitals,Region V,3,3,50000000,0,0,50000000,50000000,0,0,50000000,0,Camarines Norte Medical Center,same_name
+same,2. LGU Hospitals,Region V,3,4,0,100000000,0,100000000,0,100000000,0,100000000,0,Naga General Hospital,same_name
+same,2. LGU Hospitals,Region VI,3,4,0,25000000,0,25000000,0,25000000,0,25000000,0,Ibajay District Hospital,same_name
+same,2. LGU Hospitals,Region VI,3,4,25000000,0,0,25000000,25000000,0,0,25000000,0,Malay District Hospital,same_name
+same,2. LGU Hospitals,Region VI,3,4,10000000,0,0,10000000,10000000,0,0,10000000,0,Capiz General Hospital,same_name
+same,2. LGU Hospitals,Region VI,3,4,20000000,0,0,20000000,20000000,0,0,20000000,0,Roxas Memorial Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VI,3,4,60000000,0,0,60000000,60000000,0,0,60000000,0,Jesus M. Colmenares District Hospital,same_name
+same,2. LGU Hospitals,Negros Island Region,3,4,0,50000000,0,50000000,0,50000000,0,50000000,0,Teresita Jalandoni Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VII,3,4,0,50000000,0,50000000,0,50000000,0,50000000,0,President Carlos P. Garcia Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VII,3,4,100000000,0,0,100000000,100000000,0,0,100000000,0,Cebu Provincial Hospital - Danao,same_name
+same,2. LGU Hospitals,Region VII,3,4,0,40000000,0,40000000,0,40000000,0,40000000,0,Enan Mendiola Chiong Memorial Hospital,same_name
+renamed,2. LGU Hospitals,Region VII,3,4,50000000,0,0,50000000,50000000,0,0,50000000,0,Cebu City Medical Center (Cebu City) → Cebu City Medical Center - Cebu City,same_name
+same,2. LGU Hospitals,Region VIII,3,4,100000000,0,0,100000000,100000000,0,0,100000000,0,Eastern Samar Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VIII,3,4,0,50000000,0,50000000,0,50000000,0,50000000,0,Leyte Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VIII,3,4,50000000,0,0,50000000,50000000,0,0,50000000,0,Southern Leyte Provincial Hospital,same_name
+same,2. LGU Hospitals,Region VIII,3,4,70000000,30000000,0,100000000,70000000,30000000,0,100000000,0,Samar Provincial Hospital,same_name
+same,2. LGU Hospitals,Region IX,4,4,10000000,0,0,10000000,10000000,0,0,10000000,0,Labason District Hospital,same_name
+renamed,2. LGU Hospitals,Region IX,4,4,0,15000000,0,15000000,0,15000000,0,15000000,0,Labangan MunIcipal Infirmary → Labangan Municipal Infirmary,same_name
+same,2. LGU Hospitals,Region IX,4,4,25000000,25000000,0,50000000,25000000,25000000,0,50000000,0,Zamboanga Del Sur First District Hospital,same_name
+same,2. LGU Hospitals,Region IX,4,4,25000000,25000000,0,50000000,25000000,25000000,0,50000000,0,Zamboanga Del Sur Second District Hospital,same_name
+same,2. LGU Hospitals,Region IX,4,4,70000000,0,0,70000000,70000000,0,0,70000000,0,Alicia District Hospital,same_name
+same,2. LGU Hospitals,Region IX,4,4,0,30000000,0,30000000,0,30000000,0,30000000,0,Dr. George Tocao Hofer Medical Center,same_name
+same,2. LGU Hospitals,Region IX,4,4,25000000,0,0,25000000,25000000,0,0,25000000,0,Malangas Emergency Infirmary,same_name
+same,2. LGU Hospitals,Region X,4,4,10000000,0,0,10000000,10000000,0,0,10000000,0,San Fernando Provincial Hospital,same_name
+same,2. LGU Hospitals,Region X,4,4,0,70000000,0,70000000,0,70000000,0,70000000,0,Asenso Misamis Occidental Medical Center,same_name
+same,2. LGU Hospitals,Region XI,4,4,15000000,0,0,15000000,15000000,0,0,15000000,0,Davao del Norte Hospital - Kapalong,same_name
+same,2. LGU Hospitals,Region XI,4,5,0,50000000,0,50000000,0,50000000,0,50000000,0,Davao del Sur Provincial Hospital,same_name
+same,2. LGU Hospitals,Region XI,4,5,0,50000000,0,50000000,0,50000000,0,50000000,0,Davao Oriental Provincial Medical Center,same_name
+same,2. LGU Hospitals,Region XII,4,5,0,100000000,0,100000000,0,100000000,0,100000000,0,Cotabato Provincial Hospital,same_name
+same,2. LGU Hospitals,Region XII,4,5,0,10000000,0,10000000,0,10000000,0,10000000,0,Dr. Jorge Royeca City Hospital (General Santos City),same_name
+same,2. LGU Hospitals,Region XII,4,5,0,10000000,0,10000000,0,10000000,0,10000000,0,Lake Sebu Community Health Care Complex,same_name
+same,2. LGU Hospitals,Region XII,4,5,50000000,50000000,0,100000000,50000000,50000000,0,100000000,0,South Cotabato Provincial Hospital,same_name
+same,2. LGU Hospitals,Region XII,4,5,20000000,0,0,20000000,20000000,0,0,20000000,0,Surallah Community Hospital,same_name
+same,2. LGU Hospitals,Region XII,4,5,0,25000000,0,25000000,0,25000000,0,25000000,0,Tampakan General Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,77000000,0,77000000,0,77000000,0,77000000,0,Agusan Del Norte Provincial Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Cortes Municipal Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Hinatuan District Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Lianga District Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Lingig Community Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Madrid District Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,Marihatag District Hospital,same_name
+same,2. LGU Hospitals,Region XIII,4,5,0,8000000,0,8000000,0,8000000,0,8000000,0,San Miguel Community Hospital,same_name
+same,2. LGU Hospitals,Bangsamoro Autonomous Region In Muslim Mindanao,4,5,80000000,0,0,80000000,80000000,0,0,80000000,0,Basilan Medical Center,same_name
+same,2. LGU Hospitals,Bangsamoro Autonomous Region In Muslim Mindanao,5,5,0,50000000,0,50000000,0,50000000,0,50000000,0,Tawi-Tawi Provincial Hospital,same_name
+realigned,2. LGU Hospitals,Bangsamoro Autonomous Region In Muslim Mindanao,5,5,50000000,0,0,50000000,0,50000000,0,50000000,0,Maguindanao Provincial Hospital,same_name
+same,3. DOH Hospitals,National Capital Region,5,5,-100000000,200000000,0,100000000,-100000000,200000000,0,100000000,0,Valenzuela Medical Center,same_name
+same,3. DOH Hospitals,Region III,5,5,50000000,0,0,50000000,50000000,0,0,50000000,0,Bataan General Hospital and Medical Center,same_name
+same,3. DOH Hospitals,Region III,5,5,50000000,176400000,0,226400000,50000000,176400000,0,226400000,0,Joni Villanueva General Hospital,same_name
+same,3. DOH Hospitals,Negros Island Region,5,5,0,50000000,0,50000000,0,50000000,0,50000000,0,Corazon Locsin Montelibano Memorial Regional Hospital,same_name
+same,3. DOH Hospitals,Region X,5,5,50000000,0,0,50000000,50000000,0,0,50000000,0,Northern Mindanao Medical Center,same_name
+same,3. DOH Hospitals,Region XI,5,5,25000000,0,0,25000000,25000000,0,0,25000000,0,Davao Occidental General Hospital,same_name
+same,7. Other Health Care Facilities,Region XIII,5,6,5000000,0,0,5000000,5000000,0,0,5000000,0,Cagwait Dialysis Center,same_name
+same,8. Provision of Motor Vehicle,Region I,5,6,0,0,2500000,2500000,0,0,2500000,2500000,0,Municipality of Santo Domingo,same_name
+same,8. Provision of Motor Vehicle,Region XII,5,6,0,0,2500000,2500000,0,0,2500000,2500000,0,Municipality of Polomolok,same_name
+same,2. LGU Hospitals,Region XIII,4,5,30000000,20000000,0,50000000,30000000,20000000,0,50000000,0,Siargao Island Medical Center,reclassified
+split,2. LGU Hospitals,Region X,4,4,25000000,43418000,0,68418000,25000000,43418000,0,68418000,0,Misamis Oriental Provincial Hospitals → 8 rows,umbrella: Misamis Oriental Provincial Hospitals
+split,2. LGU Hospitals,Region XI,4,4,0,75000000,0,75000000,0,75000000,0,75000000,0,Davao de Oro Provincial Hospitals → 1 rows,umbrella: Davao de Oro Provincial Hospitals

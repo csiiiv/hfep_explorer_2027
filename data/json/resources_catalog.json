@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T01:35:47.860310+00:00",
+  "generated_at": "2026-11-26T22:53:01.001982+00:00",
   "counts": {
     "total_resources": 318,
     "downloaded": 180,
@@ -9331,7 +9331,7 @@
       ],
       "download": {
         "status": "error",
-        "downloaded_at": "2026-11-25T14:59:32.200282+00:00",
+        "downloaded_at": "2026-11-26T07:44:27.984966+00:00",
         "local_dir": "downloads/RES-0061",
         "file_count": 0,
         "zip": null,
@@ -34112,7 +34112,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:37.542371+00:00",
+        "local_dir": "downloads/RES-0200",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=12WKGmHgtD9fxGCyG-CypxMNzejYG4jalu2mmcuJECEw: 2026/11/26 15:44:36 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:37 ERROR : HFEP-BP-Caraga Regional Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:37 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"12WKGmHgtD9fxGCyG-CypxMNzejYG4jalu2mmcuJECEw\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0200/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34144,7 +34151,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:39.481920+00:00",
+        "local_dir": "downloads/RES-0201",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=12bxhfAzEFEKN3cAQe_Ov5Riop5Cx0zaRUpFqmJTP5ws: 2026/11/26 15:44:38 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:39 ERROR : HFEP-BP-Vicente Sotto Memorial Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:39 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"12bxhfAzEFEKN3cAQe_Ov5Riop5Cx0zaRUpFqmJTP5ws\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0201/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34176,7 +34190,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:41.109852+00:00",
+        "local_dir": "downloads/RES-0202",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=12fPp-vC_9KIFZYsxh_cqRaRqvJTDMFWwtpZfEW2ghic: 2026/11/26 15:44:40 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:41 ERROR : HFEP-BP-Valenzuela Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:41 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"12fPp-vC_9KIFZYsxh_cqRaRqvJTDMFWwtpZfEW2ghic\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0202/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34224,7 +34245,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:43.010872+00:00",
+        "local_dir": "downloads/RES-0203",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=133bJ9TPxq6lXgeyRxVwC5N57HXIpDZ-L9B76l61hZ0Y: 2026/11/26 15:44:41 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:43 ERROR : HFEP-BP-Ilocos Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"133bJ9TPxq6lXgeyRxVwC5N57HXIpDZ-L9B76l61hZ0Y\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0203/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34256,7 +34284,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:44.881211+00:00",
+        "local_dir": "downloads/RES-0204",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=13RiVfc4wXLIsnyZDjaENyRmFp0HwRuTvrLqkXHWrn6M: 2026/11/26 15:44:43 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:44 ERROR : HFEP-BP-Ilocos Training and Regional Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:44 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"13RiVfc4wXLIsnyZDjaENyRmFp0HwRuTvrLqkXHWrn6M\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0204/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34288,7 +34323,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:46.725037+00:00",
+        "local_dir": "downloads/RES-0205",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=13sA3hrCSmMZAaXJPWCJRwjoAD6EEoBjQNo6TNNxg7l8: 2026/11/26 15:44:45 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:46 ERROR : HFEP-BP-Basilan General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:46 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"13sA3hrCSmMZAaXJPWCJRwjoAD6EEoBjQNo6TNNxg7l8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0205/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34320,7 +34362,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:48.380616+00:00",
+        "local_dir": "downloads/RES-0206",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=14NqPnISfi87uiW8oEksK_MSkvmZ8rDOmHgWpyh5OPGg: 2026/11/26 15:44:47 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:48 ERROR : HFEP-BP-Gov. Celestino Gallares Memorial Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:48 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"14NqPnISfi87uiW8oEksK_MSkvmZ8rDOmHgWpyh5OPGg\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0206/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34352,7 +34401,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:50.000918+00:00",
+        "local_dir": "downloads/RES-0207",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=15U5moLqB-cQnefqCzp1ds9ZadnEQFNVrA4tj_cEWv-0: 2026/11/26 15:44:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:49 ERROR : HFEP-BP-Culion Sanitarium and General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:49 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"15U5moLqB-cQnefqCzp1ds9ZadnEQFNVrA4tj_cEWv-0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0207/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34384,7 +34440,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:51.747155+00:00",
+        "local_dir": "downloads/RES-0208",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=16L5JIn_yAWkiu_m3nfuSLK3VczYuw9dC87DSJ-U_Rto: 2026/11/26 15:44:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:51 ERROR : HFEP-BP-Rizal Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:51 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"16L5JIn_yAWkiu_m3nfuSLK3VczYuw9dC87DSJ-U_Rto\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0208/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34416,7 +34479,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:44:53.585273+00:00",
+        "local_dir": "downloads/RES-0209",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=17-Iitg2w3ESzbXx5jaleMv6iKX_vCOol7XZohmO-YiY: 2026/11/26 15:44:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:44:53 ERROR : HFEP-BP-Western Visayas Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:44:53 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"17-Iitg2w3ESzbXx5jaleMv6iKX_vCOol7XZohmO-YiY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0209/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34448,7 +34518,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:30.806293+00:00",
+        "local_dir": "downloads/RES-0210",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=18ntpLoigUYgim1h7cHfyp9ZqcH5rjqZ50W1nTgBWZhY: 2026/11/26 15:44:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:30 ERROR : HFEP-BP-Dr. Jose Rizal Memorial Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:30 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"18ntpLoigUYgim1h7cHfyp9ZqcH5rjqZ50W1nTgBWZhY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0210/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34480,7 +34557,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:32.710060+00:00",
+        "local_dir": "downloads/RES-0211",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=18prWpRF4dasey4OXtQafvdBF-HAnrtIJKJoNEiKaRmc: 2026/11/26 15:45:31 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:32 ERROR : HFEP-BP-Western Visayas Sanitarium and General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:32 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"18prWpRF4dasey4OXtQafvdBF-HAnrtIJKJoNEiKaRmc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0211/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34512,7 +34596,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:34.356802+00:00",
+        "local_dir": "downloads/RES-0212",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=19GPzvk6buyv5iW2n0dxbiyzAzHV4zkvw4Ho0JJFTCxE: 2026/11/26 15:45:33 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:34 ERROR : HFEP-BP-Philippine Heart Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:34 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"19GPzvk6buyv5iW2n0dxbiyzAzHV4zkvw4Ho0JJFTCxE\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0212/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34544,7 +34635,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:36.154164+00:00",
+        "local_dir": "downloads/RES-0213",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=19joBNKfTTdlwLHLSW2_1a8W4d6ohKQnohZ9DkmV9zEI: 2026/11/26 15:45:35 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:36 ERROR : HFEP-BP-Zamboanga City Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:36 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"19joBNKfTTdlwLHLSW2_1a8W4d6ohKQnohZ9DkmV9zEI\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0213/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34576,7 +34674,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:37.982450+00:00",
+        "local_dir": "downloads/RES-0214",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1AA1Gi5C2lnjsFmz8g4MWHkAJGPqPLJeIPubzuJbpEVY: 2026/11/26 15:45:36 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:37 ERROR : HFEP-BP-San Lazaro Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:37 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1AA1Gi5C2lnjsFmz8g4MWHkAJGPqPLJeIPubzuJbpEVY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0214/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34608,7 +34713,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:39.940308+00:00",
+        "local_dir": "downloads/RES-0215",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1AR4fqPqVFb92usUQC5gby-8lIT160hex8GAa_9iT_s0: 2026/11/26 15:45:38 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:39 ERROR : HFEP-BP-DATRC Malagos, Davao.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:39 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1AR4fqPqVFb92usUQC5gby-8lIT160hex8GAa_9iT_s0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0215/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34640,7 +34752,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:41.816643+00:00",
+        "local_dir": "downloads/RES-0216",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1B2Er-rt_s_BvSww808Jghvq7pOCLaZGGvpMkLguYjvc: 2026/11/26 15:45:40 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:41 ERROR : HFEP-BP-San Lorenzo Ruiz General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:41 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1B2Er-rt_s_BvSww808Jghvq7pOCLaZGGvpMkLguYjvc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0216/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34672,7 +34791,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:43.706080+00:00",
+        "local_dir": "downloads/RES-0217",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1BqRmsrNmVP6fO_TYOE9LdwNBhfvNW7qIjH0kknUuKA4: 2026/11/26 15:45:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:43 ERROR : HFEP-BP-Siargao Island Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1BqRmsrNmVP6fO_TYOE9LdwNBhfvNW7qIjH0kknUuKA4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0217/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34704,7 +34830,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:45.678297+00:00",
+        "local_dir": "downloads/RES-0218",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1CP01YWjJ54TkKgZcsAKy6D3Am5VzzTm3qj1L7oEJbGo: 2026/11/26 15:45:44 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:45 ERROR : HFEP-BP-Northeastern Misamis General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:45 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1CP01YWjJ54TkKgZcsAKy6D3Am5VzzTm3qj1L7oEJbGo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0218/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34736,7 +34869,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:48.165024+00:00",
+        "local_dir": "downloads/RES-0219",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1EdXdfHEIt7FSBQz0oS4_3XKLeCtrNLB492t2xOixeHo: 2026/11/26 15:45:46 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:48 ERROR : HFEP-BP-Corazon Locsin Montelibano Memorial Regional Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:48 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1EdXdfHEIt7FSBQz0oS4_3XKLeCtrNLB492t2xOixeHo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0219/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34768,7 +34908,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:50.077777+00:00",
+        "local_dir": "downloads/RES-0220",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Ftqxe7ekfLdA1FkWqm92ZlLADIbAAV40i0vpELISV-E: 2026/11/26 15:45:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:50 ERROR : HFEP-BP-Dr. Paulino J. Garcia Memorial Research & Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:50 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Ftqxe7ekfLdA1FkWqm92ZlLADIbAAV40i0vpELISV-E\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0220/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34814,7 +34961,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:51.844111+00:00",
+        "local_dir": "downloads/RES-0221",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1GvS_jeLz_yheVv410uQh5Oqib6oD_sCny1w8mX2WkNM: 2026/11/26 15:45:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:51 ERROR : HFEP-BP-Metro Manila Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:51 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1GvS_jeLz_yheVv410uQh5Oqib6oD_sCny1w8mX2WkNM\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0221/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34846,7 +35000,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:45:53.478263+00:00",
+        "local_dir": "downloads/RES-0222",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Hu3cydiDKSW8HZOSqIy1hhOMNCexTIrD4tut0mIOErQ: 2026/11/26 15:45:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:45:53 ERROR : HFEP-BP-DATRC Tagaytay.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:45:53 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Hu3cydiDKSW8HZOSqIy1hhOMNCexTIrD4tut0mIOErQ\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0222/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34878,7 +35039,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:04.569172+00:00",
+        "local_dir": "downloads/RES-0223",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1IC34eIBg3Qjk1cUJuyhIde7awjXBsCXF7Az96o96Tps: 2026/11/26 15:45:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:04 ERROR : HFEP-BP-Ospital ng Palawan.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:04 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1IC34eIBg3Qjk1cUJuyhIde7awjXBsCXF7Az96o96Tps\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0223/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -34910,7 +35078,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:40.184845+00:00",
+        "local_dir": "downloads/RES-0224",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1IoPD3_0EYZLDaM-fxR3kNDCLjy5vV_Bz8qnstX8r6kc: 2026/11/26 15:46:05 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:40 ERROR : HFEP-BP-National Center for Mental Health.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:40 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1IoPD3_0EYZLDaM-fxR3kNDCLjy5vV_Bz8qnstX8r6kc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0224/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35078,7 +35253,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:42.027020+00:00",
+        "local_dir": "downloads/RES-0225",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1KA-UDlUQUXiw2TOyWhHBt5V6P1jOET-l-gCiG6uwWjQ: 2026/11/26 15:46:40 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:42 ERROR : HFEP-BP-Northern Mindanao Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:42 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1KA-UDlUQUXiw2TOyWhHBt5V6P1jOET-l-gCiG6uwWjQ\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0225/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35110,7 +35292,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:43.807457+00:00",
+        "local_dir": "downloads/RES-0226",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1KiQjE5PcWUovS6YZClimIXoYSDMl-bsjbtGZALsDfA4: 2026/11/26 15:46:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:43 ERROR : HFEP-BP-Eastern Visayas Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1KiQjE5PcWUovS6YZClimIXoYSDMl-bsjbtGZALsDfA4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0226/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35142,7 +35331,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:45.713824+00:00",
+        "local_dir": "downloads/RES-0227",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Kmc42JH1CmAPJicuNE3sNjxi969vMIT1yVpOEfd_WTc: 2026/11/26 15:46:44 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:45 ERROR : HFEP-BP-St. Anthony Mother and Child Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:45 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Kmc42JH1CmAPJicuNE3sNjxi969vMIT1yVpOEfd_WTc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0227/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35174,7 +35370,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:47.793550+00:00",
+        "local_dir": "downloads/RES-0228",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1KzGf4yaCQj6QZjtOhrKkdxrntKo44EaOvxBN91fkfss: 2026/11/26 15:46:46 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:47 ERROR : HFEP-BP-Don Emilio del Valle Memorial Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:47 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1KzGf4yaCQj6QZjtOhrKkdxrntKo44EaOvxBN91fkfss\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0228/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35206,7 +35409,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:49.645604+00:00",
+        "local_dir": "downloads/RES-0229",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1MtPvbx_JERDFe48Qj8U4Ly2-TzzWiAVe55ztrma72D4: 2026/11/26 15:46:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:49 ERROR : HFEP-BP-Philippine Orthopedic Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:49 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1MtPvbx_JERDFe48Qj8U4Ly2-TzzWiAVe55ztrma72D4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0229/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35238,7 +35448,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:51.432036+00:00",
+        "local_dir": "downloads/RES-0230",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1MyT4Nib7_JLsL1m5QNwblCFui8IABx0Qpo4ltgCAqKI: 2026/11/26 15:46:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:51 ERROR : HFEP-BP-DATRC Dulag, Leyte.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:51 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1MyT4Nib7_JLsL1m5QNwblCFui8IABx0Qpo4ltgCAqKI\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0230/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35329,7 +35546,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:53.097137+00:00",
+        "local_dir": "downloads/RES-0231",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1NGis1t5SrJv7r7_8gqdvUM3pt1Ofrah6M9sJ-DIfspU: 2026/11/26 15:46:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:53 ERROR : HFEP-BP-MIMAROPA Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:53 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1NGis1t5SrJv7r7_8gqdvUM3pt1Ofrah6M9sJ-DIfspU\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0231/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35361,7 +35585,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:46:54.752763+00:00",
+        "local_dir": "downloads/RES-0232",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1NRo_9Yr4yVMGNAGMqYaqdUzsGMtfMmPrDVZMjW9yyBo: 2026/11/26 15:46:53 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:46:54 ERROR : HFEP-BP-Talavera General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:46:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1NRo_9Yr4yVMGNAGMqYaqdUzsGMtfMmPrDVZMjW9yyBo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0232/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35646,7 +35877,14 @@
           "status": "gab_inserted"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:34.291939+00:00",
+        "local_dir": "downloads/RES-0233",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Nje4YV8IbdQMq1cwBlhU1AlnqmGnIj3ZVBvtYEHLvP0: 2026/11/26 15:46:55 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:34 ERROR : HFEP-BP-Davao Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:34 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Nje4YV8IbdQMq1cwBlhU1AlnqmGnIj3ZVBvtYEHLvP0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0233/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35678,7 +35916,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:35.929931+00:00",
+        "local_dir": "downloads/RES-0234",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1NosdUNykBmTdi78cM88K51hr0Xnf0V3gqk0quMgG1TY: 2026/11/26 15:47:34 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:35 ERROR : HFEP-BP-DATRC Alabel Sarangani.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:35 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1NosdUNykBmTdi78cM88K51hr0Xnf0V3gqk0quMgG1TY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0234/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -35919,7 +36164,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:37.654976+00:00",
+        "local_dir": "downloads/RES-0235",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1OpOlMtpmFQXg-B-eALKmcdJyGOiuuAp4mXIqSQXKVLI: 2026/11/26 15:47:36 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:37 ERROR : HFEP-BP-Western Visayas Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:37 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1OpOlMtpmFQXg-B-eALKmcdJyGOiuuAp4mXIqSQXKVLI\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0235/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36158,7 +36410,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:39.575221+00:00",
+        "local_dir": "downloads/RES-0236",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1P-LsIKZt89_1YiVZK7eHDJQDDYeQpCY8YEeEO80ROuM: 2026/11/26 15:47:38 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:39 ERROR : HFEP-BP-CALABARZON Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:39 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1P-LsIKZt89_1YiVZK7eHDJQDDYeQpCY8YEeEO80ROuM\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0236/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36190,7 +36449,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:41.575748+00:00",
+        "local_dir": "downloads/RES-0237",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1PC-eu-vpXN-911XUOgBf8Pu3kmODiJrQP4d-Pt-FNwA: 2026/11/26 15:47:40 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:41 ERROR : HFEP-BP-Northern Mindanao Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:41 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1PC-eu-vpXN-911XUOgBf8Pu3kmODiJrQP4d-Pt-FNwA\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0237/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36222,7 +36488,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:43.318060+00:00",
+        "local_dir": "downloads/RES-0238",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1PEWcTjKVQePxwEs6cuE5EezmlSZDnTDH0rHbD9RFPQ8: 2026/11/26 15:47:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:43 ERROR : HFEP-BP-Quirino Memorial Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1PEWcTjKVQePxwEs6cuE5EezmlSZDnTDH0rHbD9RFPQ8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0238/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36254,7 +36527,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:45.047252+00:00",
+        "local_dir": "downloads/RES-0239",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1PRictMB5FVBm0p3_3qqfolJMBwsx98krskI_qRrbkvY: 2026/11/26 15:47:43 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:45 ERROR : HFEP-BP-Batangas Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:45 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1PRictMB5FVBm0p3_3qqfolJMBwsx98krskI_qRrbkvY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0239/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36286,7 +36566,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:46.826017+00:00",
+        "local_dir": "downloads/RES-0240",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Puw3MjmFYX03kHJV41ca2KN3dOuIvgvm2BbVGV648TM: 2026/11/26 15:47:45 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:46 ERROR : HFEP-BP-Batanes General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:46 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Puw3MjmFYX03kHJV41ca2KN3dOuIvgvm2BbVGV648TM\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0240/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36439,7 +36726,14 @@
           "status": "gab_inserted"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:48.587812+00:00",
+        "local_dir": "downloads/RES-0241",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1QCYzKBTGgnE-CH_9HDI00GR1ozXZUkYBd0KAqa305zU: 2026/11/26 15:47:47 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:48 ERROR : HFEP-BP-Central Visayas Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:48 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1QCYzKBTGgnE-CH_9HDI00GR1ozXZUkYBd0KAqa305zU\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0241/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36543,7 +36837,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:50.579953+00:00",
+        "local_dir": "downloads/RES-0242",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1R4CmPib5MZtolpTtcOeiKjW4tCMcGiYUre_MHmASqQU: 2026/11/26 15:47:49 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:50 ERROR : HFEP-BP-Cagayan Valley Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:50 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1R4CmPib5MZtolpTtcOeiKjW4tCMcGiYUre_MHmASqQU\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0242/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36575,7 +36876,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:52.285000+00:00",
+        "local_dir": "downloads/RES-0243",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1SBMGk9ceeDCqQaQLbHEwfaDvVybb9HcTEg68MMyMAqk: 2026/11/26 15:47:51 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:52 ERROR : HFEP-BP-Conrado F. Estrella Regional Medical and Trauma Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:52 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1SBMGk9ceeDCqQaQLbHEwfaDvVybb9HcTEg68MMyMAqk\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0243/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36607,7 +36915,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:47:54.046096+00:00",
+        "local_dir": "downloads/RES-0244",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1SDTaUiqTcXvxT6NG_BSasAoeTgpNqWUmcOB6Xj1N0s8: 2026/11/26 15:47:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:47:54 ERROR : HFEP-BP-DATRC Ilagan, Isabela.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:47:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1SDTaUiqTcXvxT6NG_BSasAoeTgpNqWUmcOB6Xj1N0s8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0244/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36639,7 +36954,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:30.581456+00:00",
+        "local_dir": "downloads/RES-0245",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1SmxuoNzwqlE8jRqDzYP0kI7MqsxD9-aAcZqOqBdzMEo: 2026/11/26 15:47:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:30 ERROR : HFEP-BP-DATRC Pilar, Bataan.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:30 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1SmxuoNzwqlE8jRqDzYP0kI7MqsxD9-aAcZqOqBdzMEo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0245/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36671,7 +36993,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:32.304697+00:00",
+        "local_dir": "downloads/RES-0246",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Tsi24vZT2YSBKgf96ZbeNxZYJivcWdVlB9dHfzfNofs: 2026/11/26 15:48:31 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:32 ERROR : HFEP-BP-Cotabato Regional and Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:32 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Tsi24vZT2YSBKgf96ZbeNxZYJivcWdVlB9dHfzfNofs\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0246/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36703,7 +37032,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:34.149715+00:00",
+        "local_dir": "downloads/RES-0247",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1TxMxfnFDJ6PqHkGYXYIBiFXzh30ZnWh-HMLDDGFLG7I: 2026/11/26 15:48:32 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:34 ERROR : HFEP-BP-MEGA DATRC.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:34 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1TxMxfnFDJ6PqHkGYXYIBiFXzh30ZnWh-HMLDDGFLG7I\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0247/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36735,7 +37071,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:36.014099+00:00",
+        "local_dir": "downloads/RES-0248",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1U0cxbMkMaHJ1J5fpxOI27GFSkxdjxSDFeR-dJyACkoU: 2026/11/26 15:48:34 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:36 ERROR : HFEP-BP-Amai Pakpak Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:36 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1U0cxbMkMaHJ1J5fpxOI27GFSkxdjxSDFeR-dJyACkoU\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0248/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36767,7 +37110,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:37.803744+00:00",
+        "local_dir": "downloads/RES-0249",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1V-Kq6OzhTdpgF77EDzB7WdyEup4PMnZatyUoztjKlVk: 2026/11/26 15:48:36 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:37 ERROR : HFEP-BP-DATRC Zamboanga.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:37 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1V-Kq6OzhTdpgF77EDzB7WdyEup4PMnZatyUoztjKlVk\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0249/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36799,7 +37149,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:39.755420+00:00",
+        "local_dir": "downloads/RES-0250",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1VHnAcTYP_b2A8K-NlCMaVXBJcFW1H60eQZgT9a4v45k: 2026/11/26 15:48:38 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:39 ERROR : HFEP-BP-Region I Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:39 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1VHnAcTYP_b2A8K-NlCMaVXBJcFW1H60eQZgT9a4v45k\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0250/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36831,7 +37188,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:41.586384+00:00",
+        "local_dir": "downloads/RES-0251",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1VWShcIJzwN05ONVyL4kVAwe1aEFUXldLJcYKqD_grJ8: 2026/11/26 15:48:40 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:41 ERROR : HFEP-BP-Bataan General Hospital and Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:41 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1VWShcIJzwN05ONVyL4kVAwe1aEFUXldLJcYKqD_grJ8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0251/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36863,7 +37227,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:43.378191+00:00",
+        "local_dir": "downloads/RES-0252",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1V_C1-d3_Uom1lr_tiebI2pe6vdC6itWBgMW0tnG3P9Y: 2026/11/26 15:48:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:43 ERROR : HFEP-BP-National Children's Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1V_C1-d3_Uom1lr_tiebI2pe6vdC6itWBgMW0tnG3P9Y\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0252/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -36895,7 +37266,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:44.985632+00:00",
+        "local_dir": "downloads/RES-0253",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1WIs0yVhn_A0aYubZKBrz2mWQJp9SE7ec1luZzN6rr9M: 2026/11/26 15:48:43 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:44 ERROR : HFEP-BP-Bicol Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:44 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1WIs0yVhn_A0aYubZKBrz2mWQJp9SE7ec1luZzN6rr9M\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0253/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37467,7 +37845,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:46.693277+00:00",
+        "local_dir": "downloads/RES-0254",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1WIwqC3-8ZrIloT6gzQvXDWYmnR6LuaeSIqClAulkzMM: 2026/11/26 15:48:45 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:46 ERROR : HFEP-BP-Central Luzon Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:46 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1WIwqC3-8ZrIloT6gzQvXDWYmnR6LuaeSIqClAulkzMM\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0254/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37499,7 +37884,14 @@
           "status": "increased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:48.600283+00:00",
+        "local_dir": "downloads/RES-0255",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1XajATxROrFpuCNJcFMFz6ZJedu7_UAoXbGaj4tHrgZ8: 2026/11/26 15:48:47 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:48 ERROR : HFEP-BP-Cagayan Valley Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:48 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1XajATxROrFpuCNJcFMFz6ZJedu7_UAoXbGaj4tHrgZ8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0255/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37531,7 +37923,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:50.369628+00:00",
+        "local_dir": "downloads/RES-0256",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1XgC4ggSh_HrIixhkLh846HV0Aj40tQarXpXtUX2IL8Y: 2026/11/26 15:48:49 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:50 ERROR : HFEP-BP-Camiguin General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:50 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1XgC4ggSh_HrIixhkLh846HV0Aj40tQarXpXtUX2IL8Y\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0256/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37563,7 +37962,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:52.190137+00:00",
+        "local_dir": "downloads/RES-0257",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1XmnwPLI2Q8Qal_y85rQkkk0NbAmQCT5frriCV1DH6r4: 2026/11/26 15:48:51 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:52 ERROR : HFEP-BP-Joni Villanueva General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:52 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1XmnwPLI2Q8Qal_y85rQkkk0NbAmQCT5frriCV1DH6r4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0257/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37595,7 +38001,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:54.010753+00:00",
+        "local_dir": "downloads/RES-0258",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1XpMoxpt_cF3CYktd3FZ-B0QmOaCtAOmtE5iWhQAXEPw: 2026/11/26 15:48:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:54 ERROR : HFEP-BP-DATRC CDO.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1XpMoxpt_cF3CYktd3FZ-B0QmOaCtAOmtE5iWhQAXEPw\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0258/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37627,7 +38040,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:48:55.973290+00:00",
+        "local_dir": "downloads/RES-0259",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1YBLQJ2C3I6bI55Vhyz_bGdivfFCycp0P6kmiqH2qnT8: 2026/11/26 15:48:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:48:55 ERROR : HFEP-BP-DATRC Malaybalay, Bukidnon.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:48:55 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1YBLQJ2C3I6bI55Vhyz_bGdivfFCycp0P6kmiqH2qnT8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0259/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37659,7 +38079,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:31.603606+00:00",
+        "local_dir": "downloads/RES-0260",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Yq2INOk0sMKg_c29qilMAdPOIHGxALVMxB5jzHTcJo8: 2026/11/26 15:48:56 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:31 ERROR : HFEP-BP-DATRC San Fernando, Camarines Sur.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:31 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Yq2INOk0sMKg_c29qilMAdPOIHGxALVMxB5jzHTcJo8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0260/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37691,7 +38118,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:33.481034+00:00",
+        "local_dir": "downloads/RES-0261",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Z8n9laOJsM7n82hOXMUpGtmTX9uz1COlxDRFXdsF1KY: 2026/11/26 15:49:32 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:33 ERROR : HFEP-BP-DATRC Malinao.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:33 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Z8n9laOJsM7n82hOXMUpGtmTX9uz1COlxDRFXdsF1KY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0261/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37723,7 +38157,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:35.138420+00:00",
+        "local_dir": "downloads/RES-0262",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1Z_hTcjKP24O6buiTuB5_yr30Z4TLkpBc1cWBwV6RSpQ: 2026/11/26 15:49:34 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:35 ERROR : HFEP-BP-Mariveles Mental Wellness and General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:35 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1Z_hTcjKP24O6buiTuB5_yr30Z4TLkpBc1cWBwV6RSpQ\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0262/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37755,7 +38196,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:36.902081+00:00",
+        "local_dir": "downloads/RES-0263",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1_toAP01L_KBeJlkKEwEmXum17q0q3OktHx3FCwk6fos: 2026/11/26 15:49:35 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:36 ERROR : HFEP-BP-Dr. Jose Fabella Memorial Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:36 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1_toAP01L_KBeJlkKEwEmXum17q0q3OktHx3FCwk6fos\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0263/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37787,7 +38235,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:38.637183+00:00",
+        "local_dir": "downloads/RES-0264",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1a08zR4rMBaHjPXc7Co_mQO9cj2wB9gw4U6-dPt5lHMo: 2026/11/26 15:49:37 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:38 ERROR : HFEP-BP-Southern Isabela Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:38 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1a08zR4rMBaHjPXc7Co_mQO9cj2wB9gw4U6-dPt5lHMo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0264/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37819,7 +38274,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:40.401139+00:00",
+        "local_dir": "downloads/RES-0265",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1aMBsPKsxI2AN6oN2gy-YVXKnlyC07A0ydJEg52iE4_w: 2026/11/26 15:49:39 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:40 ERROR : HFEP-BP-Maria L. Eleazar General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:40 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1aMBsPKsxI2AN6oN2gy-YVXKnlyC07A0ydJEg52iE4_w\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0265/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -37851,7 +38313,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:42.030293+00:00",
+        "local_dir": "downloads/RES-0266",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1aXvneTKeNVc7ks_oWUo9K4WNsKmei7_6Ir3mOMUkaHg: 2026/11/26 15:49:41 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:42 ERROR : HFEP-BP-Southern Luzon Multi-specialty Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:42 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1aXvneTKeNVc7ks_oWUo9K4WNsKmei7_6Ir3mOMUkaHg\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0266/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38008,7 +38477,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:43.763031+00:00",
+        "local_dir": "downloads/RES-0267",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1b_rGnda8RxW2YARD5A1oqRZM-0_Za4y-Fx-0sTGr--E: 2026/11/26 15:49:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:43 ERROR : HFEP-BP-CARAGA Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1b_rGnda8RxW2YARD5A1oqRZM-0_Za4y-Fx-0sTGr--E\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0267/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38040,7 +38516,14 @@
           "status": "increased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:45.516324+00:00",
+        "local_dir": "downloads/RES-0268",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1bzEDLQfu3x_itF0_sSHtxi9VxWFjLk6vuOANAKT2hG8: 2026/11/26 15:49:44 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:45 ERROR : HFEP-BP-Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:45 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1bzEDLQfu3x_itF0_sSHtxi9VxWFjLk6vuOANAKT2hG8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0268/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38199,7 +38682,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:47.417146+00:00",
+        "local_dir": "downloads/RES-0269",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1dpQf-Q8kWx159Tl84VTZ7WzVnrR3zEa1Snu-n2Dnciw: 2026/11/26 15:49:46 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:47 ERROR : HFEP-BP-Negros Island Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:47 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1dpQf-Q8kWx159Tl84VTZ7WzVnrR3zEa1Snu-n2Dnciw\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0269/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38231,7 +38721,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:49.535737+00:00",
+        "local_dir": "downloads/RES-0270",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1e3gMqQc-x6fWjG7duA0QKCI3h9VaG9dqj2TFSrFYANg: 2026/11/26 15:49:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:49 ERROR : HFEP-BP-Governor Benjamin T. Romualdez General Hospital And Schistosomiasis Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:49 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1e3gMqQc-x6fWjG7duA0QKCI3h9VaG9dqj2TFSrFYANg\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0270/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38423,7 +38920,14 @@
           "status": "gab_inserted"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:51.380775+00:00",
+        "local_dir": "downloads/RES-0271",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1eQAqKR82Se0J5eK3eg1SYb1jj51qPXRynsnZr6SwYKE: 2026/11/26 15:49:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:51 ERROR : HFEP-BP-Eastern Visayas Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:51 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1eQAqKR82Se0J5eK3eg1SYb1jj51qPXRynsnZr6SwYKE\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0271/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38455,7 +38959,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:49:54.903024+00:00",
+        "local_dir": "downloads/RES-0272",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1evDSBM41soEmgHf9EcQp0EvmMx1TwFzfVkUKXXMv1Zo: 2026/11/26 15:49:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:49:54 ERROR : HFEP-BP-Don Jose S. Monfort Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:49:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1evDSBM41soEmgHf9EcQp0EvmMx1TwFzfVkUKXXMv1Zo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0272/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38487,7 +38998,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:31.197079+00:00",
+        "local_dir": "downloads/RES-0273",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1fMgaepjf2qmrh23yhUtwwDqSuLs2BRp5rElBBS46vxU: 2026/11/26 15:49:55 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:31 ERROR : HFEP-BP-Region II Trauma and Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:31 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1fMgaepjf2qmrh23yhUtwwDqSuLs2BRp5rElBBS46vxU\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0273/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38519,7 +39037,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:32.978900+00:00",
+        "local_dir": "downloads/RES-0274",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1ge5lzifZQuaG7NNh8h2865QXKGP5UslpBCk74TFOK8Q: 2026/11/26 15:50:31 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:32 ERROR : HFEP-BP-Samar Island Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:32 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1ge5lzifZQuaG7NNh8h2865QXKGP5UslpBCk74TFOK8Q\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0274/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38551,7 +39076,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:34.751799+00:00",
+        "local_dir": "downloads/RES-0275",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1hRNnf-or1HspIVeNk3o_votRjBMNCN37iRiGYuWpza8: 2026/11/26 15:50:33 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:34 ERROR : HFEP-BP-First Misamis Oriental General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:34 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1hRNnf-or1HspIVeNk3o_votRjBMNCN37iRiGYuWpza8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0275/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38583,7 +39115,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:36.728443+00:00",
+        "local_dir": "downloads/RES-0276",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1iAvEu6XsckD5sL-BWxXy4EX6o65rYqQygirQOrERY0Y: 2026/11/26 15:50:35 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:36 ERROR : HFEP-BP-East Avenue Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:36 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1iAvEu6XsckD5sL-BWxXy4EX6o65rYqQygirQOrERY0Y\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0276/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38615,7 +39154,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:38.440186+00:00",
+        "local_dir": "downloads/RES-0277",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1iZlWWK6s5buSZ7CpUi2BSrYZGCJV3TKDpwP90AFq2gs: 2026/11/26 15:50:37 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:38 ERROR : HFEP-BP-Eversley Child Sanitarium and General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:38 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1iZlWWK6s5buSZ7CpUi2BSrYZGCJV3TKDpwP90AFq2gs\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0277/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38647,7 +39193,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:40.314582+00:00",
+        "local_dir": "downloads/RES-0278",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1j5jYMLuFuP3zHhQMkiJhW-dDtsGR3R3ysfz4LRTxuGE: 2026/11/26 15:50:39 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:40 ERROR : HFEP-BP-Mariano Marcos Memorial Hospital and Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:40 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1j5jYMLuFuP3zHhQMkiJhW-dDtsGR3R3ysfz4LRTxuGE\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0278/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38679,7 +39232,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:42.083347+00:00",
+        "local_dir": "downloads/RES-0279",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1jXcr6hwP6zXO1Jbz5RfYA03KsmVzgz89TZEDhWEUtlE: 2026/11/26 15:50:41 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:42 ERROR : HFEP-BP-National Kidney and Transplant Institute.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:42 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1jXcr6hwP6zXO1Jbz5RfYA03KsmVzgz89TZEDhWEUtlE\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0279/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38711,7 +39271,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:43.932361+00:00",
+        "local_dir": "downloads/RES-0280",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1jbZc0HiUvGjxnlhhHeVdSDhRXZZH_M4yNc_F9vckKFY: 2026/11/26 15:50:42 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:43 ERROR : HFEP-BP-Jose R. Reyes Memorial Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:43 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1jbZc0HiUvGjxnlhhHeVdSDhRXZZH_M4yNc_F9vckKFY\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0280/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38743,7 +39310,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:45.846439+00:00",
+        "local_dir": "downloads/RES-0281",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1kWiqiWFn7TN6wfDkAxCH6V9hlXTloSyZKtRk6axHV8A: 2026/11/26 15:50:44 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:45 ERROR : HFEP-BP-Cotabato Sanitarium And General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:45 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1kWiqiWFn7TN6wfDkAxCH6V9hlXTloSyZKtRk6axHV8A\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0281/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38775,7 +39349,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:47.791783+00:00",
+        "local_dir": "downloads/RES-0282",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1kpx8pN1KstkmNDQt-zH3knCJTwCMxMT8weCp2FGrEO8: 2026/11/26 15:50:46 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:47 ERROR : HFEP-BP-Far North Luzon General Hospital and Training Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:47 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1kpx8pN1KstkmNDQt-zH3knCJTwCMxMT8weCp2FGrEO8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0282/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -38901,7 +39482,14 @@
           "status": "increased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:49.733943+00:00",
+        "local_dir": "downloads/RES-0283",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1lbA_vme3QpuHIB53UFXkfXk7GLjRZfLRwvZz6pLHrKI: 2026/11/26 15:50:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:49 ERROR : HFEP-BP-Bicol Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:49 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1lbA_vme3QpuHIB53UFXkfXk7GLjRZfLRwvZz6pLHrKI\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0283/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39050,7 +39638,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:51.514155+00:00",
+        "local_dir": "downloads/RES-0284",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1milCuAuiCiHu5p_GJO_Eico71vH9-9__Mk6DM79OC4w: 2026/11/26 15:50:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:51 ERROR : HFEP-BP-Zamboanga Peninsula Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:51 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1milCuAuiCiHu5p_GJO_Eico71vH9-9__Mk6DM79OC4w\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0284/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39082,7 +39677,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:53.280976+00:00",
+        "local_dir": "downloads/RES-0285",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1mumRZJ4Nb2ddfqYkQ4Ccnb59WARMLRPwV2MtKWhBQU0: 2026/11/26 15:50:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:53 ERROR : HFEP-BP-Davao Occidental General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:53 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1mumRZJ4Nb2ddfqYkQ4Ccnb59WARMLRPwV2MtKWhBQU0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0285/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39114,7 +39716,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:50:54.862923+00:00",
+        "local_dir": "downloads/RES-0286",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1nE6jnGhTSOOx54-4qDJLk_wLyir4Xhl_RreBaCtRU7g: 2026/11/26 15:50:53 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:50:54 ERROR : HFEP-BP-Philippine Cancer Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:50:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1nE6jnGhTSOOx54-4qDJLk_wLyir4Xhl_RreBaCtRU7g\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0286/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39146,7 +39755,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:29.946567+00:00",
+        "local_dir": "downloads/RES-0287",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1oFuQNX7gBEtQ8H00dunRZ-knltbvtlMxFQ1KLriQoP0: 2026/11/26 15:50:55 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:29 ERROR : HFEP-BP-DATRC CARAGA.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:29 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1oFuQNX7gBEtQ8H00dunRZ-knltbvtlMxFQ1KLriQoP0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0287/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39178,7 +39794,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:31.804070+00:00",
+        "local_dir": "downloads/RES-0288",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1odo75PfMC67XGRrUa9ZObBxZN3qDj04-XFJ7iXKp2Zo: 2026/11/26 15:51:30 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:31 ERROR : HFEP-BP-DATRC Dagupan.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:31 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1odo75PfMC67XGRrUa9ZObBxZN3qDj04-XFJ7iXKp2Zo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0288/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39210,7 +39833,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:33.828561+00:00",
+        "local_dir": "downloads/RES-0289",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1osMYF76MCWAtxqhvmyCWhNrCNNHsIPSqdyKprA45ML0: 2026/11/26 15:51:32 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:33 ERROR : HFEP-BP-SOCCSKSARGEN General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:33 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1osMYF76MCWAtxqhvmyCWhNrCNNHsIPSqdyKprA45ML0\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0289/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39242,7 +39872,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:35.608762+00:00",
+        "local_dir": "downloads/RES-0290",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1pvNQBr-9RLJnAvB-n8cLkiVqTXQ_nNgQ2v4UETHKGbE: 2026/11/26 15:51:34 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:35 ERROR : HFEP-BP-Ilocos Sur Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:35 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1pvNQBr-9RLJnAvB-n8cLkiVqTXQ_nNgQ2v4UETHKGbE\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0290/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39274,7 +39911,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:37.400115+00:00",
+        "local_dir": "downloads/RES-0291",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1qFe3k9o_toLklpueJ1OAG96H65kQrPVuF45xFjq_Wk4: 2026/11/26 15:51:36 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:37 ERROR : HFEP-BP-Adela Serra Ty Memorial Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:37 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1qFe3k9o_toLklpueJ1OAG96H65kQrPVuF45xFjq_Wk4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0291/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39306,7 +39950,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:39.296938+00:00",
+        "local_dir": "downloads/RES-0292",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1qTR2tblK7xBVx8fAvKvne20YaVE8-PMOSG7nvZ2sgJ4: 2026/11/26 15:51:38 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:39 ERROR : HFEP-BP-Davao Regional Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:39 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1qTR2tblK7xBVx8fAvKvne20YaVE8-PMOSG7nvZ2sgJ4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0292/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39338,7 +39989,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:41.042640+00:00",
+        "local_dir": "downloads/RES-0293",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1qsv-yqxVdcY096na_uowyG4e_82j9UsAK7-nxyFA8O8: 2026/11/26 15:51:39 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:41 ERROR : HFEP-BP-DATRC Pototan, Iloilo.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:41 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1qsv-yqxVdcY096na_uowyG4e_82j9UsAK7-nxyFA8O8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0293/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39370,7 +40028,14 @@
           "status": "unchanged"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:42.856876+00:00",
+        "local_dir": "downloads/RES-0294",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1rhKaPrGiBZrN2xRMw3cn9zG7WwdtOyRdah2PisPO9I8: 2026/11/26 15:51:41 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:42 ERROR : HFEP-BP-DATRC Agusan del Sur.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:42 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1rhKaPrGiBZrN2xRMw3cn9zG7WwdtOyRdah2PisPO9I8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0294/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39402,7 +40067,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:44.679680+00:00",
+        "local_dir": "downloads/RES-0295",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1sHX2umUhgOZuCpX6Q2gZdl9bZZ8Jp9ehFqvhrcXZZ9A: 2026/11/26 15:51:43 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:44 ERROR : HFEP-BP-Northwestern Cagayan General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:44 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1sHX2umUhgOZuCpX6Q2gZdl9bZZ8Jp9ehFqvhrcXZZ9A\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0295/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39434,7 +40106,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:46.466239+00:00",
+        "local_dir": "downloads/RES-0296",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1t3iLI0KTKRUIPqZLVLrhvLEopFrEgTOIfTSkFDYxsFc: 2026/11/26 15:51:45 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:46 ERROR : HFEP-BP-Bicol Region General Hospital and Geriatric Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:46 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1t3iLI0KTKRUIPqZLVLrhvLEopFrEgTOIfTSkFDYxsFc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0296/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39466,7 +40145,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:48.354644+00:00",
+        "local_dir": "downloads/RES-0297",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1tXdLIMlhlZAwpVVYidY5939k-f9eco1F-5_swtjYWZw: 2026/11/26 15:51:47 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:48 ERROR : HFEP-BP-DATRC San Fernando, La Union.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:48 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1tXdLIMlhlZAwpVVYidY5939k-f9eco1F-5_swtjYWZw\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0297/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39498,7 +40184,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:50.188256+00:00",
+        "local_dir": "downloads/RES-0298",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1uVHkm4KuujegsqRJc3jeWXHSXCwcIWjmAWHvDx9leGs: 2026/11/26 15:51:49 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:50 ERROR : HFEP-BP-DATRC CALABARZON.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:50 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1uVHkm4KuujegsqRJc3jeWXHSXCwcIWjmAWHvDx9leGs\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0298/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39530,7 +40223,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:52.014217+00:00",
+        "local_dir": "downloads/RES-0299",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1um6e--N_eEs_NOttA7UBNndJKmyuEapdhFJ294nsm0I: 2026/11/26 15:51:50 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:52 ERROR : HFEP-BP-Bicol Regional Hospital And Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:52 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1um6e--N_eEs_NOttA7UBNndJKmyuEapdhFJ294nsm0I\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0299/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39562,7 +40262,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:53.887888+00:00",
+        "local_dir": "downloads/RES-0300",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1uo-XYbdNefbMJ2H-E1BnkpQZoKJu2Ue_HOmIOvthvWc: 2026/11/26 15:51:52 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:53 ERROR : HFEP-BP-Tondo Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:53 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1uo-XYbdNefbMJ2H-E1BnkpQZoKJu2Ue_HOmIOvthvWc\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0300/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39594,7 +40301,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:51:55.738188+00:00",
+        "local_dir": "downloads/RES-0301",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1vFn7tSQz_0pELPWyGW35MnlOvyzJDtpmjxoa-aPVDj8: 2026/11/26 15:51:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:51:55 ERROR : HFEP-BP-Las Piñas General Hospital and Satellite Trauma Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:51:55 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1vFn7tSQz_0pELPWyGW35MnlOvyzJDtpmjxoa-aPVDj8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0301/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39626,7 +40340,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:52:47.496210+00:00",
+        "local_dir": "downloads/RES-0302",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1vpvI7mWk_GiSUOhPgsSx0x0_nuv98y0CANBKFexqDC4: 2026/11/26 15:51:56 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:52:47 ERROR : HFEP-BP-Mayor Hilarion A. Ramiro Sr. Medical Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:52:47 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1vpvI7mWk_GiSUOhPgsSx0x0_nuv98y0CANBKFexqDC4\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0302/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -39789,7 +40510,14 @@
           "status": "senate_only"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:52:49.185146+00:00",
+        "local_dir": "downloads/RES-0303",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1vsPho0i6xoXiG3-9OpaCJIw6wirmJC5rBocOePhgk4U: 2026/11/26 15:52:48 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:52:49 ERROR : HFEP-BP-Ministry of Health - BARMM.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:52:49 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1vsPho0i6xoXiG3-9OpaCJIw6wirmJC5rBocOePhgk4U\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0303/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -40000,7 +40728,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:52:50.872772+00:00",
+        "local_dir": "downloads/RES-0304",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1w0OWOLcFVdn8QEBQIGPdg0EHHpIO5UXCmJEe8rxKXOI: 2026/11/26 15:52:49 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:52:50 ERROR : HFEP-BP-Cordillera Center for Health Development.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:52:50 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1w0OWOLcFVdn8QEBQIGPdg0EHHpIO5UXCmJEe8rxKXOI\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0304/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -40032,7 +40767,14 @@
           "status": "nep_dropped"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:52:52.603054+00:00",
+        "local_dir": "downloads/RES-0305",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1w45-_ntnijw4dM9hVelBCu7hx5jZhuDl8Qz4x7J8dt8: 2026/11/26 15:52:51 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:52:52 ERROR : HFEP-BP-Jose B. Lingad Memorial General Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:52:52 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1w45-_ntnijw4dM9hVelBCu7hx5jZhuDl8Qz4x7J8dt8\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0305/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -40064,7 +40806,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:52:54.334116+00:00",
+        "local_dir": "downloads/RES-0306",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1w_03hCci5i98lm0-9135xYIUOtVUOIoBGEdmVruNxDs: 2026/11/26 15:52:53 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:52:54 ERROR : HFEP-BP-Southern Tagalog Regional Hospital.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:52:54 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1w_03hCci5i98lm0-9135xYIUOtVUOIoBGEdmVruNxDs\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0306/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {
@@ -40096,7 +40845,14 @@
           "status": "decreased"
         }
       ],
-      "download": null,
+      "download": {
+        "status": "error",
+        "downloaded_at": "2026-11-26T07:53:31.163936+00:00",
+        "local_dir": "downloads/RES-0307",
+        "file_count": 0,
+        "zip": null,
+        "error": "RuntimeError: rclone copyid failed for file_id=1yMVDxyEwNgxQ1dLOG799EOwMmhkvumf8YDgx515NXeo: 2026/11/26 15:52:54 NOTICE: hfep: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id\n2026/11/26 15:53:31 ERROR : HFEP-BP-Cebu South Medical Center.xlsx: Failed to copy: failed to open source object: open file failed: forbidden to download - check sharing permission\n2026/11/26 15:53:31 NOTICE: Failed to backend with 2 errors: last error was: command \"copyid\" failed: failed copyid \"1yMVDxyEwNgxQ1dLOG799EOwMmhkvumf8YDgx515NXeo\" to \"/home/temp/Code/BetterGovPH/Budget-2027/HFEP/downloads/RES-0307/\": copyid failed: failed to open source object: open file failed: forbidden to download - check sharing permission\n"
+      },
       "subfolders": []
     },
     {

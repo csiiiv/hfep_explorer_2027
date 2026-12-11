@@ -762,6 +762,8 @@ table.mini th {
 .stat-value.ok { color: var(--ok); }
 .stat-value.accent { color: var(--accent); }
 .stat-value.purple { color: var(--purple); }
+.stat-value.warn { color: var(--warn); }
+.stat-value.bad { color: var(--bad); }
 
 .stat-sub {
   font-size: 11.5px;

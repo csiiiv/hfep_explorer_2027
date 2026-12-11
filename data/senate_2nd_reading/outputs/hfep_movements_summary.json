@@ -1,0 +1,216 @@
+{
+  "definition": "SCR→2R movement = difference between the Senate committee-report HFEP net-change (Annex A-2) and the second-reading HFEP net-change (Annex A-3 of the third-reading pack), per facility",
+  "sources": {
+    "scr_annex_a2": "/home/temp/Code/BetterGovPH/Budget-2027/HFEP/data/Senate_report_data/data/derived/senate_annex_a2_hfep.json",
+    "senate_2r_annex_a3": "/home/temp/Code/BetterGovPH/Budget-2027/HFEP/data/senate_2nd_reading/data/derived/senate_annex_a3_2r_hfep.json"
+  },
+  "control_totals_php": {
+    "scr_grand_total": {
+      "infrastructure": 2855000000,
+      "medical_equipment": 2631400000,
+      "motor_vehicle": 5000000,
+      "total": 5491400000
+    },
+    "senate_2r_grand_total": {
+      "infrastructure": 4592000000,
+      "medical_equipment": 3390750000,
+      "motor_vehicle": 69000000,
+      "total": 8051750000
+    },
+    "net_movement": {
+      "infrastructure": 1737000000,
+      "medical_equipment": 759350000,
+      "motor_vehicle": 64000000
+    }
+  },
+  "match_stats": {
+    "scr_facilities": 174,
+    "r2_facilities": 240,
+    "matched_pairs": 170,
+    "umbrella_splits": 2,
+    "added": 61,
+    "dropped": 2
+  },
+  "totals_by_status": {
+    "renamed": {
+      "count": 54,
+      "scr": 480492000,
+      "r2": 480492000,
+      "delta": 0
+    },
+    "same": {
+      "count": 93,
+      "scr": 3802490000,
+      "r2": 3802490000,
+      "delta": 0
+    },
+    "reduced": {
+      "count": 13,
+      "scr": 845000000,
+      "r2": 545000000,
+      "delta": -300000000
+    },
+    "raised": {
+      "count": 9,
+      "scr": 245000000,
+      "r2": 475000000,
+      "delta": 230000000
+    },
+    "realigned": {
+      "count": 1,
+      "scr": 50000000,
+      "r2": 50000000,
+      "delta": 0
+    },
+    "split": {
+      "count": 2,
+      "scr": 143418000,
+      "r2": 143418000,
+      "delta": 0
+    },
+    "added": {
+      "count": 61,
+      "scr": 0,
+      "r2": 2555350000,
+      "delta": 2555350000
+    },
+    "dropped": {
+      "count": 2,
+      "scr": -75000000,
+      "r2": 0,
+      "delta": 75000000
+    }
+  },
+  "by_category": {
+    "1. Primary Care Facilities": {
+      "renamed": {
+        "count": 50,
+        "scr": 262992000,
+        "r2": 262992000,
+        "delta": 0
+      },
+      "same": {
+        "count": 5,
+        "scr": 42500000,
+        "r2": 42500000,
+        "delta": 0
+      },
+      "added": {
+        "count": 14,
+        "scr": 0,
+        "r2": 111300000,
+        "delta": 111300000
+      }
+    },
+    "2. LGU Hospitals": {
+      "reduced": {
+        "count": 12,
+        "scr": 795000000,
+        "r2": 515000000,
+        "delta": -280000000
+      },
+      "same": {
+        "count": 79,
+        "scr": 3248590000,
+        "r2": 3248590000,
+        "delta": 0
+      },
+      "renamed": {
+        "count": 4,
+        "scr": 217500000,
+        "r2": 217500000,
+        "delta": 0
+      },
+      "raised": {
+        "count": 6,
+        "scr": 165000000,
+        "r2": 330000000,
+        "delta": 165000000
+      },
+      "realigned": {
+        "count": 1,
+        "scr": 50000000,
+        "r2": 50000000,
+        "delta": 0
+      },
+      "split": {
+        "count": 2,
+        "scr": 143418000,
+        "r2": 143418000,
+        "delta": 0
+      },
+      "added": {
+        "count": 27,
+        "scr": 0,
+        "r2": 1651690000,
+        "delta": 1651690000
+      },
+      "dropped": {
+        "count": 1,
+        "scr": 25000000,
+        "r2": 0,
+        "delta": -25000000
+      }
+    },
+    "3. DOH Hospitals": {
+      "reduced": {
+        "count": 1,
+        "scr": 50000000,
+        "r2": 30000000,
+        "delta": -20000000
+      },
+      "raised": {
+        "count": 3,
+        "scr": 80000000,
+        "r2": 145000000,
+        "delta": 65000000
+      },
+      "same": {
+        "count": 6,
+        "scr": 501400000,
+        "r2": 501400000,
+        "delta": 0
+      },
+      "added": {
+        "count": 6,
+        "scr": 0,
+        "r2": 648360000,
+        "delta": 648360000
+      },
+      "dropped": {
+        "count": 1,
+        "scr": -100000000,
+        "r2": 0,
+        "delta": 100000000
+      }
+    },
+    "7. Other Health Care Facilities": {
+      "same": {
+        "count": 1,
+        "scr": 5000000,
+        "r2": 5000000,
+        "delta": 0
+      },
+      "added": {
+        "count": 8,
+        "scr": 0,
+        "r2": 88000000,
+        "delta": 88000000
+      }
+    },
+    "8. Provision of Motor Vehicle": {
+      "same": {
+        "count": 2,
+        "scr": 5000000,
+        "r2": 5000000,
+        "delta": 0
+      },
+      "added": {
+        "count": 6,
+        "scr": 0,
+        "r2": 56000000,
+        "delta": 56000000
+      }
+    }
+  }
+}

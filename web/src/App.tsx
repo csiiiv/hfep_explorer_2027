@@ -234,8 +234,48 @@ export default function App() {
       fetch("/api/resources").then((r) => r.json()),
       fetch("/api/validations").then((r) => r.json()),
       fetch("/api/auth/me").then((r) => r.json()),
+      fetch("/api/movements")
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
     ])
-      .then(([facData, resData, valData, authData]) => {
+      .then(([facData, resData, valData, authData, movData]) => {
+        // Attach Senate 2R (Annex A-3) net-change amounts onto facility budgets
+        // so Pending / Explorer alloc filters can use the 2R stage.
+        if (movData?.facility_movements && facData?.facilities) {
+          type MovRow = {
+            facility_code?: string | null;
+            status?: string;
+            r2_php?: number | Record<string, number> | null;
+          };
+          const byFac = new Map<string, { total: number; status: string }>();
+          for (const row of movData.facility_movements as MovRow[]) {
+            const code = row.facility_code;
+            if (!code) continue;
+            const raw = row.r2_php;
+            const total =
+              typeof raw === "number"
+                ? raw
+                : raw && typeof raw === "object"
+                  ? Object.values(raw).reduce((s, v) => s + (Number(v) || 0), 0)
+                  : 0;
+            const prev = byFac.get(code);
+            if (!prev || Math.abs(total) >= Math.abs(prev.total)) {
+              byFac.set(code, { total, status: row.status || "" });
+            }
+          }
+          facData.facilities = facData.facilities.map((f: FacilityRecord) => {
+            const mv = byFac.get(f.facility_code);
+            if (!mv) return f;
+            return {
+              ...f,
+              budget: {
+                ...f.budget,
+                senate_2r_total: mv.total,
+                senate_2r_status: mv.status || null,
+              },
+            };
+          });
+        }
         setCatalog(facData);
         setResources(resData);
         setValidations(valData || {});
@@ -283,12 +323,32 @@ export default function App() {
         return false;
       }
       if (!matchesAllocFilter(f, allocFilter)) return false;
-      if (downloadFilter === "downloaded" && !f.download.downloaded) return false;
-      if (downloadFilter === "needs_review" && !f.download.needs_review) return false;
-      if (downloadFilter === "pending" && f.download.downloaded) return false;
       if (
-        ["auth_required", "empty_public_folder", "no_url", "not_found"].includes(downloadFilter) &&
-        f.download.reason !== downloadFilter
+        downloadFilter === "downloaded" &&
+        (!f.download.downloaded || f.download.remote_updated)
+      ) {
+        return false;
+      }
+      if (downloadFilter === "needs_review" && !f.download.needs_review) return false;
+      if (
+        downloadFilter === "pending" &&
+        f.download.downloaded &&
+        !f.download.remote_updated &&
+        f.download.reason !== "remote_updated"
+      ) {
+        return false;
+      }
+      if (
+        [
+          "remote_updated",
+          "view_only_no_download",
+          "auth_required",
+          "empty_public_folder",
+          "no_url",
+          "not_found",
+        ].includes(downloadFilter) &&
+        f.download.reason !== downloadFilter &&
+        !(downloadFilter === "remote_updated" && f.download.remote_updated)
       ) {
         return false;
       }
@@ -623,6 +683,8 @@ export default function App() {
           <option value="downloaded">Downloaded ({catalog.counts.downloaded_facilities})</option>
           <option value="needs_review">Needs match review ({catalog.counts.needs_review})</option>
           <option value="pending">Pending ({catalog.counts.pending_facilities})</option>
+          <option value="remote_updated">Pending: remote updated (sync needed)</option>
+          <option value="view_only_no_download">Pending: view-only (no download)</option>
           <option value="auth_required">Pending: auth_required</option>
           <option value="empty_public_folder">Pending: empty folder</option>
           <option value="no_url">Pending: no_url</option>

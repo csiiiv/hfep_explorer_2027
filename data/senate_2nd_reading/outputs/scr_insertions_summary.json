@@ -1,0 +1,95 @@
+{
+  "definition": "SCR insertion = Annex A-4 row with blank/zero House (gab) amount and positive SCR (sv) amount \u2014 same rule as Senate 2R-only",
+  "built_at_note": "Derived from local Annex A-4 extract",
+  "annex_a4": "/home/temp/Code/BetterGovPH/provenance-explorers/Senate_report_data/data/derived/senate_annex_a4_dpwh.json",
+  "operations_control": {
+    "house_php": 587075661000,
+    "scr_php": 520876384250,
+    "inc_php": 33097262000,
+    "dec_php": -99296538750,
+    "net_php": -66199276750,
+    "pdf_page": 1
+  },
+  "a4_project_patterns": {
+    "total_projects": 8713,
+    "insertions_blank_house": {
+      "count": 0,
+      "scr_php": 0
+    },
+    "raised_existing_house": {
+      "count": 13,
+      "house_php": 32577125000,
+      "scr_php": 65674387000,
+      "delta_php": 33097262000,
+      "note": "Equals printed OPERATIONS Increase when summed"
+    },
+    "cut_to_zero": {
+      "count": 3480,
+      "house_php": 99296538750
+    },
+    "same_amount": {
+      "count": 5220,
+      "php": 129555823250,
+      "note": "Mostly title edits / coordinate adds on A-4 listed keepers"
+    }
+  },
+  "raised_by_program": [
+    {
+      "program": "1. Construction of By-Passes/Diversion Roads",
+      "count": 3,
+      "delta_php": 20097262000,
+      "scr_php": 37359554000,
+      "house_php": 17262292000
+    },
+    {
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "count": 4,
+      "delta_php": 4500000000,
+      "scr_php": 13086971000,
+      "house_php": 8586971000
+    },
+    {
+      "program": "1. Preventive Maintenance - Primary Roads",
+      "count": 1,
+      "delta_php": 3500000000,
+      "scr_php": 5211754000,
+      "house_php": 1711754000
+    },
+    {
+      "program": "2. Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Tertiary Roads",
+      "count": 1,
+      "delta_php": 1750000000,
+      "scr_php": 2870547000,
+      "house_php": 1120547000
+    },
+    {
+      "program": "2. Construction of Missing Links/New Roads",
+      "count": 2,
+      "delta_php": 1750000000,
+      "scr_php": 3822902000,
+      "house_php": 2072902000
+    },
+    {
+      "program": "1. Rehabilitation/Major Repair of Permanent Bridges",
+      "count": 1,
+      "delta_php": 1000000000,
+      "scr_php": 1864678000,
+      "house_php": 864678000
+    },
+    {
+      "program": "2. Construction of New Bridges",
+      "count": 1,
+      "delta_php": 500000000,
+      "scr_php": 1457981000,
+      "house_php": 957981000
+    }
+  ],
+  "comparison_to_senate_2r_only": {
+    "senate_2r_only_count": 1089,
+    "senate_2r_only_php": 56938452540,
+    "scr_insertions_count": 0,
+    "scr_insertions_php": 0,
+    "scr_raise_delta_php": 33097262000,
+    "verdict": "SCR has zero blank-House insertions. New SCR money is raises of existing House lines (printed Increase). Senate 2R later adds blank-House insertions that are absent from A-4."
+  }
+}

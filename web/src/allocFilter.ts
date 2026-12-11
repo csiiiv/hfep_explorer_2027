@@ -11,7 +11,8 @@ export type AllocFilterKey =
   | "nep_hgab_senate"
   | "all_nep"
   | "all_hgab"
-  | "all_senate";
+  | "all_senate"
+  | "all_senate_2r";
 
 export const ALLOC_OPTIONS: Array<{ key: AllocFilterKey; label: string }> = [
   { key: "all", label: "All allocation sources" },
@@ -24,8 +25,16 @@ export const ALLOC_OPTIONS: Array<{ key: AllocFilterKey; label: string }> = [
   { key: "nep_hgab_senate", label: "NEP + HGAB + SENATE" },
   { key: "all_nep", label: "All NEP funded" },
   { key: "all_hgab", label: "All HGAB funded" },
-  { key: "all_senate", label: "All SENATE funded" },
+  { key: "all_senate", label: "All SENATE funded (SCR / workbook)" },
+  { key: "all_senate_2r", label: "All Senate 2R funded (Annex A-3)" },
 ];
+
+function hasSenate2r(f: FacilityRecord): boolean {
+  const status = f.budget.senate_2r_status;
+  if (status === "dropped") return false;
+  const total = f.budget.senate_2r_total;
+  return total != null && total !== 0;
+}
 
 export function matchesAllocFilter(f: FacilityRecord, key: string): boolean {
   if (!key || key === "all") return true;
@@ -54,6 +63,8 @@ export function matchesAllocFilter(f: FacilityRecord, key: string): boolean {
       return gab;
     case "all_senate":
       return sen;
+    case "all_senate_2r":
+      return hasSenate2r(f);
     default:
       return true;
   }
@@ -72,6 +83,7 @@ export function countAllocOptions(facilities: FacilityRecord[]): Record<AllocFil
     all_nep: 0,
     all_hgab: 0,
     all_senate: 0,
+    all_senate_2r: 0,
   };
   for (const f of facilities) {
     const nep = (f.budget.nep_total || 0) > 0;
@@ -80,6 +92,7 @@ export function countAllocOptions(facilities: FacilityRecord[]): Record<AllocFil
     if (nep) counts.all_nep += 1;
     if (gab) counts.all_hgab += 1;
     if (sen) counts.all_senate += 1;
+    if (hasSenate2r(f)) counts.all_senate_2r += 1;
     if (nep && gab && sen) counts.nep_hgab_senate += 1;
     else if (nep && gab && !sen) counts.nep_hgab += 1;
     else if (nep && !gab && sen) counts.nep_senate += 1;

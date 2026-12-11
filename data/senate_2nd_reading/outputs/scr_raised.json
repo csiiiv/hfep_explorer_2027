@@ -1,0 +1,245 @@
+{
+  "definition": "Annex A-4 rows with Senate/SCR amount greater than House amount",
+  "totals": {
+    "count": 13,
+    "house_php": 32577125000,
+    "scr_php": 65674387000,
+    "delta_php": 33097262000,
+    "note": "Equals printed OPERATIONS Increase when summed"
+  },
+  "by_program": [
+    {
+      "program": "1. Construction of By-Passes/Diversion Roads",
+      "count": 3,
+      "delta_php": 20097262000,
+      "scr_php": 37359554000,
+      "house_php": 17262292000
+    },
+    {
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "count": 4,
+      "delta_php": 4500000000,
+      "scr_php": 13086971000,
+      "house_php": 8586971000
+    },
+    {
+      "program": "1. Preventive Maintenance - Primary Roads",
+      "count": 1,
+      "delta_php": 3500000000,
+      "scr_php": 5211754000,
+      "house_php": 1711754000
+    },
+    {
+      "program": "2. Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Tertiary Roads",
+      "count": 1,
+      "delta_php": 1750000000,
+      "scr_php": 2870547000,
+      "house_php": 1120547000
+    },
+    {
+      "program": "2. Construction of Missing Links/New Roads",
+      "count": 2,
+      "delta_php": 1750000000,
+      "scr_php": 3822902000,
+      "house_php": 2072902000
+    },
+    {
+      "program": "1. Rehabilitation/Major Repair of Permanent Bridges",
+      "count": 1,
+      "delta_php": 1000000000,
+      "scr_php": 1864678000,
+      "house_php": 864678000
+    },
+    {
+      "program": "2. Construction of New Bridges",
+      "count": 1,
+      "delta_php": 500000000,
+      "scr_php": 1457981000,
+      "house_php": 957981000
+    }
+  ],
+  "rows": [
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r415",
+      "annex_page": 209,
+      "house_php": 8209919000,
+      "scr_php": 22209919000,
+      "delta_php": 14000000000,
+      "title": "c. Laguna Lakeshore Road Network (LLRN) Project - Phase I, KEDCF Loan No. PHL-27, ADB Loan No. 4523-PHI and AIIB Loan No. L0725A",
+      "hb_title": "c. Laguna Lakeshore Road Network (LLRN) Project - Phase I, KEDCF Loan No. PHL-27, ADB Loan No. 4523-PHI and AIIB Loan No. L0725A",
+      "senate_title": null,
+      "program": "1. Construction of By-Passes/Diversion Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r368",
+      "annex_page": 209,
+      "house_php": 8494406000,
+      "scr_php": 14494406000,
+      "delta_php": 6000000000,
+      "title": "a. Bataan-Cavite Interlink Bridge (BCIB) Project, ADB Loan No. 4432-PHI and AIIB Loan No. L0724A",
+      "hb_title": "a. Bataan-Cavite Interlink Bridge (BCIB) Project, ADB Loan No. 4432-PHI and AIIB Loan No. L0724A",
+      "senate_title": null,
+      "program": "1. Construction of By-Passes/Diversion Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r298",
+      "annex_page": 209,
+      "house_php": 1711754000,
+      "scr_php": 5211754000,
+      "delta_php": 3500000000,
+      "title": "a. Mindanao Transport Connectivity Improvement Project, IBRD Loan No. 9775-PH",
+      "hb_title": "a. Mindanao Transport Connectivity Improvement Project, IBRD Loan No. 9775-PH",
+      "senate_title": null,
+      "program": "1. Preventive Maintenance - Primary Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p210:r84",
+      "annex_page": 210,
+      "house_php": 3066805000,
+      "scr_php": 5066805000,
+      "delta_php": 2000000000,
+      "title": "e. Cavite Industrial Area Flood Risk Management Project (CIA-FRIMP), JICA Loan Nos. PH-P265 and PH-P284",
+      "hb_title": "e. Cavite Industrial Area Flood Risk Management Project (CIA-FRIMP), JICA Loan Nos. PH-P265 and PH-P284",
+      "senate_title": null,
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r584",
+      "annex_page": 209,
+      "house_php": 3039933000,
+      "scr_php": 5039933000,
+      "delta_php": 2000000000,
+      "title": "aa.ndPParsiingc-ipMaalrRikiivnearRsiver Channel Improvement Project (PMRCIP), Phase IV, JICA Loan Nos. PH- P271 and PH-P283",
+      "hb_title": "aa.ndPParsiingc-ipMaalrRikiivnearRsiver Channel Improvement Project (PMRCIP), Phase IV, JICA Loan Nos. PH- P271 and PH-P283",
+      "senate_title": null,
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r327",
+      "annex_page": 209,
+      "house_php": 1120547000,
+      "scr_php": 2870547000,
+      "delta_php": 1750000000,
+      "title": "a. Reconstruction and Development Plan for Greater Marawi, Stage 2, (Bangon Marawi Output 2), ADB Loan No. 3769-PHI",
+      "hb_title": "a. Reconstruction and Development Plan for Greater Marawi, Stage 2, (Bangon Marawi Output 2), ADB Loan No. 3769-PHI",
+      "senate_title": null,
+      "program": "2. Rehabilitation/ Reconstruction/ Upgrading of Damaged Paved Roads - Tertiary Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r450",
+      "annex_page": 209,
+      "house_php": 1362530000,
+      "scr_php": 2362530000,
+      "delta_php": 1000000000,
+      "title": "a. Improving Growth Corridors in Mindanao Road Sector Project (IGCMRSP), ADB Loan No. 3631-PHI",
+      "hb_title": "a. Improving Growth Corridors in Mindanao Road Sector Project (IGCMRSP), ADB Loan No. 3631-PHI",
+      "senate_title": null,
+      "program": "2. Construction of Missing Links/New Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r514",
+      "annex_page": 209,
+      "house_php": 864678000,
+      "scr_php": 1864678000,
+      "delta_php": 1000000000,
+      "title": "a. Metro Manila Priority Bridges Seismic Improvement Project (MMPBSIP), JICA Loan No. PH- P260",
+      "hb_title": "a. Metro Manila Priority Bridges Seismic Improvement Project (MMPBSIP), JICA Loan No. PH- P260",
+      "senate_title": null,
+      "program": "1. Rehabilitation/Major Repair of Permanent Bridges",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r477",
+      "annex_page": 209,
+      "house_php": 710372000,
+      "scr_php": 1460372000,
+      "delta_php": 750000000,
+      "title": "b. Samar Pacific Coastal Road II Project (Laoang II Bridge and Calomotan Bridge), KEDCF Loan No. PHL-26",
+      "hb_title": "b. Samar Pacific Coastal Road II Project (Laoang II Bridge and Calomotan Bridge), KEDCF Loan No. PHL-26",
+      "senate_title": null,
+      "program": "2. Construction of Missing Links/New Roads",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r542",
+      "annex_page": 209,
+      "house_php": 957981000,
+      "scr_php": 1457981000,
+      "delta_php": 500000000,
+      "title": "a. Accelerated Bridge Construction Project for Greater Economic Mobility and Calamity Response, France-Assisted",
+      "hb_title": "a. Accelerated Bridge Construction Project for Greater Economic Mobility and Calamity Response, France-Assisted",
+      "senate_title": null,
+      "program": "2. Construction of New Bridges",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p210:r70",
+      "annex_page": 210,
+      "house_php": 1581329000,
+      "scr_php": 1831329000,
+      "delta_php": 250000000,
+      "title": "d. Integrated Flood Resilience and Adaptation 1 (InFRA 1) Project, ADB Loan No. 4345-PHI",
+      "hb_title": "d. Integrated Flood Resilience and Adaptation 1 (InFRA 1) Project, ADB Loan No. 4345-PHI",
+      "senate_title": null,
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p210:r49",
+      "annex_page": 210,
+      "house_php": 898904000,
+      "scr_php": 1148904000,
+      "delta_php": 250000000,
+      "title": "b. Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 2; Water Projects, ADB Loan No. 4424 - PHI",
+      "hb_title": "b. Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 2; Water Projects, ADB Loan No. 4424 - PHI",
+      "senate_title": null,
+      "program": "1. Construction/ Rehabilitation of Flood Mitigation Facilities within Major River Basins",
+      "region": "National Capital Region",
+      "office": null
+    },
+    {
+      "status": "raised",
+      "annex_id": "senate_a4:p209:r395",
+      "annex_page": 209,
+      "house_php": 557967000,
+      "scr_php": 655229000,
+      "delta_php": 97262000,
+      "title": "b. Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 1: Roads and Bridges, ADB 4424-PHI",
+      "hb_title": "b. Infrastructure Preparation and Innovation Facility (IPIF), 2nd Additional Financing, Output 1: Roads and Bridges, ADB 4424-PHI",
+      "senate_title": null,
+      "program": "1. Construction of By-Passes/Diversion Roads",
+      "region": "National Capital Region",
+      "office": null
+    }
+  ]
+}

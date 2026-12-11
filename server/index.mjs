@@ -400,6 +400,18 @@ const server = http.createServer(async (req, res) => {
       return fs.createReadStream(p).pipe(res);
     }
 
+    // --- Movements (budget stage comparison) ---
+    if (urlPath === "/api/movements" && method === "GET") {
+      const p = path.join(JSON_DIR, "hfep_movements.json");
+      if (!fs.existsSync(p)) {
+        return sendJson(res, 404, {
+          error: "hfep_movements.json not found — run senate_2nd_reading/scripts/collate_hfep_movements.py",
+        });
+      }
+      res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+      return fs.createReadStream(p).pipe(res);
+    }
+
     // --- Validations routes ---
     if (urlPath === "/api/validations" && method === "GET") {
       return sendJson(res, 200, getAllValidationsMap());
@@ -547,9 +559,15 @@ const server = http.createServer(async (req, res) => {
       return sendJson(res, 200, { logs });
     }
 
-    // --- Local files streaming ---
+    // --- Local files streaming (with HTTP Range support for PDF viewers) ---
     if (urlPath.startsWith("/local-files/") && (method === "GET" || method === "HEAD")) {
-      const rel = decodeURIComponent(urlPath.slice("/local-files/".length));
+      let rel;
+      try {
+        rel = decodeURIComponent(urlPath.slice("/local-files/".length));
+      } catch {
+        res.writeHead(400);
+        return res.end("Bad path encoding");
+      }
       const stripped = rel.startsWith("downloads/") ? rel.slice("downloads/".length) : rel;
       const resolved = path.resolve(DOWNLOADS_DIR, stripped);
       if (!resolved.startsWith(DOWNLOADS_DIR + path.sep)) {
@@ -563,13 +581,57 @@ const server = http.createServer(async (req, res) => {
       const ext = path.extname(resolved).toLowerCase();
       const mime = MIME_TYPES[ext] || "application/octet-stream";
       const stat = fs.statSync(resolved);
-      res.writeHead(200, {
+      const totalSize = stat.size;
+      const baseName = path.basename(resolved);
+      const asciiName = baseName.replace(/[^\x20-\x7E]/g, "_").replace(/"/g, "'");
+      const commonHeaders = {
         "Content-Type": mime,
-        "Content-Length": String(stat.size),
-        "Content-Disposition": `inline; filename*=UTF-8''${encodeURIComponent(path.basename(resolved))}`,
+        "Accept-Ranges": "bytes",
+        "Cache-Control": "private, max-age=3600",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Disposition": `inline; filename="${asciiName}"; filename*=UTF-8''${encodeURIComponent(baseName)}`,
+      };
+
+      const rangeHeader = req.headers.range;
+      if (rangeHeader && method === "GET") {
+        const m = /^bytes=(\d*)-(\d*)$/.exec(String(rangeHeader).trim());
+        if (!m || (m[1] === "" && m[2] === "")) {
+          res.writeHead(416, { "Content-Range": `bytes */${totalSize}` });
+          return res.end();
+        }
+        let start = m[1] === "" ? Math.max(0, totalSize - Number(m[2])) : Number(m[1]);
+        let end = m[2] === "" ? totalSize - 1 : Math.min(totalSize - 1, Number(m[2]));
+        if (Number.isNaN(start) || Number.isNaN(end) || start < 0 || start > end || start >= totalSize) {
+          res.writeHead(416, { "Content-Range": `bytes */${totalSize}` });
+          return res.end();
+        }
+        const chunkSize = end - start + 1;
+        res.writeHead(206, {
+          ...commonHeaders,
+          "Content-Range": `bytes ${start}-${end}/${totalSize}`,
+          "Content-Length": String(chunkSize),
+        });
+        const stream = fs.createReadStream(resolved, { start, end });
+        res.on("close", () => stream.destroy());
+        stream.on("error", () => {
+          if (!res.headersSent) res.writeHead(500);
+          res.end();
+        });
+        return stream.pipe(res);
+      }
+
+      res.writeHead(200, {
+        ...commonHeaders,
+        "Content-Length": String(totalSize),
       });
       if (method === "HEAD") return res.end();
-      return fs.createReadStream(resolved).pipe(res);
+      const stream = fs.createReadStream(resolved);
+      res.on("close", () => stream.destroy());
+      stream.on("error", () => {
+        if (!res.headersSent) res.writeHead(500);
+        res.end();
+      });
+      return stream.pipe(res);
     }
 
     return sendJson(res, 404, { error: "Not found" });

@@ -1,0 +1,1444 @@
+{
+ "facility_rows": 240,
+ "paddle_data_rows": 449,
+ "fully_agreeing": 141,
+ "amount_mismatches": [
+  {
+   "name": "Brgy Poblacion, Lagonglong, Misamis Oriental Barangay Health Station",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Conner Rural Health Unit",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Lagawe, Ifugao Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Paracelis, Mt. Province Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "San Jose, Batangas Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Balayan, Batangas Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Poblacion 1, San Jose, Batangas Rural Health Unit",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 12000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 12000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Famy, Laguna Rural Health Unit",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Buenavista, Quezon Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Mulanay, Quezon Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Mamburao, Occidental Mindoro Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Araceli, Palawan Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Manito Rural Health Unit",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Milaor, Camarines Sur Rural Health Unit",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Caramoran, Catanduanes Super Health Center",
+   "page": 1,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 4
+  },
+  {
+   "name": "Ubay, Bohol Super Health Center",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Dauis, Bohol Super Health Center",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Laoang, Northern Samar Super Health Center",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Poona Piagapo, Lanao del Norte Rural Health Unit",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Calapagan, Lupon, Davao Oriental Super Health Center",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Norala Municipal Health Unit",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Buenavista, Agusan del Norte Rural Health Unit",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 5000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 5000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Ospital ng Sampaloc",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Ospital ng Maynila",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Taguig-Pateros District Hospital",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 500000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 500000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Benguet General Hospital",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 40000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 40000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Kalinga Gabriela Mija Kim Medical Center",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bontoc General Hospital",
+   "page": 2,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 10000000,
+     "paddle": 20000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Rosario District Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 42000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 42000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Ospital ng Imus",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "JP Rizal District Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Cainta Municipal Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Rizal Provincial Hospital System",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 80000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 80000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Sta. Cruz District Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 80000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 80000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Naujan Community Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 27550000
+    },
+    "medical_equipment": {
+     "pdfplumber": 27550000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Oriental Mindoro Provincial Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    },
+    "medical_equipment": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Oriental Mindoro Southern District Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 16890000
+    },
+    "medical_equipment": {
+     "pdfplumber": 16890000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Araceli-Dumaran District Hospital",
+   "page": 3,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 0,
+     "paddle": 2500000
+    },
+    "medical_equipment": {
+     "pdfplumber": 2500000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Eastern Bicol Medical Center",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 100000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Malay District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Capiz General Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Roxas Memorial Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Jesus M. Colmenares District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 60000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 60000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bacolod City General Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Cebu City Medical Center",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Cebu Provincial Hospital - Carcar",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 100000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Cebu Provincial Hospital - Danao",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 100000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Mandaue City Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Minglanilla District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Tuburan District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Eastern Samar Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 100000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Southern Leyte Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Samar Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 70000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 30000000,
+     "paddle": 70000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Labason District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Mahayag Municipal Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Zamboanga Del Sur First District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Zamboanga Del Sur Second District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Alicia District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 70000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 70000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Malangas Emergency Infirmary",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bukidnon Provincial Hospital - Kalilangan",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 37690000,
+     "paddle": 20000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 37690000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bukidnon Provincial Hospital - Maramag",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 150000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 150000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "San Fernando Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Don Gregorio T. Lluch Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Lanao del Norte Provincial Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Misamis Oriental Provincial Hospital - Talisayan",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 6950000,
+     "paddle": 25000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 6950000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Davao del Norte Hospital - Kapalong",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Carmen District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Samal District Hospital",
+   "page": 4,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 10000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "South Cotabato Provincial Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Surallah Community Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 20000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Valentina Galido Plaza Memorial Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Democrito O. Plaza Memorial Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Albor District Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 4000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 4000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Basilan Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 80000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 80000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Lanao del Sur Provincial Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "East Avenue Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Las Piñas General Hospital and Satellite Trauma Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 15000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Philippine Children's Medical Center",
+   "page": 5,
+   "diffs": {
+    "motor_vehicle": {
+     "pdfplumber": 8000000,
+     "paddle": 0
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Valenzuela Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": -100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 200000000,
+     "paddle": -100000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 200000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Cagayan Valley Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bataan General Hospital and Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Joni Villanueva General Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 176400000,
+     "paddle": 50000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 176400000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Laguna Regional Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 100000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 100000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Bicol Regional Hospital and Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 200000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 200000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Northern Mindanao Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 50000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 50000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Davao Regional Medical Center - Sawata",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Davao Occidental General Hospital",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 25000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 25000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Siargao Island Medical Center",
+   "page": 5,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 30000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 20000000,
+     "paddle": 30000000
+    },
+    "motor_vehicle": {
+     "pdfplumber": 0,
+     "paddle": 20000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "East Avenue Medical Center",
+   "page": 6,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 30000000
+    },
+    "total": {
+     "pdfplumber": 10000000,
+     "paddle": 30000000
+    }
+   },
+   "ncols": 5
+  },
+  {
+   "name": "Lung Center of the Philippines",
+   "page": 6,
+   "diffs": {
+    "infrastructure": {
+     "pdfplumber": 10000000,
+     "paddle": 0
+    },
+    "medical_equipment": {
+     "pdfplumber": 0,
+     "paddle": 15000000
+    },
+    "total": {
+     "pdfplumber": 10000000,
+     "paddle": 15000000
+    }
+   },
+   "ncols": 5
+  }
+ ],
+ "missing_in_ocr": [
+  {
+   "name": "Cuenca, Batangas Super Health Center",
+   "page": 1
+  },
+  {
+   "name": "Lidlidda Infirmary Hospital",
+   "page": 3
+  },
+  {
+   "name": "Tumauini Community Hospital",
+   "page": 3
+  },
+  {
+   "name": "City of San Fernando People's Hospital",
+   "page": 3
+  },
+  {
+   "name": "Calamba City Hospital",
+   "page": 3
+  },
+  {
+   "name": "San Pablo City District Hospital",
+   "page": 3
+  },
+  {
+   "name": "Cebu City Medical Center - Cebu City",
+   "page": 4
+  },
+  {
+   "name": "Maguindanao Provincial Hospital)",
+   "page": 5
+  },
+  {
+   "name": "San Lazaro Hospital",
+   "page": 6
+  }
+ ],
+ "component_cells_compared": {
+  "infrastructure": 231,
+  "medical_equipment": 231,
+  "motor_vehicle": 199,
+  "total": 231
+ },
+ "paddle_grand_totals": [
+  {
+   "page": 5,
+   "amounts": [
+    4592000000,
+    3390750000,
+    69000000,
+    8051750000
+   ]
+  }
+ ]
+}

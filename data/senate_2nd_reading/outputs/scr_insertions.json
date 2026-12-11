@@ -1,0 +1,9 @@
+{
+  "definition": "SCR insertion = Annex A-4 row with blank/zero House (gab) amount and positive SCR (sv) amount \u2014 same rule as Senate 2R-only",
+  "totals": {
+    "count": 0,
+    "scr_php": 0
+  },
+  "rows": [],
+  "note": "Empty for DPWH Annex A-4 under this definition"
+}

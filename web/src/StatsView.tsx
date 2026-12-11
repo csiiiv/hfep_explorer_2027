@@ -74,7 +74,9 @@ export default function StatsView({
         const kind = f.resource.resource_kind || "unknown";
         const key = r === "auth_required" ? `auth_required:${kind}` : r;
         const label =
-          key === "auth_required:spreadsheet"
+          key === "view_only_no_download"
+            ? "Pending: View-Only (Download Disabled)"
+            : key === "auth_required:spreadsheet"
             ? "Pending: Auth Required (Google Sheets)"
             : key === "auth_required:folder"
             ? "Pending: Auth Required (Drive Folder)"
@@ -85,7 +87,13 @@ export default function StatsView({
             : key === "not_found"
             ? "Pending: Link Not Found (404)"
             : `Pending: ${r}`;
-        addCov(key, label, r, r === "auth_required" ? "warn" : "bad", f.budget.nep_total, f.budget.gab_total);
+        const cls =
+          key === "view_only_no_download"
+            ? "accent"
+            : r === "auth_required"
+            ? "warn"
+            : "bad";
+        addCov(key, label, r, cls, f.budget.nep_total, f.budget.gab_total);
       }
     }
     const coverageRows = Array.from(coverageMap.values()).sort((a, b) => b.count - a.count);

@@ -1,0 +1,35 @@
+facility_code,facility,region,province,resource_code,pending_reason,missing_locally,nep_total,gab_total,sen_total,canonical_url
+FAC-0103,Barlig District Hospital,b. CAR,Mountain Province,RES-0059,remote_updated,50,9200000.0,9200000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0104,Besao District Hospital,b. CAR,Mountain Province,RES-0059,remote_updated,50,11500000.0,11500000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0105,Bontoc General Hospital,b. CAR,Mountain Province,RES-0059,remote_updated,50,0.0,0.0,30000000.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0106,Bontoc Rural Health Unit,b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0109,"Municipality of Barlig, Fiangtin Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,115000.0,115000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0110,"Municipality of Bauko, Letang Satellite Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0111,"Municipality of Bontoc, Alab Oriente Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,230000.0,230000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0112,"Municipality of Bontoc, Bayyo Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0113,"Municipality of Bontoc, Gonogon Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0114,"Municipality of Bontoc, Poblacion Bontoc Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0116,"Municipality of Natonin, Batnong Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,160000.0,160000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0117,"Municipality of Natonin, Tappo Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,115000.0,115000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0118,"Municipality of Natonin, Tonglayan Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,115000.0,115000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0119,"Municipality of Paracelis, Butigue Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,115000.0,115000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0120,"Municipality of Sadanga, Bekigan Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0121,"Municipality of Sadanga, Betwagan Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,125000.0,125000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0122,"Municipality of Sadanga, Samoki Barangay Health Station",b. CAR,Mountain Province,RES-0059,remote_updated,50,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0123,Paracelis District Hospital,b. CAR,Mountain Province,RES-0059,remote_updated,50,11500000.0,11500000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0124,Saclit Barangay Health Station,b. CAR,Mountain Province,RES-0059,remote_updated,50,115000.0,115000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0209,Baluga Barangay Health Station,e. Region III,Nueva Ecija,RES-0059,remote_updated,50,0.0,500000.0,0.0,https://drive.google.com/drive/folders/1Gy6Hfi4k62WaLJy7NZ0gHHKxtoN3aoGL
+FAC-0063,Manabo Rural Health Unit,b. CAR,Abra,RES-0070,remote_updated,1,920000.0,920000.0,0.0,https://drive.google.com/drive/folders/1K-3OpicGRjXBvJzRLSnu_04-nDdkqec1
+FAC-0064,"Municipality of Malibcong, Buanao Barangay Health Station",b. CAR,Abra,RES-0070,remote_updated,1,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1K-3OpicGRjXBvJzRLSnu_04-nDdkqec1
+FAC-0065,"Municipality of Malibcong, Pacgued Barangay Health Station",b. CAR,Abra,RES-0070,remote_updated,1,135000.0,135000.0,0.0,https://drive.google.com/drive/folders/1K-3OpicGRjXBvJzRLSnu_04-nDdkqec1
+FAC-0066,"Municipality of Tubo, Tiempo Barangay Health Station",b. CAR,Abra,RES-0070,remote_updated,1,0.0,2000000.0,0.0,https://drive.google.com/drive/folders/1K-3OpicGRjXBvJzRLSnu_04-nDdkqec1
+FAC-0352,"Burabod Barangay Health Station, Malinao",h. Region V,Albay,RES-0110,remote_updated,1,0.0,1500000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0362,DOH Provincial Medicine Warehouse,h. Region V,Camarines Norte,RES-0110,remote_updated,1,10000000.0,0.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0364,Labo District Hospital,h. Region V,Camarines Norte,RES-0110,remote_updated,1,0.0,5000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0371,Tinambac Municipal Hospital,h. Region V,Camarines Sur,RES-0110,remote_updated,1,0.0,5000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0374,Cawayan Municipal Hospital,h. Region V,Masbate,RES-0110,remote_updated,1,0.0,5000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0375,San Pascual Birthing Facility II,h. Region V,Masbate,RES-0110,remote_updated,1,1000000.0,1000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0376,Bulan Medicare Hospital,h. Region V,Sorsogon,RES-0110,remote_updated,1,0.0,20000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0377,Gubat District Hospital,h. Region V,Sorsogon,RES-0110,remote_updated,1,0.0,20000000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0450,Talisay City Rural Health Unit,j. NIR,Negros Occidental,RES-0110,remote_updated,1,17500000.0,17500000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4
+FAC-0516,"Municipality of Balangkayan, Balogo Barangay Health Station",l. Region VIII,Eastern Samar,RES-0110,remote_updated,1,590000.0,590000.0,0.0,https://drive.google.com/drive/folders/1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4

@@ -1,0 +1,49 @@
+# Corroborating Senate 2R insertions vs BetterGov DPWH report
+
+Report: https://budget.bettergov.ph/senate/2027/report/second-reading/dpwh
+
+## Agency-wide insertions
+
+| Source | Added | Restored | Insertions total |
+|---|---:|---:|---:|
+| BetterGov report / summary | 1,066 (₱51.51B) | 23 (₱5.43B) | **1,089 (₱56.94B)** |
+| Local Annex A-5 funded insertions | — | — | **1,089 (₱56.94B)** |
+
+Row match BetterGov → local Annex A-5: **1089/1089** (unmatched 0).
+
+## BIP Multi-Purpose Buildings insertions
+
+- Local: **385 added** (₱14,784,930,000) + **4 restored** (₱355,000,000) = **389 / ₱15,139,930,000**
+- Printed A-5 PAP Increase: ₱15,139,930,000 (equals local MPB insertions)
+- Matched into BetterGov parquet: **389/389**
+
+## BetterGov “25 largest” inserts vs our MPB samples
+
+Of the report’s top 25 added projects, **11** are under the MPB PAP; **10** also appear in our MPB top-10 added list.
+
+- ₱1000M p.183 — CONSTRUCTION (COMPLETION) OF MULTI PURPOSE BUILDING, CABALANTIAN, BACOLOR, PAMPANGA (15.00 ✓ our top-10
+- ₱700M p.179 — CONSTRUCTION OF MULTI-PURPOSE BUILDING (VALENZUELA MEDICAL CENTER), BRGY. KARUHATAN, VALEN ✓ our top-10
+- ₱550M p.179 — CONSTRUCTION OF LAON MULTI PURPOSE BUILDING WITH SITE DEVELOPMENT, BARANGAY VEINTE REALES, ✓ our top-10
+- ₱420M p.179 — CONSTRUCTION OF PLV ICT ACADEMY WITH GROUND IMPROVEMENT, BRGY. KARUHATAN, VALENZUELA CITY  ✓ our top-10
+- ₱300M p.184 — CONSTRUCTION OF MULTI-PURPOSE BUILDING (IMUS AUDITORIUM) AT MALAGASANG I-G, CITY OF IMUS,  ✓ our top-10
+- ₱300M p.184 — CONSTRUCTION/COMPLETION OF MULTI-PURPOSE BUILDING, SOUTHERN LUZON MULTI-SPECIALTY MEDICAL  ✓ our top-10
+- ₱300M p.186 — CONSTRUCTION OF 3-STOREY MULTI-PURPOSE BUILDING, MASBATE CITY, MASBATE (12.372083, 123.623 ✓ our top-10
+- ₱250M p.179 — CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING, GOVERNMENT CENTER, BARANGAY LOWER B ✓ our top-10
+- ₱250M p.179 — CONSTRUCTION (CONTINUATION) OF MUTLI-PURPOSE BUILDING (CITY VET COMPOUND), BARANGAY NEW LO ✓ our top-10
+- ₱250M p.186 — COMPLETION OF MULTI-PURPOSE BUILDING, BARANGAY POBLACION, DUMALAG, CAPIZ, (11.305660N, 122 ✓ our top-10
+- ₱232M p.179 — CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE BUILDING AT PAMAYANANG DIEGO SILANG AT BRGY. 
+
+## Restored from NEP — MPB overlap
+
+- ₱300M p.179 — CONSTRUCTION (CONTINUATION) OF MULTI-PURPOSE FACILITIES AND SITE DEVELOPMENT (JLO) AT BARA ✓
+- ₱30M p.289 — CONSTRUCTION OF MULTI-PURPOSE BUILDING, PALIMBANG, SULTAN KUDARAT (6.20658, 124.20289) ✓
+- ₱20M p.205 — CONSTRUCTION OF MULTI-PURPOSE BUILDING AT BARANGAY NAGSAING, CALASIAO PANGASINAN, 15.97510 ✓
+- ₱5M p.210 — CONSTRUCTION OF MULTI-PURPOSE BUILDING, BARANGAY DODAN, APARRI, CAGAYAN ✓
+
+## Verdict
+
+- `agency_insertions_totals`: **MATCH**
+- `agency_row_coverage`: **1089/1089**
+- `mpb_insertions_vs_printed_inc`: **MATCH**
+- `mpb_to_bettergov_rows`: **389/389**
+- `report_top_added_in_annex`: **25/25**

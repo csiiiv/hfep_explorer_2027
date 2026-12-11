@@ -1,0 +1,81 @@
+{
+  "definition": "Dropped = Annex A-4 funded (sv>0) and linked Annex A-5 Operations row cut to ₱0",
+  "totals": {
+    "count": 4,
+    "scr_php": 213464000
+  },
+  "rows": [
+    {
+      "chain_id": "hb:ic:c4916",
+      "scr_id": "senate_a4:p15:r549",
+      "scr_page": 15,
+      "scr_php": 135964000,
+      "house_php": 135964000,
+      "title": "Rehabilitation of Diokno Pumping Station 14.546137, 120.981690",
+      "hb_title": "Rehabilitation of Diokno Pumping Station",
+      "senate_title": "Rehabilitation of Diokno Pumping Station 14.546137, 120.981690",
+      "program": "Construction/ Maintenance of Flood Mitigation Structures and Drainage Systems",
+      "region": "NCR",
+      "office": "Central Office",
+      "r2_id": "senate_second_reading_a5:p33:r173",
+      "r2_page": 33,
+      "r2_php": 0,
+      "r2_title": "Rehabilitation of Diokno Pumping Station 14.546137, 120.981690",
+      "r2_gab_php": 135964000
+    },
+    {
+      "chain_id": "hb:ic:c15405",
+      "scr_id": "senate_a4:p166:r36",
+      "scr_page": 166,
+      "scr_php": 50000000,
+      "house_php": 50000000,
+      "title": "Construction of Multi-Purpose Building (City Hall), Lopez, Quezon (13.881483°, 122.250553°)",
+      "hb_title": "Construction of Multi-Purpose Building (City Hall), Lopez, Quezon",
+      "senate_title": "Construction of Multi-Purpose Building (City Hall), Lopez, Quezon (13.881483°, 122.250553°)",
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "region": "Region IV-A",
+      "office": "Quezon 2nd District Engineering Office",
+      "r2_id": "senate_second_reading_a5:p240:r543",
+      "r2_page": 240,
+      "r2_php": 0,
+      "r2_title": "Construction of Multi-Purpose Building (City Hall), Lopez, Quezon (13.881483°, 122.250553°)",
+      "r2_gab_php": 50000000
+    },
+    {
+      "chain_id": "hb:ic:c10675",
+      "scr_id": "senate_a4:p95:r306",
+      "scr_page": 95,
+      "scr_php": 20000000,
+      "house_php": 20000000,
+      "title": "Construction of Road, Barangay Malaguico (Zone 2) to Barangay Azucena (Zone 1), Sipocot, Camarines Sur, Sta. 16+896.00 - Sta. 17+260.00",
+      "hb_title": "Construction of Road, Barangay Malaguico (Zone 2) to Barangay Azucena (Zone 1), Sipocot, Camarines Sur",
+      "senate_title": "Construction of Road, Barangay Malaguico (Zone 2) to Barangay Azucena (Zone 1), Sipocot, Camarines Sur, Sta. 16+896.00 - Sta. 17+260.00",
+      "program": "BIP - Access Roads and/or Bridges from the National Roads leading to Major/ Strategic Public Buildings/ Facilities",
+      "region": "Region V",
+      "office": "Albay 3rd District Engineering Office",
+      "r2_id": "senate_second_reading_a5:p145:r397",
+      "r2_page": 145,
+      "r2_php": 0,
+      "r2_title": "Construction of Road, Barangay Malaguico (Zone 2) to Barangay Azucena (Zone 1), Sipocot, Camarines Sur, Sta. 16+896.00 - Sta. 17+260.00",
+      "r2_gab_php": 20000000
+    },
+    {
+      "chain_id": "hb:ic:c12689",
+      "scr_id": "senate_a4:p124:r265",
+      "scr_page": 124,
+      "scr_php": 7500000,
+      "house_php": 7500000,
+      "title": "Construction of Multi-Purpose Building, Barangay Poblacion, Buluan, Maguindanao del Sur (124.784031,6.714083)",
+      "hb_title": "Construction of Multi-Purpose Building, Barangay Poblacion, Buluan, Maguindanao del Sur",
+      "senate_title": "Construction of Multi-Purpose Building, Barangay Poblacion, Buluan, Maguindanao del Sur (124.784031,6.714083)",
+      "program": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+      "region": "Region XII",
+      "office": "Central Office",
+      "r2_id": "senate_second_reading_a5:p189:r196",
+      "r2_page": 189,
+      "r2_php": 0,
+      "r2_title": "Construction of Multi-Purpose Building, Barangay Poblacion, Buluan, Maguindanao del Sur (124.784031,6.714083)",
+      "r2_gab_php": 7500000
+    }
+  ]
+}

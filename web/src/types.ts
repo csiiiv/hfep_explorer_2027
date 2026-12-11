@@ -26,6 +26,9 @@ export interface MatchedFile {
 
 export interface FacilityDownload {
   downloaded: boolean;
+  /** True when local mirror is behind upstream (new/changed Drive files not yet synced). */
+  remote_updated?: boolean;
+  missing_file_count?: number;
   reason?: string;
   match_type?: string;
   match_confidence?: number;
@@ -49,6 +52,9 @@ export interface FacilityRecord {
     gab_total: number;
     variance_total: number;
     senate_total: number;
+    /** Senate 2nd Reading (Annex A-3) net change over House GAB, from hfep_movements. */
+    senate_2r_total?: number;
+    senate_2r_status?: string | null;
     statuses: string[];
   };
   budget_line_items: BudgetLineItem[];

@@ -1,0 +1,57 @@
+{
+  "pap": "BIP - Multi-Purpose Buildings/ Facilities to support Social Services",
+  "built_at": "2026-12-10T03:32:18.174Z",
+  "source_chat": "61bcd4cc-0326-4c40-a0e9-55b5e3eb33ab",
+  "method": "Local Annex A-5 + House/NEP chains classified by web/src/dpwhSecondReading.mjs; filter program === PAP; top-N by amount per status",
+  "inputs": {
+    "dpwh_json": "web/public/data/dpwh.json",
+    "dpwh_json_sha256": "d797df0e2582635e5c53864aaa3bff0acac7863bee805ec46a60c0c10a851c8b",
+    "annex_a5": "web/public/data/dpwh-senate-second-reading.json",
+    "annex_a5_sha256": "ab3d6b0cb9f2c5b4513fd3b3c5c05041651208a97bd7fcfe77069aa4e335fbfb",
+    "annex_a5_pdf": "senate_2nd_reading/Annex A-5. Details of DPWH's Programs and Projects.pdf",
+    "reference": "web/src/dpwhSecondReadingReference.json",
+    "reference_restorations": 23,
+    "bettergov_summary": "https://budget-assets.bettergov.ph/senate/2027/r2/dpwh/summary.json",
+    "bettergov_projects": "https://budget-assets.bettergov.ph/senate/2027/compare/dpwh/projects.parquet",
+    "bettergov_projects_sha256": "7e257bff1882ed71d4a08052086cbe93631ee47bdf26ecd6b46826dcea1b925b",
+    "bettergov_built_at": "2026-12-09T12:03:15Z"
+  },
+  "printed_pap": {
+    "annex_page": 178,
+    "house_php": 83706551000,
+    "senate_php": 70730546000,
+    "inc_php": 15139930000,
+    "dec_php": -28115935000,
+    "net_php": -12976005000
+  },
+  "status": {
+    "renamed": {
+      "count": 2023,
+      "amount_php": 26696913000
+    },
+    "cut": {
+      "count": 1789,
+      "amount_php": 28115935000
+    },
+    "added": {
+      "count": 385,
+      "amount_php": 14784930000
+    },
+    "restored": {
+      "count": 4,
+      "amount_php": 355000000
+    },
+    "raised": {
+      "count": 0,
+      "amount_php": 0
+    },
+    "reduced": {
+      "count": 0,
+      "amount_php": 0
+    },
+    "unchanged": {
+      "count": 0,
+      "amount_php": 0
+    }
+  }
+}

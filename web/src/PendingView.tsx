@@ -18,6 +18,9 @@ function fmtPhp(v: number): string {
 }
 
 function reasonKey(f: FacilityRecord): string {
+  if (f.download.remote_updated || f.download.reason === "remote_updated") {
+    return "remote_updated";
+  }
   const r = f.download.reason || "other";
   if (r === "auth_required") {
     return f.resource.resource_kind === "spreadsheet"
@@ -64,12 +67,16 @@ function allocationSourceLabel(key: string): string {
 
 function reasonLabel(key: string): { label: string; cls: string } {
   switch (key) {
+    case "view_only_no_download":
+      return { label: "View-Only (No Download)", cls: "accent" };
     case "auth_required_sheet":
       return { label: "Auth Required (Sheet)", cls: "warn" };
     case "auth_required_folder":
       return { label: "Auth Required (Folder)", cls: "warn" };
     case "empty_public_folder":
       return { label: "Empty Public Folder", cls: "purple" };
+    case "remote_updated":
+      return { label: "Remote Updated (Sync Needed)", cls: "accent" };
     case "no_url":
       return { label: "No URL", cls: "bad" };
     case "not_found":
@@ -109,7 +116,10 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
   }, [groupBy, search, reasonFilter, regionFilter, allocFilter]);
 
   const pendingFacilities = useMemo(
-    () => catalog.facilities.filter((f) => !f.download.downloaded),
+    () =>
+      catalog.facilities.filter(
+        (f) => !f.download.downloaded || f.download.remote_updated || f.download.reason === "remote_updated"
+      ),
     [catalog]
   );
 
@@ -123,10 +133,9 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
     [pendingFacilities]
   );
 
-  const filteredFacilities = useMemo(() => {
+  const baseFilteredFacilities = useMemo(() => {
     const q = search.trim().toLowerCase();
     return pendingFacilities.filter((f) => {
-      if (reasonFilter !== "all" && reasonKey(f) !== reasonFilter) return false;
       if (regionFilter !== "all" && f.region !== regionFilter) return false;
       if (!matchesAllocFilter(f, allocFilter)) return false;
       if (q) {
@@ -144,7 +153,89 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
       }
       return true;
     });
-  }, [pendingFacilities, search, reasonFilter, regionFilter, allocFilter]);
+  }, [pendingFacilities, search, regionFilter, allocFilter]);
+
+  const linkKindSummary = useMemo(() => {
+    const bucket = (kind: string) => {
+      if (kind === "spreadsheet") return "sheet";
+      if (kind === "folder" || kind === "open_id" || kind === "file") return "folder";
+      return "other";
+    };
+    const groups: Record<"folder" | "sheet" | "other", { facilities: number; links: Set<string> }> = {
+      folder: { facilities: 0, links: new Set() },
+      sheet: { facilities: 0, links: new Set() },
+      other: { facilities: 0, links: new Set() },
+    };
+    for (const f of baseFilteredFacilities) {
+      const g = bucket(f.resource.resource_kind || "");
+      groups[g].facilities += 1;
+      groups[g].links.add(f.resource.resource_code || f.facility_code);
+    }
+    return [
+      {
+        key: "folder_links",
+        label: "Folder links",
+        cls: "purple",
+        facilities: groups.folder.facilities,
+        sources: groups.folder.links.size,
+      },
+      {
+        key: "sheet_links",
+        label: "Sheet links",
+        cls: "warn",
+        facilities: groups.sheet.facilities,
+        sources: groups.sheet.links.size,
+      },
+      {
+        key: "other_links",
+        label: "Other / no URL",
+        cls: "neutral",
+        facilities: groups.other.facilities,
+        sources: groups.other.links.size,
+      },
+    ].filter((x) => x.facilities > 0 || x.sources > 0);
+  }, [baseFilteredFacilities]);
+
+  const reasonSummary = useMemo(() => {
+    const keys = [
+      "remote_updated",
+      "view_only_no_download",
+      "auth_required_sheet",
+      "auth_required_folder",
+      "empty_public_folder",
+      "no_url",
+      "not_found",
+    ] as const;
+    return keys.map((k) => {
+      const matched = baseFilteredFacilities.filter((f) => reasonKey(f) === k);
+      const resCount = new Set(matched.map((f) => f.resource.resource_code || f.facility_code)).size;
+      const sheetLinks = new Set(
+        matched
+          .filter((f) => f.resource.resource_kind === "spreadsheet")
+          .map((f) => f.resource.resource_code || f.facility_code)
+      ).size;
+      const folderLinks = new Set(
+        matched
+          .filter((f) =>
+            ["folder", "open_id", "file"].includes(f.resource.resource_kind || "")
+          )
+          .map((f) => f.resource.resource_code || f.facility_code)
+      ).size;
+      return {
+        key: k,
+        ...reasonLabel(k),
+        facilities: matched.length,
+        sources: resCount,
+        sheetLinks,
+        folderLinks,
+      };
+    });
+  }, [baseFilteredFacilities]);
+
+  const filteredFacilities = useMemo(() => {
+    if (reasonFilter === "all") return baseFilteredFacilities;
+    return baseFilteredFacilities.filter((f) => reasonKey(f) === reasonFilter);
+  }, [baseFilteredFacilities, reasonFilter]);
 
   const groupedSources = useMemo(() => {
     const map = new Map<
@@ -159,6 +250,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         nep: number;
         gab: number;
         senate: number;
+        senate_2r: number;
       }
     >();
     for (const f of filteredFacilities) {
@@ -173,12 +265,14 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         nep: 0,
         gab: 0,
         senate: 0,
+        senate_2r: 0,
       };
       cur.facilities.push(f);
       if (f.region) cur.regions.add(f.region);
       cur.nep += f.budget.nep_total || 0;
       cur.gab += f.budget.gab_total || 0;
       cur.senate += f.budget.senate_total || 0;
+      cur.senate_2r += f.budget.senate_2r_total || 0;
       map.set(code, cur);
     }
     return Array.from(map.values()).sort((a, b) => b.facilities.length - a.facilities.length);
@@ -202,6 +296,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "nep_total",
           "gab_total",
           "senate_total",
+          "senate_2r_total",
+          "senate_2r_status",
           "pending_source_url",
         ].join(","),
         ...filteredFacilities.map((f) =>
@@ -217,6 +313,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             f.budget.nep_total,
             f.budget.gab_total,
             f.budget.senate_total,
+            f.budget.senate_2r_total ?? "",
+            f.budget.senate_2r_status ?? "",
             f.resource.canonical_url || "",
           ]
             .map(csvEscape)
@@ -235,6 +333,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "nep_total",
           "gab_total",
           "senate_total",
+          "senate_2r_total",
           "pending_source_url",
         ].join(","),
         ...groupedSources.map((s) =>
@@ -247,6 +346,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             s.nep,
             s.gab,
             s.senate,
+            s.senate_2r,
             s.canonical_url || "",
           ]
             .map(csvEscape)
@@ -265,6 +365,62 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
 
   return (
     <div className="stats-page">
+      <div
+        className="stats-kpis"
+        style={{
+          gridTemplateColumns: `repeat(${Math.max(linkKindSummary.length, 1)}, minmax(0, 1fr))`,
+          marginBottom: 10,
+        }}
+      >
+        {linkKindSummary.map((item) => (
+          <div key={item.key} className="stat-card" title="Unique pending Drive links by kind">
+            <div style={{ marginBottom: 4 }}>
+              <span className={`badge ${item.cls}`}>{item.label}</span>
+            </div>
+            <div className={`stat-value ${item.cls}`}>{item.sources}</div>
+            <div className="stat-sub">
+              {item.sources} link{item.sources === 1 ? "" : "s"} · {item.facilities}{" "}
+              {item.facilities === 1 ? "facility" : "facilities"}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div
+        className="stats-kpis"
+        style={{ gridTemplateColumns: "repeat(6, minmax(0, 1fr))" }}
+      >
+        {reasonSummary.map((item) => {
+          const active = reasonFilter === item.key;
+          const kindBits = [
+            item.folderLinks ? `${item.folderLinks} folder` : null,
+            item.sheetLinks ? `${item.sheetLinks} sheet` : null,
+          ].filter(Boolean);
+          return (
+            <div
+              key={item.key}
+              className="stat-card"
+              onClick={() => setReasonFilter(active ? "all" : item.key)}
+              style={{
+                cursor: "pointer",
+                borderColor: active ? "var(--accent)" : undefined,
+                boxShadow: active ? "0 0 0 2px var(--accent-soft)" : undefined,
+              }}
+              title="Click to filter by this pending reason"
+            >
+              <div style={{ marginBottom: 4 }}>
+                <span className={`badge ${item.cls}`}>{item.label}</span>
+              </div>
+              <div className={`stat-value ${item.cls}`}>{item.facilities}</div>
+              <div className="stat-sub">
+                {item.sources} source(s)
+                {kindBits.length ? ` · ${kindBits.join(" · ")}` : ""}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
       <div className="filters" style={{ borderRadius: 8, border: "1px solid var(--border)" }}>
         <div className="tabs">
           <button
@@ -290,6 +446,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
 
         <select value={reasonFilter} onChange={(e) => setReasonFilter(e.target.value)}>
           <option value="all">All pending reasons ({pendingFacilities.length})</option>
+          <option value="remote_updated">Remote Updated (Sync Needed)</option>
+          <option value="view_only_no_download">View-Only (Download Disabled)</option>
           <option value="auth_required_sheet">Auth Required (Google Sheets)</option>
           <option value="auth_required_folder">Auth Required (Drive Folder)</option>
           <option value="empty_public_folder">Empty Public Folder</option>
@@ -326,6 +484,23 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
               ? `Pending Facilities (${filteredFacilities.length})`
               : `Pending Sources / Drive Links (${groupedSources.length})`}
           </span>
+          <span style={{ fontWeight: 500, color: "var(--text-muted)", fontSize: 13, marginLeft: 10 }}>
+            {(() => {
+              const sheets = new Set(
+                filteredFacilities
+                  .filter((f) => f.resource.resource_kind === "spreadsheet")
+                  .map((f) => f.resource.resource_code)
+              ).size;
+              const folders = new Set(
+                filteredFacilities
+                  .filter((f) =>
+                    ["folder", "open_id", "file"].includes(f.resource.resource_kind || "")
+                  )
+                  .map((f) => f.resource.resource_code)
+              ).size;
+              return `${folders} folder link${folders === 1 ? "" : "s"} · ${sheets} sheet link${sheets === 1 ? "" : "s"}`;
+            })()}
+          </span>
         </h2>
 
         <div style={{ overflowY: "auto", flex: 1 }}>
@@ -340,6 +515,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                   <th>NEP</th>
                   <th>GAB</th>
                   <th>Senate</th>
+                  <th title="Senate 2nd Reading Annex A-3 net change over House GAB">Senate 2R</th>
                   <th>Action</th>
                 </tr>
               </thead>
@@ -379,6 +555,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                       <td>{fmtPhp(f.budget.nep_total)}</td>
                       <td>{fmtPhp(f.budget.gab_total)}</td>
                       <td>{fmtPhp(f.budget.senate_total)}</td>
+                      <td>{fmtPhp(f.budget.senate_2r_total || 0)}</td>
                       <td>
                         <button className="btn" onClick={() => onSelectFacility(f.facility_code)}>
                           Inspect
@@ -400,6 +577,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                   <th>NEP</th>
                   <th>GAB</th>
                   <th>Senate</th>
+                  <th title="Senate 2nd Reading Annex A-3 net change over House GAB">Senate 2R</th>
                   <th style={{ textAlign: "left" }}>Pending Source URL</th>
                 </tr>
               </thead>
@@ -422,6 +600,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                       <td>{fmtPhp(s.nep)}</td>
                       <td>{fmtPhp(s.gab)}</td>
                       <td>{fmtPhp(s.senate)}</td>
+                      <td>{fmtPhp(s.senate_2r)}</td>
                       <td style={{ textAlign: "left", maxWidth: 420, wordBreak: "break-all" }}>
                         {s.canonical_url ? (
                           <a href={s.canonical_url} target="_blank" rel="noreferrer">

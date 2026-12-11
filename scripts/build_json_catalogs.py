@@ -177,6 +177,14 @@ def build_facilities_catalog(
     match_by_fac = {r["facility_code"]: r for _, r in match_df.iterrows()}
     files_by_res = {k: g for k, g in files_df.groupby("resource_code")}
 
+    probe_path = CSV_DIR / "auth_required_drive_probe.csv"
+    drive_probe = {}
+    if probe_path.exists():
+        import csv as _csv
+        with probe_path.open(encoding="utf-8") as _fh:
+            for _row in _csv.DictReader(_fh):
+                drive_probe[_row["resource_code"]] = _row["drive_status"]
+
     # Merge comp_final budget detail with facility_code/resource_code from fmap
     # Both have 758 rows; join on region, province, facility, status, nep_total, gab_total, sen_total
     merged = fmap.merge(
@@ -298,13 +306,16 @@ def build_facilities_catalog(
                 "files": matched_files,
             }
         else:
+            p_status = drive_probe.get(rcode)
+            if p_status == "view_only_no_download":
+                pending_reason = "view_only_no_download"
+            elif m_entry and m_entry.get("status") == "error" and clean_str(first["access_status"]) == "public":
+                pending_reason = "empty_public_folder"
+            else:
+                pending_reason = clean_str(first["access_status"])
             download_block = {
                 "downloaded": False,
-                "reason": (
-                    "empty_public_folder"
-                    if (m_entry and m_entry.get("status") == "error" and clean_str(first["access_status"]) == "public")
-                    else clean_str(first["access_status"])
-                ),
+                "reason": pending_reason,
                 "file_count": 0,
                 "total_bytes": 0,
                 "files": [],

@@ -42,6 +42,7 @@ Vite Dev Server (web/, port 5177)
 | `POST /api/auth/logout` | Public | Revokes session and clears cookie |
 | `GET /api/facilities` | Public | Serves `data/json/facilities_catalog.json` |
 | `GET /api/resources` | Public | Serves `data/json/resources_catalog.json` |
+| `GET /api/movements` | Public | Serves `data/json/hfep_movements.json` (four-stage budget movements; regenerate with `data/senate_2nd_reading/scripts/collate_hfep_movements.py`) |
 | `GET /api/validations` | Public | Returns all saved validations keyed by `facility_code` |
 | `POST /api/validations` | **Required** | Upserts or clears a validation record (`401` if unauthenticated) and appends to `audit_logs` |
 | `GET /api/validations/export.csv` | Public | Downloads all saved validations as CSV |
@@ -56,6 +57,7 @@ Vite Dev Server (web/, port 5177)
   - `web/src/PendingView.tsx` — **Pending** tab with **By Facility** / **By Pending Source** toggle, allocation source & reason filters, and CSV export.
   - `web/src/StatsView.tsx` — **Statistics** tab showing coverage, document types, match methods, resource kinds, validation progress, allocation sources, regions, and categories.
   - `web/src/AboutView.tsx` — **About** tab summarizing data sources, coverage, caveats, and validation workflow.
+  - `web/public/assets/movements-tab.{js,css}` + `tab-router.js` + `data-coverage-tab.{js,css}` — runtime-injected tabs (loaded from `index.html`) that sit outside the React tab state. **Movements** covers NEP → HGAB → Senate SCR → Senate 2R; SCR→2R data comes from `GET /api/movements`.
   - `web/src/allocFilter.ts` — Shared budget allocation source filter options (`NEP Only`, `HGAB Only`, `Senate Only`, combinations, and `All X funded`) and live count helper.
   - `web/src/types.ts` — Shared TypeScript interfaces.
 
@@ -66,6 +68,8 @@ Vite Dev Server (web/, port 5177)
 | `/` (or `/explorer`) | Explorer | `q`, `region`, `budget`, `download`, `validation`, `alloc`, `facility` |
 | `/pending` | Pending | `view=source`, `q`, `reason`, `region`, `alloc` |
 | `/statistics` (or `/stats`) | Statistics | — |
+| `/movements` | Movements (injected tab) | — |
+| `/data-coverage` | Data Coverage (injected tab) | — |
 | `/about` | About | — |
 
 ## Data Pipeline (`scripts/`)
@@ -74,3 +78,4 @@ Vite Dev Server (web/, port 5177)
 2. Download accessible Google Drive resources via `rclone` → `downloads/RES-####/` + `downloads/RES-####.zip` (`scripts/download_with_rclone.py`, documented in [`docs/rclone_download.md`](rclone_download.md)).
 3. Match downloaded subfolders/files back to facilities → `scripts/match_downloads_to_facilities.py`.
 4. Build unified JSON catalogs for the web app → `scripts/build_json_catalogs.py` → `data/json/facilities_catalog.json` and `data/json/resources_catalog.json`.
+5. Collate budget-stage movements (NEP → GAB → Senate CR → Senate 2R) → `data/senate_2nd_reading/scripts/collate_hfep_movements.py` → `data/json/hfep_movements.json` (served at `GET /api/movements`; see [`data/senate_2nd_reading/README.md`](../data/senate_2nd_reading/README.md)).
