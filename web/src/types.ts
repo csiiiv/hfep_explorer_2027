@@ -46,6 +46,8 @@ export interface SheetSupport {
   strategy?: string | null;
   sheet?: string | null;
   tab?: string | null;
+  /** Google Sheets URL for the matched CHD registry workbook. */
+  sheet_url?: string | null;
   sheet_facility?: string | null;
   district?: string | null;
   representative?: string | null;

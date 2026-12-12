@@ -68,6 +68,28 @@ function SheetDetail({ ss }: { ss: SheetSupport }) {
 
   return (
     <div style={{ display: "grid", gap: 12 }}>
+      {ss.sheet_url ? (
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 10,
+            flexWrap: "wrap",
+            padding: "10px 12px",
+            border: "1px solid var(--border)",
+            borderRadius: 8,
+            background: "var(--accent-soft)",
+          }}
+        >
+          <span style={{ fontWeight: 600 }}>CHD registry sheet</span>
+          {ss.sheet ? <span className="code-tag">{ss.sheet}</span> : null}
+          {ss.tab ? <span className="badge neutral">{ss.tab}</span> : null}
+          <a href={ss.sheet_url} target="_blank" rel="noreferrer" style={{ fontWeight: 600 }}>
+            Open Google Sheet ↗
+          </a>
+        </div>
+      ) : null}
+
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
         <Flag label="UHC" value={ss.uhc_site} />
         <Flag label="GIDA" value={ss.gida} />
@@ -89,6 +111,16 @@ function SheetDetail({ ss }: { ss: SheetSupport }) {
               </tr>
             ) : null
           )}
+          {ss.sheet_url ? (
+            <tr>
+              <td style={{ width: 180, color: "var(--text-muted)", textAlign: "left" }}>Sheet URL</td>
+              <td style={{ textAlign: "left", wordBreak: "break-all" }}>
+                <a href={ss.sheet_url} target="_blank" rel="noreferrer">
+                  {ss.sheet_url}
+                </a>
+              </td>
+            </tr>
+          ) : null}
         </tbody>
       </table>
 
@@ -236,6 +268,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
         "sheet_matched",
         "sheet",
         "tab",
+        "sheet_url",
         "sheet_facility",
         "representative",
         "district",
@@ -272,6 +305,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
           ss?.matched ? "TRUE" : "FALSE",
           ss?.sheet || "",
           ss?.tab || "",
+          ss?.sheet_url || "",
           ss?.sheet_facility || "",
           ss?.representative || "",
           ss?.district || "",
@@ -455,9 +489,22 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
                       </td>
                       <td>
                         {ss?.matched ? (
-                          <span className="badge accent" title={`${ss.sheet} / ${ss.tab}`}>
-                            {ss.sheet || "matched"}
-                          </span>
+                          <div style={{ display: "flex", flexDirection: "column", gap: 4, alignItems: "flex-start" }}>
+                            <span className="badge accent" title={`${ss.sheet} / ${ss.tab}`}>
+                              {ss.sheet || "matched"}
+                            </span>
+                            {ss.sheet_url ? (
+                              <a
+                                href={ss.sheet_url}
+                                target="_blank"
+                                rel="noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                                style={{ fontSize: 11.5 }}
+                              >
+                                Open sheet ↗
+                              </a>
+                            ) : null}
+                          </div>
                         ) : (
                           <span className="badge neutral">—</span>
                         )}

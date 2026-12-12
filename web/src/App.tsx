@@ -825,6 +825,21 @@ export default function App() {
                   </div>
 
                   <div className="detail-actions">
+                    {selected.sheet_support?.sheet_url && (
+                      <a
+                        className="btn primary"
+                        href={selected.sheet_support.sheet_url}
+                        target="_blank"
+                        rel="noreferrer"
+                        title={
+                          selected.sheet_support.sheet
+                            ? `CHD sheet ${selected.sheet_support.sheet}${selected.sheet_support.tab ? ` · ${selected.sheet_support.tab}` : ""}`
+                            : "Open matched CHD Google Sheet"
+                        }
+                      >
+                        Google Sheet ↗
+                      </a>
+                    )}
                     {selected.resource.canonical_url && (
                       <a
                         className="btn"

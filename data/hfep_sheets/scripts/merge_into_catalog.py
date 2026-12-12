@@ -114,6 +114,18 @@ def main() -> None:
             probes[r["folder_id"]] = r
     docs_local = load_docs_local()
 
+    # RES-#### -> Google Sheets URL from inventory
+    sheet_urls: dict[str, str] = {}
+    inv_path = CSV_DIR / "link_inventory.csv"
+    if inv_path.exists():
+        with inv_path.open(newline="") as fh:
+            for r in csv.DictReader(fh):
+                if (r.get("resource_kind") or "") != "spreadsheet":
+                    continue
+                url = (r.get("canonical_url") or "").strip()
+                if url:
+                    sheet_urls[r["resource_code"]] = url
+
     n_matched = n_docs = n_ready = n_public = n_docs_local = n_promoted = 0
     for f in cat["facilities"]:
         code = f["facility_code"]
@@ -147,13 +159,19 @@ def main() -> None:
         local = docs_local.get(code)
         if local and local.get("downloaded"):
             n_docs_local += 1
+        sheet_code = s.get("sheet") or None
+        sheet_url = sheet_urls.get(sheet_code or "", None) if sheet_code else None
+        # fallback: primary resource if it is itself a spreadsheet
+        if not sheet_url and (f.get("resource") or {}).get("resource_kind") == "spreadsheet":
+            sheet_url = (f.get("resource") or {}).get("canonical_url") or None
 
         f["sheet_support"] = {
             "matched": True,
             "confidence": s.get("confidence") or None,
             "strategy": s.get("match_strategy") or None,
-            "sheet": s.get("sheet") or None,
+            "sheet": sheet_code,
             "tab": s.get("tab") or None,
+            "sheet_url": sheet_url,
             "sheet_facility": s.get("sheet_facility") or None,
             "district": s.get("LEGISLATIVE DISTRICT") or None,
             "representative": s.get("DISTRICT REPRESENTATIVE") or None,
