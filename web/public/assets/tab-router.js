@@ -2,9 +2,11 @@
   const ROUTES = [
     { path: "/explorer", aliases: ["/", "/explorer"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "explorer" },
     { path: "/pending", aliases: ["/pending"], external: false, match: (btn) => btn.textContent.trim().toLowerCase().startsWith("pending") },
+    { path: "/sheets", aliases: ["/sheets", "/sheets-explorer"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "sheets" },
     { path: "/statistics", aliases: ["/statistics", "/stats"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "statistics" },
     { path: "/data-coverage", aliases: ["/data-coverage", "/coverage"], external: true, match: (btn) => btn.hasAttribute("data-hfep-coverage-tab") },
     { path: "/movements", aliases: ["/movements"], external: true, match: (btn) => btn.hasAttribute("data-hfep-movements-tab") },
+    { path: "/flags", aliases: ["/flags", "/flag-overview"], external: true, match: (btn) => btn.hasAttribute("data-hfep-flags-tab") },
     { path: "/about", aliases: ["/about"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "about" },
   ];
 
@@ -44,7 +46,8 @@
     const buttons = Array.from(navTabs.querySelectorAll(".nav-tab"));
     const hasCoverage = buttons.some((b) => b.hasAttribute("data-hfep-coverage-tab"));
     const hasMovements = buttons.some((b) => b.hasAttribute("data-hfep-movements-tab"));
-    if (!hasCoverage || !hasMovements) return false;
+    const hasFlags = buttons.some((b) => b.hasAttribute("data-hfep-flags-tab"));
+    if (!hasCoverage || !hasMovements || !hasFlags) return false;
 
     const route = findRouteByPath(pathname);
     if (!route) return true;

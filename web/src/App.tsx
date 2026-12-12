@@ -2,6 +2,7 @@ import { FormEvent, useCallback, useEffect, useMemo, useState } from "react";
 import { ALLOC_OPTIONS, countAllocOptions, matchesAllocFilter } from "./allocFilter";
 import AboutView from "./AboutView";
 import PendingView from "./PendingView";
+import SheetsExplorerView from "./SheetsExplorerView";
 import StatsView from "./StatsView";
 import type {
   AuditLogEntry,
@@ -85,11 +86,12 @@ const CHECKLIST_ITEMS: Array<{ key: keyof ValidationRecord["checklist"]; label: 
   { key: "manpower", label: "Manpower Availability" },
 ];
 
-type TabKey = "explorer" | "pending" | "stats" | "about";
+type TabKey = "explorer" | "pending" | "sheets" | "stats" | "about";
 
 function tabFromPath(pathname: string): TabKey {
   const clean = pathname.replace(/\/+$/, "").toLowerCase();
   if (clean === "/pending") return "pending";
+  if (clean === "/sheets" || clean === "/sheets-explorer") return "sheets";
   if (clean === "/statistics" || clean === "/stats") return "stats";
   if (clean === "/about") return "about";
   return "explorer";
@@ -97,6 +99,7 @@ function tabFromPath(pathname: string): TabKey {
 
 function pathForTab(tab: TabKey): string {
   if (tab === "pending") return "/pending";
+  if (tab === "sheets") return "/sheets";
   if (tab === "stats") return "/statistics";
   if (tab === "about") return "/about";
   return "/";
@@ -581,6 +584,12 @@ export default function App() {
               Pending ({catalog.counts.pending_facilities})
             </button>
             <button
+              className={`nav-tab ${activeTab === "sheets" ? "active" : ""}`}
+              onClick={() => setActiveTab("sheets")}
+            >
+              Sheets
+            </button>
+            <button
               className={`nav-tab ${activeTab === "stats" ? "active" : ""}`}
               onClick={() => setActiveTab("stats")}
             >
@@ -647,6 +656,17 @@ export default function App() {
         <AboutView catalog={catalog} resources={resources} />
       ) : activeTab === "pending" ? (
         <PendingView
+          catalog={catalog}
+          onSelectFacility={(fcode) => {
+            setDownloadFilter("all");
+            setRegionFilter("all");
+            setValidationFilter("all");
+            setSelectedCode(fcode);
+            setActiveTab("explorer");
+          }}
+        />
+      ) : activeTab === "sheets" ? (
+        <SheetsExplorerView
           catalog={catalog}
           onSelectFacility={(fcode) => {
             setDownloadFilter("all");
