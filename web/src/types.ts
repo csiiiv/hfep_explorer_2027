@@ -77,6 +77,13 @@ export interface SheetSupport {
     folder_name?: string | null;
     owner?: string | null;
   } | null;
+  docs_local?: {
+    docs_resource_code?: string | null;
+    docs_folder_id?: string | null;
+    downloaded?: boolean;
+    file_count?: number;
+    local_dir?: string | null;
+  } | null;
 }
 
 export interface FacilityRecord {

@@ -23,6 +23,36 @@ SHARED = SHEETS / "out" / "_shared"
 CATALOG = BASE / "data" / "json" / "facilities_catalog.json"
 
 
+def load_docs_local() -> dict[str, dict]:
+    """facility_code -> local docs download info from facility_docs_map + manifest."""
+    map_path = SHARED / "facility_docs_map.csv"
+    if not map_path.exists():
+        return {}
+    man = {}
+    man_path = BASE / "downloads" / "manifest_rclone.json"
+    if man_path.exists():
+        for r in json.loads(man_path.read_text()).get("resources", []):
+            man[r.get("resource_code")] = r
+    out = {}
+    with map_path.open(newline="") as f:
+        for r in csv.DictReader(f):
+            code = r["facility_code"]
+            rcode = r["docs_resource_code"]
+            m = man.get(rcode) or {}
+            local_dir = BASE / "downloads" / rcode
+            file_count = int(m.get("file_count") or 0)
+            if m.get("status") != "downloaded" and local_dir.exists():
+                file_count = sum(1 for p in local_dir.rglob("*") if p.is_file())
+            out[code] = {
+                "docs_resource_code": rcode,
+                "docs_folder_id": r.get("docs_folder_id"),
+                "downloaded": m.get("status") == "downloaded" or file_count > 0,
+                "file_count": file_count,
+                "local_dir": f"downloads/{rcode}" if (m.get("status") == "downloaded" or file_count > 0) else None,
+            }
+    return out
+
+
 def main() -> None:
     cat = json.loads(CATALOG.read_text())
     support = {r["facility_code"]: r for r in csv.DictReader((SHARED / "facility_supporting_data.csv").open())}
@@ -31,13 +61,18 @@ def main() -> None:
     if probe_path.exists():
         for r in csv.DictReader(probe_path.open()):
             probes[r["folder_id"]] = r
+    docs_local = load_docs_local()
 
-    n_matched = n_docs = n_ready = n_public = 0
+    n_matched = n_docs = n_ready = n_public = n_docs_local = 0
     for f in cat["facilities"]:
         code = f["facility_code"]
         s = support.get(code)
         if not s or str(s.get("matched")) not in ("True", "true", "1"):
             f["sheet_support"] = None
+            # still attach docs_local if present from map alone
+            if code in docs_local and docs_local[code].get("downloaded"):
+                f["sheet_support"] = {"matched": False, "docs_local": docs_local[code]}
+                n_docs_local += 1
             continue
         n_matched += 1
         docs_url = s.get("docs_url") or ""
@@ -56,6 +91,9 @@ def main() -> None:
             n_ready += 1
         if probe and probe.get("probe") == "public_view":
             n_public += 1
+        local = docs_local.get(code)
+        if local and local.get("downloaded"):
+            n_docs_local += 1
 
         f["sheet_support"] = {
             "matched": True,
@@ -94,6 +132,7 @@ def main() -> None:
                 "folder_name": probe.get("folder_name") or None,
                 "owner": probe.get("owner") or None,
             } if probe else None,
+            "docs_local": local,
         }
 
     cat["generated_at"] = datetime.now(timezone.utc).isoformat()
@@ -101,8 +140,9 @@ def main() -> None:
     cat["counts"]["sheet_docs_urls"] = n_docs
     cat["counts"]["sheet_ready"] = n_ready
     cat["counts"]["sheet_docs_public"] = n_public
+    cat["counts"]["sheet_docs_downloaded"] = n_docs_local
     CATALOG.write_text(json.dumps(cat, ensure_ascii=False, indent=2))
-    print(f"catalog updated: matched={n_matched} docs_urls={n_docs} ready={n_ready} public_folders={n_public}")
+    print(f"catalog updated: matched={n_matched} docs_urls={n_docs} ready={n_ready} public_folders={n_public} docs_downloaded={n_docs_local}")
 
     # also enrich pending_facilities.csv
     pf = BASE / "data" / "csv" / "pending_facilities.csv"

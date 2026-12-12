@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:35:23.202388+00:00",
+  "generated_at": "2026-12-12T06:59:20.061288+00:00",
   "counts": {
     "total_facilities": 757,
     "downloaded_facilities": 263,
@@ -8,7 +8,8 @@
     "sheet_matched": 492,
     "sheet_docs_urls": 300,
     "sheet_ready": 459,
-    "sheet_docs_public": 282
+    "sheet_docs_public": 282,
+    "sheet_docs_downloaded": 72
   },
   "facilities": [
     {
@@ -321,7 +322,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -436,7 +438,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -551,7 +554,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -666,7 +670,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -781,7 +786,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -896,7 +902,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1011,7 +1018,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1222,7 +1230,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1337,7 +1346,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1476,7 +1486,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1687,7 +1698,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1802,7 +1814,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -1965,7 +1978,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -2128,7 +2142,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -2369,7 +2384,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -2532,7 +2548,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -2695,7 +2712,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -2858,7 +2876,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3021,7 +3040,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3136,7 +3156,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3299,7 +3320,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3462,7 +3484,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3625,7 +3648,8 @@
           "n_items": 17,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -3783,7 +3807,8 @@
         "docs_url": null,
         "docs_text_ref": "INFRASTRUCTURE PROJECT",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -3878,7 +3903,8 @@
         "docs_url": null,
         "docs_text_ref": "2027 DJNRMHS Project Proposal Requirements",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -3973,7 +3999,8 @@
         "docs_url": null,
         "docs_text_ref": "Submission to DOH",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -4068,7 +4095,8 @@
         "docs_url": null,
         "docs_text_ref": " https://tinyurl.com/HFEP-JRRMMC-Requirement ",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -4247,7 +4275,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -4405,7 +4434,8 @@
         "docs_url": null,
         "docs_text_ref": "To follow ",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -4615,7 +4645,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -4853,7 +4884,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -4948,7 +4980,8 @@
         "docs_url": null,
         "docs_text_ref": "INFRA REQUIREMENTS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -5043,7 +5076,8 @@
         "docs_url": null,
         "docs_text_ref": "NCH HFEP 2027 Infra Requirements",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -5138,7 +5172,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -5365,7 +5400,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -5496,7 +5532,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -5643,7 +5680,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -5799,7 +5837,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -5947,7 +5986,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -6062,7 +6102,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -6218,7 +6259,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -6341,7 +6383,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -6553,7 +6596,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -6648,7 +6692,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -6806,7 +6851,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP-MYCA 12 Storey Hospital Annex BuildingUntitled folder",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -6901,7 +6947,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP Medical Equipment Requirements",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -6996,7 +7043,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP INFRA 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7091,7 +7139,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP REQUIREMENTS-EQUIPMENT",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7222,7 +7271,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -7317,7 +7367,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP-2027-BudgetProposal-Requirements",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7412,7 +7463,8 @@
         "docs_url": null,
         "docs_text_ref": "13. PAGASA Certification 2018.pdf\n12. DOST-PHIVOLCS Earthquake Hazard Assessment 2018.pdf\n11. DENR-MGB Geohazard Certifi",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7567,7 +7619,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -7662,7 +7715,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7757,7 +7811,8 @@
         "docs_url": null,
         "docs_text_ref": "VMC_INFRA_BP_2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -7852,7 +7907,8 @@
         "docs_url": null,
         "docs_text_ref": "VMC_INFRA_BP_2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -8010,7 +8066,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -8598,7 +8655,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -8778,7 +8836,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -8958,7 +9017,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -9053,7 +9113,8 @@
         "docs_url": null,
         "docs_text_ref": "IN.4.pdf IN.5.pdf  IN.3.pdf IN.6.pdf IN.7.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -9153,6 +9214,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0155",
+          "docs_folder_id": "1r2D-oB-7-yiL8170jrtuwm5haThNNVxt",
+          "downloaded": true,
+          "file_count": 118,
+          "local_dir": "downloads/RES-0155"
         }
       }
     },
@@ -9311,7 +9379,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -9735,7 +9804,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -10105,7 +10175,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -10364,7 +10435,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -10520,7 +10592,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -10910,7 +10983,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -11057,7 +11131,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -11312,7 +11387,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -11444,7 +11520,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -11559,7 +11636,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -11714,7 +11792,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -12009,7 +12088,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -12109,6 +12189,13 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0029",
+          "docs_folder_id": "17rDolNDBOyr_wLYLROd7fNsLFMIUNnWX",
+          "downloaded": true,
+          "file_count": 81,
+          "local_dir": "downloads/RES-0029"
         }
       }
     },
@@ -12404,7 +12491,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -12559,7 +12647,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -12706,7 +12795,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -12845,7 +12935,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -13057,7 +13148,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -13212,7 +13304,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -13359,7 +13452,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -13626,7 +13720,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -13833,7 +13928,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -14089,7 +14185,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -14288,7 +14385,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -14487,7 +14585,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -14785,7 +14884,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -14959,7 +15059,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15108,7 +15209,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15249,7 +15351,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15390,7 +15493,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15531,7 +15635,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15735,7 +15840,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -15909,7 +16015,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16050,7 +16157,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16175,7 +16283,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16300,7 +16409,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16425,7 +16535,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16566,7 +16677,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16766,7 +16878,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -16891,7 +17004,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -17408,7 +17522,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -17705,7 +17820,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -17836,7 +17952,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -17931,7 +18048,8 @@
         "docs_url": "https://drive.google.com/file/d/1fUyCmHAnJD57alMaKqcaWO563IMGEScI/view?usp=drive_link",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18026,7 +18144,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEPBP2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18121,7 +18240,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18365,7 +18485,8 @@
         "docs_url": null,
         "docs_text_ref": "Phase II - Multi-specialty, OR Complex, and Patient Wards Building ",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18460,7 +18581,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18555,7 +18677,8 @@
         "docs_url": null,
         "docs_text_ref": "CFERMTC MYCA 2027-2029",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18650,7 +18773,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -18813,7 +18937,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -18908,7 +19033,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19003,7 +19129,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19098,7 +19225,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19198,7 +19326,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -19353,7 +19482,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -19448,7 +19578,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19548,6 +19679,13 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0327",
+          "docs_folder_id": "1DASw4Sts95JipUXhCH_n6-LZ5owwVBgS",
+          "downloaded": true,
+          "file_count": 8,
+          "local_dir": "downloads/RES-0327"
         }
       }
     },
@@ -19643,7 +19781,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19738,7 +19877,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -19941,7 +20081,8 @@
           "n_items": 12,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -20137,7 +20278,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -20232,7 +20374,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -20332,6 +20475,13 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0319",
+          "docs_folder_id": "1_bvfuHNAa5RO-XHIqVrU3F1MhWpNDJG-",
+          "downloaded": true,
+          "file_count": 15,
+          "local_dir": "downloads/RES-0319"
         }
       }
     },
@@ -20559,7 +20709,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -20871,7 +21022,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -21029,7 +21181,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -21208,7 +21361,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -21402,7 +21556,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -21620,7 +21775,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -21783,7 +21939,8 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -21954,7 +22111,8 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -22243,7 +22401,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -22338,7 +22497,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -22478,7 +22638,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -22578,7 +22739,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -22678,6 +22840,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0360",
+          "docs_folder_id": "1PFW92yPPXLoHTSsr473C_Aid4AoZBGHr",
+          "downloaded": true,
+          "file_count": 66,
+          "local_dir": "downloads/RES-0360"
         }
       }
     },
@@ -22778,6 +22947,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0373",
+          "docs_folder_id": "1prhyRcf-3lgdyDiRWCZKh83cjsFPeZ5w",
+          "downloaded": true,
+          "file_count": 7,
+          "local_dir": "downloads/RES-0373"
         }
       }
     },
@@ -22965,7 +23141,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -23298,7 +23475,8 @@
           "n_items": 14,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -23393,7 +23571,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -23493,7 +23672,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -23651,7 +23831,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -23833,7 +24014,8 @@
         "docs_url": null,
         "docs_text_ref": "AMH",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -23933,6 +24115,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0354",
+          "docs_folder_id": "1zGzpXyv0SjH0M0NXGtr_VhHZR1BNrRGw",
+          "downloaded": true,
+          "file_count": 23,
+          "local_dir": "downloads/RES-0354"
         }
       }
     },
@@ -24151,7 +24340,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -24246,7 +24436,8 @@
         "docs_url": null,
         "docs_text_ref": "GH 4th and 5th Plan.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -24341,7 +24532,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -24743,7 +24935,8 @@
         "docs_url": null,
         "docs_text_ref": "BULACAN MEDICAL CENTER",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -24838,7 +25031,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -24933,7 +25127,8 @@
         "docs_url": null,
         "docs_text_ref": "Medical Equipment",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -25028,7 +25223,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -26145,7 +26341,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -26240,7 +26437,8 @@
         "docs_url": null,
         "docs_text_ref": "QUEZON SHC",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -26718,6 +26916,13 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0326",
+          "docs_folder_id": "1Bb0qLJ4bgr8VQ-j3a7EsCIyHHrwiB3tA",
+          "downloaded": true,
+          "file_count": 8,
+          "local_dir": "downloads/RES-0326"
         }
       }
     },
@@ -26813,7 +27018,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP Infra",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -26971,7 +27177,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027 PROPOSAL",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -27127,7 +27334,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -27290,6 +27498,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0332",
+          "docs_folder_id": "1ARnXjEj4T4E4i9xoWyzejUoYmilSwNBW",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0332"
         }
       }
     },
@@ -28078,7 +28293,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -28740,7 +28956,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -28898,7 +29115,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -29008,7 +29226,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -29202,7 +29421,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -29297,7 +29517,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -29397,6 +29618,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0368",
+          "docs_folder_id": "1KDz1n5ewy0J3c6Q-rxHRQFR02PwCUDkP",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0368"
         }
       }
     },
@@ -29681,7 +29909,8 @@
         "docs_url": null,
         "docs_text_ref": "Various Medical Equipment- HFEP Proposal 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -29776,7 +30005,8 @@
         "docs_url": null,
         "docs_text_ref": "Various Medical Equipment- HFEP Proposal 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -29958,7 +30188,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -30116,7 +30347,8 @@
         "docs_url": null,
         "docs_text_ref": "Improvement of OPD and Wellness Building",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -30211,7 +30443,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -30384,7 +30617,8 @@
         "docs_url": null,
         "docs_text_ref": "SEJAGEN",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -30610,6 +30844,13 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0329",
+          "docs_folder_id": "1-T5ZwnciRIKqblP3IrmBmr0vf8Cj7Cbj",
+          "downloaded": true,
+          "file_count": 7,
+          "local_dir": "downloads/RES-0329"
         }
       }
     },
@@ -30710,6 +30951,13 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0326",
+          "docs_folder_id": "1Bb0qLJ4bgr8VQ-j3a7EsCIyHHrwiB3tA",
+          "downloaded": true,
+          "file_count": 8,
+          "local_dir": "downloads/RES-0326"
         }
       }
     },
@@ -30805,7 +31053,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -30905,6 +31154,13 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0329",
+          "docs_folder_id": "1-T5ZwnciRIKqblP3IrmBmr0vf8Cj7Cbj",
+          "downloaded": true,
+          "file_count": 7,
+          "local_dir": "downloads/RES-0329"
         }
       }
     },
@@ -31005,6 +31261,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0363",
+          "docs_folder_id": "1rXtV_uXJ7qjv392HpGP_s-4_7VzSQbcr",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0363"
         }
       }
     },
@@ -31120,7 +31383,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -31215,7 +31479,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -31480,7 +31745,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -31575,7 +31841,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -31991,7 +32258,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -32138,7 +32406,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -32301,6 +32570,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0352",
+          "docs_folder_id": "1bdXSsbIz3KohVtNZRN07nBf_B01Mha4N",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0352"
         }
       }
     },
@@ -32401,6 +32677,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0352",
+          "docs_folder_id": "1bdXSsbIz3KohVtNZRN07nBf_B01Mha4N",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0352"
         }
       }
     },
@@ -32564,6 +32847,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0370",
+          "docs_folder_id": "1UbD_kNkKrzNjvaYNCv9cH80_9hP1Rem9",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0370"
         }
       }
     },
@@ -32785,7 +33075,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -33195,7 +33486,8 @@
         "docs_url": null,
         "docs_text_ref": "STRH HFEP 2027 BUDGET PROPOSAL.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -33610,6 +33902,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0365",
+          "docs_folder_id": "1ur9iyUP5UI6ziRpVASbqlV_BP1EB3VSG",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0365"
         }
       }
     },
@@ -33757,7 +34056,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -34167,7 +34467,8 @@
         "docs_url": null,
         "docs_text_ref": "QUEZON SHC",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -34262,7 +34563,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -34385,7 +34687,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -34485,6 +34788,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0345",
+          "docs_folder_id": "1lEbcKw88d2OktojYUDBcOJr1ovta0sV4",
+          "downloaded": true,
+          "file_count": 4,
+          "local_dir": "downloads/RES-0345"
         }
       }
     },
@@ -34580,7 +34890,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -34675,7 +34986,8 @@
         "docs_url": null,
         "docs_text_ref": "QUEZON SHC",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -34959,7 +35271,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -35180,7 +35493,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -35290,7 +35604,8 @@
         "docs_url": null,
         "docs_text_ref": "Torrijos Municipal Hospital (cert of manpower).pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -35390,6 +35705,13 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0340",
+          "docs_folder_id": "1y3b-ifWR5xco05MCPtKFXezYJT80B8wI",
+          "downloaded": true,
+          "file_count": 5,
+          "local_dir": "downloads/RES-0340"
         }
       }
     },
@@ -35485,7 +35807,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -35585,6 +35908,13 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0331",
+          "docs_folder_id": "1_UWyL8Sig_dWLCGG751Xd2o8zpI4Ze9I",
+          "downloaded": true,
+          "file_count": 7,
+          "local_dir": "downloads/RES-0331"
         }
       }
     },
@@ -35685,6 +36015,13 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0322",
+          "docs_folder_id": "17VB5wdg407W9w0gv5LJ218bfoQTa1Gcl",
+          "downloaded": true,
+          "file_count": 10,
+          "local_dir": "downloads/RES-0322"
         }
       }
     },
@@ -35824,7 +36161,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -35955,7 +36293,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36110,7 +36449,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36249,7 +36589,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36396,7 +36737,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36543,7 +36885,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36732,7 +37075,8 @@
         "docs_url": null,
         "docs_text_ref": "Araceli Dumaran District Hospital",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -36871,7 +37215,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -36971,6 +37316,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0347",
+          "docs_folder_id": "13XN0OdHjSFyxKeaRSNxadesn2HgdsdM4",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0347"
         }
       }
     },
@@ -37066,7 +37418,8 @@
         "docs_url": null,
         "docs_text_ref": "CSGH HFEP 2027 REQUEST REQUIREMENTS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -37192,7 +37545,8 @@
         "docs_url": null,
         "docs_text_ref": "El Nido community Hospital",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -37292,6 +37646,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0343",
+          "docs_folder_id": "1UVTPu5TYOll7Fswz3V-DoPt3_AjajCiR",
+          "downloaded": true,
+          "file_count": 4,
+          "local_dir": "downloads/RES-0343"
         }
       }
     },
@@ -37392,7 +37753,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -37507,7 +37869,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -37602,7 +37965,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -37702,6 +38066,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0334",
+          "docs_folder_id": "1IJP_8z7fyoMlQ12WI5gFOCEdL9FSnFxV",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0334"
         }
       }
     },
@@ -37802,6 +38173,13 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0330",
+          "docs_folder_id": "14a_Qi3qhoX_lgsDhBpqVDg4LfHDaPbb-",
+          "downloaded": true,
+          "file_count": 7,
+          "local_dir": "downloads/RES-0330"
         }
       }
     },
@@ -38081,7 +38459,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -38176,7 +38555,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -38460,7 +38840,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -38791,6 +39172,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0110",
+          "docs_folder_id": "1aZzrNKaC4SAd62l9C_BC0nfvemdw6AU4",
+          "downloaded": true,
+          "file_count": 441,
+          "local_dir": "downloads/RES-0110"
         }
       }
     },
@@ -38926,7 +39314,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -39021,7 +39410,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39116,7 +39506,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027 Attachments - to link\nBMC_NOTARIZED IMPLEMENTATION READINESS.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39211,7 +39602,8 @@
         "docs_url": null,
         "docs_text_ref": "2027 INFRA - BRGHGMC",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39306,7 +39698,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39464,7 +39857,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39763,7 +40157,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -39892,7 +40287,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -40117,7 +40513,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -40229,7 +40626,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -40365,7 +40763,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -40523,7 +40922,8 @@
         "docs_url": null,
         "docs_text_ref": "MAKATO (Infra)",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -40710,7 +41110,8 @@
           "n_items": 10,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -40810,6 +41211,13 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0325",
+          "docs_folder_id": "15sD65YPEH7OlHqJFlDf51HB7ssa3wmzf",
+          "downloaded": true,
+          "file_count": 8,
+          "local_dir": "downloads/RES-0325"
         }
       }
     },
@@ -40905,7 +41313,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -41118,7 +41527,8 @@
         "docs_url": "https://drive.google.com/file/d/1KvInlXCdodFxRZ_7e2y1mVVgKZ1sqBAj/view?usp=drive_link",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -41241,7 +41651,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -41341,6 +41752,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0353",
+          "docs_folder_id": "1uUUApbtkksLtq1NEAbSVblctCwWjtpB1",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0353"
         }
       }
     },
@@ -41544,7 +41962,8 @@
           "n_items": 12,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -41639,7 +42058,8 @@
         "docs_url": null,
         "docs_text_ref": "RAMON MAZA SENIOR MEMORIAL DISTRICT HOSPITALk",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -42164,7 +42584,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -42319,7 +42740,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -42437,7 +42859,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -42552,7 +42975,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -42723,7 +43147,8 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -42878,7 +43303,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -43036,7 +43462,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -43151,7 +43578,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -43306,7 +43734,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -43406,7 +43835,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -43918,7 +44348,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44018,6 +44449,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0323",
+          "docs_folder_id": "1H9i93H5JYTCnpE3Wsfgf9BT5qrciQZgz",
+          "downloaded": true,
+          "file_count": 9,
+          "local_dir": "downloads/RES-0323"
         }
       }
     },
@@ -44199,7 +44637,8 @@
         "docs_url": null,
         "docs_text_ref": "ILOILO PROVINCE HOSPITALS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44294,7 +44733,8 @@
         "docs_url": null,
         "docs_text_ref": "ILOILO PROVINCE HOSPITALS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44389,7 +44829,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44484,7 +44925,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44705,7 +45147,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -44815,7 +45258,8 @@
         "docs_url": null,
         "docs_text_ref": "ILOILO PROVINCE HOSPITALS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45043,7 +45487,8 @@
         "docs_url": null,
         "docs_text_ref": "ILOILO PROVINCE HOSPITALS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45138,7 +45583,8 @@
         "docs_url": null,
         "docs_text_ref": "ILOILO PROVINCE HOSPITALS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45296,7 +45742,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45454,7 +45901,8 @@
         "docs_url": null,
         "docs_text_ref": "[HFEP-2027-Western Visayas Medical Center]",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45549,7 +45997,8 @@
         "docs_url": null,
         "docs_text_ref": "INFRASTRUCTURE_MAPSS.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45644,7 +46093,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -45846,7 +46296,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -45946,6 +46397,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0346",
+          "docs_folder_id": "10BnbijlHWyfm1ZgLxbSQ8u9utxDGKmaJ",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0346"
         }
       }
     },
@@ -46216,7 +46674,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -46316,6 +46775,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0176",
+          "docs_folder_id": "1xIlft3hNg7oNyCGvg_jkY4WNY_cEWZkv",
+          "downloaded": true,
+          "file_count": 20,
+          "local_dir": "downloads/RES-0176"
         }
       }
     },
@@ -46416,6 +46882,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0008",
+          "docs_folder_id": "10iqybu3I-RLB4uUJ-dVIL8LeEFBuZB3o",
+          "downloaded": true,
+          "file_count": 9,
+          "local_dir": "downloads/RES-0008"
         }
       }
     },
@@ -46579,6 +47052,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0341",
+          "docs_folder_id": "1POJKc7mNm04Jj_own8tlqsbDafWhkhKp",
+          "downloaded": true,
+          "file_count": 4,
+          "local_dir": "downloads/RES-0341"
         }
       }
     },
@@ -46825,7 +47305,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -47188,7 +47669,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -47327,7 +47809,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -47427,7 +47910,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -47527,6 +48011,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0338",
+          "docs_folder_id": "1y3UVIRM_lHvRQzngucgMsibXxjagNCUP",
+          "downloaded": true,
+          "file_count": 5,
+          "local_dir": "downloads/RES-0338"
         }
       }
     },
@@ -47857,7 +48348,8 @@
           "n_items": 20,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -48206,7 +48698,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -48306,6 +48799,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0342",
+          "docs_folder_id": "1QWSRecYwe3HUsEXw_bdtldMG_RTFWQs4",
+          "downloaded": true,
+          "file_count": 16,
+          "local_dir": "downloads/RES-0342"
         }
       }
     },
@@ -48406,6 +48906,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0342",
+          "docs_folder_id": "1QWSRecYwe3HUsEXw_bdtldMG_RTFWQs4",
+          "downloaded": true,
+          "file_count": 16,
+          "local_dir": "downloads/RES-0342"
         }
       }
     },
@@ -48537,7 +49044,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -48637,7 +49145,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -48760,7 +49269,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49003,7 +49513,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49183,7 +49694,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49412,7 +49924,8 @@
           "n_items": 12,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49641,7 +50154,8 @@
           "n_items": 12,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49829,7 +50343,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -49993,7 +50508,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -50261,7 +50777,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -50510,7 +51027,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -50793,7 +51311,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -50932,7 +51451,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51032,6 +51552,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0036",
+          "docs_folder_id": "19UeA68nNTOxGKntdfvY5MskNbTJhWfJD",
+          "downloaded": true,
+          "file_count": 4,
+          "local_dir": "downloads/RES-0036"
         }
       }
     },
@@ -51155,7 +51682,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51350,7 +51878,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51561,7 +52090,8 @@
           "n_items": 13,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51684,7 +52214,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51784,7 +52315,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -51947,7 +52479,8 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -52042,7 +52575,8 @@
         "docs_url": null,
         "docs_text_ref": "Completion of 7-Storey OPD Ext., Dialysis & Laboratory Building - Phase II",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -52137,7 +52671,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -52232,7 +52767,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027 BP requirements INFRA",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -52513,7 +53049,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -52739,7 +53276,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -52839,6 +53377,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0351",
+          "docs_folder_id": "1aNtcdjn2LgefPQp2arKK-3P4-cXeTuIO",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0351"
         }
       }
     },
@@ -52939,7 +53484,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -53112,7 +53658,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -53212,6 +53759,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0358",
+          "docs_folder_id": "1CTCKxc7jl9XDGUB_wydqVvvOWlmkE5YF",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0358"
         }
       }
     },
@@ -53312,6 +53866,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0364",
+          "docs_folder_id": "1s3nsvmq7fm5p4qY5Z1j1NjKedA82sYdm",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0364"
         }
       }
     },
@@ -53407,7 +53968,8 @@
         "docs_url": null,
         "docs_text_ref": "Medical Equipment",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -53628,7 +54190,8 @@
         "docs_url": null,
         "docs_text_ref": "FY 2027 HFEP BUDGET PROPOSAL REQUIREMENTS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -53728,6 +54291,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0336",
+          "docs_folder_id": "1ZwDqdcGcYYEtovWrq-4jrN1OLsnB90Ct",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0336"
         }
       }
     },
@@ -53843,7 +54413,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -53943,7 +54514,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -54164,7 +54736,8 @@
         "docs_url": null,
         "docs_text_ref": "EQUIPMENT 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -54264,6 +54837,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0348",
+          "docs_folder_id": "16jdAMnpSEchKTbIGJV9hak0h1-4s22I4",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0348"
         }
       }
     },
@@ -54427,7 +55007,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -54522,7 +55103,8 @@
         "docs_url": null,
         "docs_text_ref": "2027 HFEP LEGACY tower 1",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -54764,6 +55346,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0078",
+          "docs_folder_id": "1MsYVxYECATdb5ablBqrKqNROEoJW4tOu",
+          "downloaded": true,
+          "file_count": 9,
+          "local_dir": "downloads/RES-0078"
         }
       }
     },
@@ -54943,7 +55532,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -55066,7 +55656,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -55161,7 +55752,8 @@
         "docs_url": null,
         "docs_text_ref": "RHU Maripipi_Site Readiness & Tax Dec.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -55308,7 +55900,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -55408,6 +56001,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0129",
+          "docs_folder_id": "1hechEiGm5Qm1MG7gMTRiYYDPeHAitbnd",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0129"
         }
       }
     },
@@ -55518,7 +56118,8 @@
         "docs_url": null,
         "docs_text_ref": "AMDMH_Site Readiness & Proof of Lot Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -55613,7 +56214,8 @@
         "docs_url": null,
         "docs_text_ref": "ESPH_CERT OF SITE READINESS & Tax Dec.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -55723,7 +56325,8 @@
         "docs_url": null,
         "docs_text_ref": "FAMH_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -55902,7 +56505,8 @@
         "docs_url": null,
         "docs_text_ref": "Oras District Hospital_Cetification of Site Readiness_Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56012,7 +56616,8 @@
         "docs_url": null,
         "docs_text_ref": "Taft District Hospital_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56107,7 +56712,8 @@
         "docs_url": null,
         "docs_text_ref": "BARUGO MUNICIPAL INFIRMARY - CERTIFICATION OF SITE READINES & Tax Dec.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56217,7 +56823,8 @@
         "docs_url": null,
         "docs_text_ref": "Carigara DH_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56375,7 +56982,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56470,7 +57078,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56565,7 +57174,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56660,7 +57270,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP PROPOSAL 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56755,7 +57366,8 @@
         "docs_url": null,
         "docs_text_ref": "RHU Jaro_Site Readniness & Lot Title.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56850,7 +57462,8 @@
         "docs_url": null,
         "docs_text_ref": "Leyte Provincial Hospital_Site Readiness.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -56945,7 +57558,8 @@
         "docs_url": null,
         "docs_text_ref": "RHU Leyte_Site Readiness & Tax Dec.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57068,7 +57682,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -57178,7 +57793,8 @@
         "docs_url": null,
         "docs_text_ref": "Calubian RHU_Site Readiness & Tax Dec.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57273,7 +57889,8 @@
         "docs_url": null,
         "docs_text_ref": "Ormoc Site Readiness and proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57383,7 +58000,8 @@
         "docs_url": null,
         "docs_text_ref": "Ormoc Site Readiness and proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57569,7 +58187,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -57664,7 +58283,8 @@
         "docs_url": null,
         "docs_text_ref": "ADH_Site Readiness & Proof of land ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57759,7 +58379,8 @@
         "docs_url": null,
         "docs_text_ref": "ADH_Site Readiness & Proof of land ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57869,7 +58490,8 @@
         "docs_url": "https://drive.google.com/file/d/1fSnN8lu6jc3QvJOLZpeRN_rVevmkfIEV/view?usp=drive_link",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -57969,6 +58591,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0355",
+          "docs_folder_id": "16VbSCyhxhrnhafqstgBy5B5XcI7cZbFh",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0355"
         }
       }
     },
@@ -58064,7 +58693,8 @@
         "docs_url": null,
         "docs_text_ref": "GB Tan Memorial Hospital_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -58300,7 +58930,8 @@
         "docs_url": null,
         "docs_text_ref": "NSPH_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -58395,7 +59026,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -58490,7 +59122,8 @@
         "docs_url": null,
         "docs_text_ref": "RHU Palapag_Site Readiness & Proof of land ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -58590,6 +59223,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0357",
+          "docs_folder_id": "1AeTAxRyxe5rgVu2eXGvZJWs9ibF39HGJ",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0357"
         }
       }
     },
@@ -58713,7 +59353,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -58808,7 +59449,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -58908,6 +59550,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0356",
+          "docs_folder_id": "1AY7_iS3aOyKohxDojUIANsw2Aa_vvhqq",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0356"
         }
       }
     },
@@ -59003,7 +59652,8 @@
         "docs_url": null,
         "docs_text_ref": "SIMC 2027 BP Scanned Docs",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -59224,7 +59874,8 @@
         "docs_url": null,
         "docs_text_ref": "Leyte Provincial Hospital_Site Readiness.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -59445,7 +60096,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -59545,6 +60197,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0366",
+          "docs_folder_id": "1-YEpYHtY129MciEcgo4YZof360YuUNJa",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0366"
         }
       }
     },
@@ -59640,7 +60299,8 @@
         "docs_url": null,
         "docs_text_ref": "Tarangnan District Hospital_Site Readiness & Proof of Land Ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -59740,6 +60400,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0350",
+          "docs_folder_id": "1EyvkmPdv9m3ot3XffxnnEtMiyLQw_DzZ",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0350"
         }
       }
     },
@@ -59840,7 +60507,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -59963,7 +60631,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -60058,7 +60727,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -60153,7 +60823,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -60316,6 +60987,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0371",
+          "docs_folder_id": "1Vw31vOPNrrzAaZR7yHjtINKikN9aEciW",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0371"
         }
       }
     },
@@ -60416,6 +61094,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0372",
+          "docs_folder_id": "1dIXLfq6FBl5AeGMod7J4zorN_8KXqFix",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0372"
         }
       }
     },
@@ -60511,7 +61196,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -60611,6 +61297,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0367",
+          "docs_folder_id": "1EN7kwCAHPY_lsTgDxXJTmft-NMbXVQVD",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0367"
         }
       }
     },
@@ -60706,7 +61399,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -60885,7 +61579,8 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -60980,7 +61675,8 @@
         "docs_url": null,
         "docs_text_ref": "DJRMH Infrastructure",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -61075,7 +61771,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -61190,7 +61887,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -61385,7 +62083,8 @@
           "n_items": 11,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -61563,7 +62262,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -61945,7 +62645,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -62045,6 +62746,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0333",
+          "docs_folder_id": "1DV6gv0B6PIrlKGmoagzq5_bb7ivnM7NG",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0333"
         }
       }
     },
@@ -62140,7 +62848,8 @@
         "docs_url": null,
         "docs_text_ref": "Equipping of the ZCMC Central Block Tower 2 Five Storey with Roof Deck-OR Complex",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -62381,7 +63090,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -62481,7 +63191,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -62639,7 +63350,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -62802,7 +63514,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -62897,7 +63610,8 @@
         "docs_url": null,
         "docs_text_ref": "Rank 1 Documentary Requirements",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -62997,7 +63711,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -63097,7 +63812,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -63212,7 +63928,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -63359,7 +64076,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -63963,7 +64681,8 @@
           "n_items": 11,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -64236,7 +64955,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -64462,7 +65182,8 @@
           "n_items": 0,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -64562,6 +65283,13 @@
           "n_items": 11,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0321",
+          "docs_folder_id": "1uJ4zXzHTrxj28PUVRc3ti2Q3zr2SuH3X",
+          "downloaded": true,
+          "file_count": 11,
+          "local_dir": "downloads/RES-0321"
         }
       }
     },
@@ -64662,6 +65390,13 @@
           "n_items": 11,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0321",
+          "docs_folder_id": "1uJ4zXzHTrxj28PUVRc3ti2Q3zr2SuH3X",
+          "downloaded": true,
+          "file_count": 11,
+          "local_dir": "downloads/RES-0321"
         }
       }
     },
@@ -64940,7 +65675,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -65035,7 +65771,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -65198,7 +65935,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -65329,7 +66067,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -65487,7 +66226,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP_IN_ADMINBUILDING_FINAL.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -65618,7 +66358,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -65815,7 +66556,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -65946,7 +66688,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -66173,7 +66916,8 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -66273,7 +67017,8 @@
           "n_items": null,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -66499,6 +67244,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0337",
+          "docs_folder_id": "1l78utM7bGWr6MKyXTtmqFpL8Apv9Wfkd",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0337"
         }
       }
     },
@@ -66599,6 +67351,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0359",
+          "docs_folder_id": "1He33qa-wB3EwCzJ49R3mgxNvgfn4Dvci",
+          "downloaded": true,
+          "file_count": 14,
+          "local_dir": "downloads/RES-0359"
         }
       }
     },
@@ -66825,6 +67584,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0369",
+          "docs_folder_id": "1RHoLI-8K3B8f1pYlOtVr_uTwyZiC7bWf",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0369"
         }
       }
     },
@@ -67046,7 +67812,8 @@
         "docs_url": null,
         "docs_text_ref": "INFRASTRUCTURE REQUIREMENTS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -67201,7 +67968,8 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -67467,7 +68235,8 @@
           "n_items": 12,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -67625,7 +68394,8 @@
         "docs_url": null,
         "docs_text_ref": "DOGH_HFEP INFRASTRUCTURE REQUIREMENTS",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -68161,7 +68931,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -68324,6 +69095,13 @@
           "n_items": 15,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0320",
+          "docs_folder_id": "1t99J3WEvaG1j97bKFTuojAqOZPYMHH67",
+          "downloaded": true,
+          "file_count": 14,
+          "local_dir": "downloads/RES-0320"
         }
       }
     },
@@ -68424,6 +69202,13 @@
           "n_items": 6,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0335",
+          "docs_folder_id": "1VrvUXx_P5Cg0j3V4pQg7ZpCjZF2pdBr4",
+          "downloaded": true,
+          "file_count": 6,
+          "local_dir": "downloads/RES-0335"
         }
       }
     },
@@ -68582,7 +69367,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -68803,7 +69589,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -68898,7 +69685,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -69119,7 +69907,8 @@
         "docs_url": "https://drive.google.com/file/d/1vVj7PQ2cAc7OAtJI1_xx8ppVke4BBMXI/view?usp=drive_link",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -69277,7 +70066,8 @@
         "docs_url": null,
         "docs_text_ref": "DRMC Infrastructure 2027 BP",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -69372,7 +70162,8 @@
         "docs_url": null,
         "docs_text_ref": "DRMC Infrastructure 2027 BP",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -69472,6 +70263,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0324",
+          "docs_folder_id": "1npZWLHMBgEWnMT38lYH20n4ilqfD3GLH",
+          "downloaded": true,
+          "file_count": 9,
+          "local_dir": "downloads/RES-0324"
         }
       }
     },
@@ -69572,6 +70370,13 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0328",
+          "docs_folder_id": "1kbeYYYjS8BqrXvy4B_KwleJsTP5JbZqv",
+          "downloaded": true,
+          "file_count": 8,
+          "local_dir": "downloads/RES-0328"
         }
       }
     },
@@ -69672,6 +70477,13 @@
           "n_items": 9,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0324",
+          "docs_folder_id": "1npZWLHMBgEWnMT38lYH20n4ilqfD3GLH",
+          "downloaded": true,
+          "file_count": 9,
+          "local_dir": "downloads/RES-0324"
         }
       }
     },
@@ -69908,7 +70720,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -70058,7 +70871,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -70153,7 +70967,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -70316,7 +71131,8 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -70789,7 +71605,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -70884,7 +71701,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP Proposals 2027 Attachments",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -70994,7 +71812,8 @@
         "docs_url": null,
         "docs_text_ref": "RBC_Site Readiness & Proof of land ownership.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -71506,7 +72325,8 @@
         "docs_url": null,
         "docs_text_ref": "E.B TESTING CENTER, INC..pdf\ngeohazard cert.pdf\ncertificate of site readiness.pdf\nland use.pdf\nSite Development Plan.pdf",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -72101,6 +72921,13 @@
           "n_items": 13,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0103",
+          "docs_folder_id": "1YTSLkHUR9Y8efnXFMT8rcfzpFYXKUiFD",
+          "downloaded": true,
+          "file_count": 13,
+          "local_dir": "downloads/RES-0103"
         }
       }
     },
@@ -72353,7 +73180,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -72516,7 +73344,8 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -72737,7 +73566,8 @@
         "docs_url": "https://drive.google.com/open?id=1FRpTI3uDt9bHtCEpkmbESYasXDeJxcps&usp=drive_copy",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -72837,6 +73667,13 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0374",
+          "docs_folder_id": "1sGcwFDYzinynMvpvaY1pfnScTX2TbKOq",
+          "downloaded": true,
+          "file_count": 1,
+          "local_dir": "downloads/RES-0374"
         }
       }
     },
@@ -72932,7 +73769,8 @@
         "docs_url": "https://drive.google.com/open?id=1FRpTI3uDt9bHtCEpkmbESYasXDeJxcps&usp=drive_copy",
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -73032,6 +73870,13 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0339",
+          "docs_folder_id": "1iKzYsYoA-DZUDNVet7y8V3jDdgME-6nA",
+          "downloaded": true,
+          "file_count": 5,
+          "local_dir": "downloads/RES-0339"
         }
       }
     },
@@ -73199,7 +74044,8 @@
           "n_items": 7,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -73370,7 +74216,8 @@
           "n_items": 8,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -73533,6 +74380,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0361",
+          "docs_folder_id": "1XA2_L3wEDxv8XLUjvs_SJtRu-i4X_v-e",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0361"
         }
       }
     },
@@ -73664,7 +74518,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -73803,7 +74658,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -73903,6 +74759,13 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0344",
+          "docs_folder_id": "1cmbpcOcGEo8HJxQ4vj0KIolgyL-WIGUV",
+          "downloaded": true,
+          "file_count": 4,
+          "local_dir": "downloads/RES-0344"
         }
       }
     },
@@ -74061,7 +74924,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -74263,7 +75127,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -74421,7 +75286,8 @@
         "docs_url": null,
         "docs_text_ref": "CRH 2027 Proposal",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -74536,7 +75402,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -74631,7 +75498,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -74770,7 +75638,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -74901,7 +75770,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75032,7 +75902,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75158,7 +76029,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -75305,7 +76177,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75444,7 +76317,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75583,7 +76457,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75678,7 +76553,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP Budget 2027 Supporting Docs_SIMC",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -75817,7 +76693,8 @@
           "n_items": 4,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -75940,7 +76817,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76087,7 +76965,8 @@
           "n_items": 5,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76182,7 +77061,8 @@
         "docs_url": null,
         "docs_text_ref": "ASTMMC HFEP 2027",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -76297,7 +77177,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76522,7 +77403,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76653,7 +77535,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76776,7 +77659,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76899,7 +77783,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -76999,6 +77884,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0349",
+          "docs_folder_id": "17YO3_p46HU11v-XED_fGKSwwuwV-LKrT",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0349"
         }
       }
     },
@@ -77130,7 +78022,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -77230,6 +78123,13 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0037",
+          "docs_folder_id": "19Wz-ktzQPEyPyqqJFzO7YC8HgieRE8Tl",
+          "downloaded": true,
+          "file_count": 3,
+          "local_dir": "downloads/RES-0037"
         }
       }
     },
@@ -77353,7 +78253,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -77476,7 +78377,8 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -77670,7 +78572,8 @@
           "n_items": 3,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -77833,6 +78736,13 @@
           "n_items": 2,
           "folder_name": null,
           "owner": null
+        },
+        "docs_local": {
+          "docs_resource_code": "RES-0362",
+          "docs_folder_id": "1kPSLGSXjPWaerup9uNfOgttSORy_yXan",
+          "downloaded": true,
+          "file_count": 2,
+          "local_dir": "downloads/RES-0362"
         }
       }
     },
@@ -77948,7 +78858,8 @@
           "n_items": 1,
           "folder_name": null,
           "owner": null
-        }
+        },
+        "docs_local": null
       }
     },
     {
@@ -78136,7 +79047,8 @@
         "docs_url": null,
         "docs_text_ref": "HFEP 2027 Budget Proposal",
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78231,7 +79143,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78326,7 +79239,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78421,7 +79335,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78579,7 +79494,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78674,7 +79590,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78769,7 +79686,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -78927,7 +79845,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79085,7 +80004,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79180,7 +80100,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79275,7 +80196,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79370,7 +80292,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79465,7 +80388,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {
@@ -79686,7 +80610,8 @@
         "docs_url": null,
         "docs_text_ref": null,
         "docs_folder_id": null,
-        "docs_probe": null
+        "docs_probe": null,
+        "docs_local": null
       }
     },
     {

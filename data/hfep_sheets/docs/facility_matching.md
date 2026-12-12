@@ -61,3 +61,20 @@ agreement upgrades confidence.
 | With coordinates | 179 |
 | With project description | 260 |
 | With PHFDP category | 246 |
+
+## Document coverage update (2026-12-12)
+
+How pending vs docs coverage interact:
+
+1. **Pending status** still means the *primary* resource (usually the CHD spreadsheet)
+   is not downloadable — 494 facilities remain pending for that reason.
+2. **Document coverage** is a parallel track: sheets point at per-facility docs folders.
+   Those folders can be public even when the spreadsheet is view-only.
+3. Pipeline: `register_and_download_docs.py` → register NEW folders as RES-0319+ →
+   rclone sync → `merge_into_catalog.py` attaches `sheet_support.docs_local`.
+
+Results after first download pass (pending-linked public non-empty folders):
+- 56 NEW resources registered (RES-0319 … RES-0374); inventory now 374
+- 66/66 folders downloaded (10 already known + 56 new)
+- **72 pending facilities** now have local supporting docs (**1,118 files**)
+- Pending count stays 494 (primary sheet still blocked); Docs Local KPI shows coverage

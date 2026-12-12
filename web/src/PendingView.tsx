@@ -128,7 +128,14 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
     const ready = matched.filter((f) => (f.sheet_support?.implementation_ready || "").toUpperCase() === "TRUE");
     const withDocs = matched.filter((f) => !!f.sheet_support?.docs_url);
     const publicDocs = withDocs.filter((f) => f.sheet_support?.docs_probe?.status === "public_view");
-    return { matched: matched.length, ready: ready.length, withDocs: withDocs.length, publicDocs: publicDocs.length };
+    const docsDownloaded = pendingFacilities.filter((f) => f.sheet_support?.docs_local?.downloaded);
+    return {
+      matched: matched.length,
+      ready: ready.length,
+      withDocs: withDocs.length,
+      publicDocs: publicDocs.length,
+      docsDownloaded: docsDownloaded.length,
+    };
   }, [pendingFacilities]);
 
   const regions = useMemo(
@@ -413,7 +420,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
       <div
         className="stats-kpis"
         style={{
-          gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+          gridTemplateColumns: "repeat(5, minmax(0, 1fr))",
           marginBottom: 10,
         }}
       >
@@ -444,6 +451,13 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           </div>
           <div className="stat-value purple">{sheetSupportSummary.publicDocs}</div>
           <div className="stat-sub">folders viewable</div>
+        </div>
+        <div className="stat-card" title="Supporting docs folders downloaded locally">
+          <div style={{ marginBottom: 4 }}>
+            <span className="badge accent">Docs Local</span>
+          </div>
+          <div className="stat-value accent">{sheetSupportSummary.docsDownloaded}</div>
+          <div className="stat-sub">folders on disk</div>
         </div>
       </div>
 
@@ -644,7 +658,12 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                             <a href={docsUrl} target="_blank" rel="noreferrer" style={{ fontSize: 11.5 }}>
                               Docs ↗
                             </a>
-                            {typeof docsItems === "number" ? (
+                            {ss?.docs_local?.downloaded ? (
+                              <div style={{ color: "var(--text-muted)", fontSize: 11 }}>
+                                local · {ss.docs_local.file_count ?? 0} file
+                                {(ss.docs_local.file_count ?? 0) === 1 ? "" : "s"}
+                              </div>
+                            ) : typeof docsItems === "number" ? (
                               <div style={{ color: "var(--text-muted)", fontSize: 11 }}>
                                 {docsItems} file{docsItems === 1 ? "" : "s"}
                               </div>
