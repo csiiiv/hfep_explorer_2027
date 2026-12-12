@@ -40,6 +40,45 @@ export interface FacilityDownload {
   files: MatchedFile[];
 }
 
+export interface SheetSupport {
+  matched: boolean;
+  confidence?: string | null;
+  strategy?: string | null;
+  sheet?: string | null;
+  tab?: string | null;
+  sheet_facility?: string | null;
+  district?: string | null;
+  representative?: string | null;
+  coordinates?: string | null;
+  uhc_site?: string | null;
+  gida?: string | null;
+  myca?: string | null;
+  aop_liph?: string | null;
+  rdc_endorsed?: string | null;
+  gad?: string | null;
+  phfdp_category?: string | null;
+  object_of_expenditure?: string | null;
+  project_description?: string | null;
+  project_type?: string | null;
+  facility_type?: string | null;
+  amount?: string | null;
+  ranking?: string | null;
+  requirements?: string | null;
+  remarks?: string | null;
+  requested_by_politicians?: string | null;
+  proponent?: string | null;
+  implementation_ready?: string | null;
+  docs_url?: string | null;
+  docs_text_ref?: string | null;
+  docs_folder_id?: string | null;
+  docs_probe?: {
+    status?: string | null;
+    n_items?: number | null;
+    folder_name?: string | null;
+    owner?: string | null;
+  } | null;
+}
+
 export interface FacilityRecord {
   facility_code: string;
   facility: string;
@@ -66,6 +105,8 @@ export interface FacilityRecord {
     access_status: string;
   };
   download: FacilityDownload;
+  /** Supporting data extracted from CHD HFEP registry sheets (gviz/tq). */
+  sheet_support?: SheetSupport | null;
 }
 
 export interface FacilitiesCatalog {

@@ -36,3 +36,28 @@ agreement upgrades confidence.
   readiness, docs URL/text, sheet amount/ranking/requirements
 - `out/_shared/facility_sheet_matches.csv` — all 4,000+ detailed match pairs
 - `out/_shared/facility_match_summary.csv` — per-facility best match
+- `out/_shared/facility_supporting_data.csv` — full supporting columns per facility
+  (legislator, coordinates, UHC/GIDA/MYCA/AOP/RDC/GAD, PHFDP, project desc/type,
+  amount, ranking, requirements, remarks, readiness, docs link)
+- `out/_shared/docs_folder_probes.csv` — accessibility probe of docs folders
+  (365 unique): **343 public_view** (324 non-empty, 1,447 items total),
+  13 not_found, 9 restricted
+
+## Merged into app data
+
+- `data/json/facilities_catalog.json` — each facility may carry `sheet_support`
+- `data/csv/link_pending_facilities.csv` / `pending_facilities.csv` — enrichment cols
+- Pending UI shows Ready / Docs columns + KPI cards (matched / ready / docs / public)
+
+### Pending-only rollup (494)
+
+| Metric | Count |
+|---|---|
+| Sheet matched | 263 |
+| Implementation Ready | 251 |
+| Docs Drive URL | 99 |
+| Publicly viewable docs folders | 82 |
+| With district representative | 252 |
+| With coordinates | 179 |
+| With project description | 260 |
+| With PHFDP category | 246 |

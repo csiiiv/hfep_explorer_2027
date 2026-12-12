@@ -123,6 +123,14 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
     [catalog]
   );
 
+  const sheetSupportSummary = useMemo(() => {
+    const matched = pendingFacilities.filter((f) => f.sheet_support?.matched);
+    const ready = matched.filter((f) => (f.sheet_support?.implementation_ready || "").toUpperCase() === "TRUE");
+    const withDocs = matched.filter((f) => !!f.sheet_support?.docs_url);
+    const publicDocs = withDocs.filter((f) => f.sheet_support?.docs_probe?.status === "public_view");
+    return { matched: matched.length, ready: ready.length, withDocs: withDocs.length, publicDocs: publicDocs.length };
+  }, [pendingFacilities]);
+
   const regions = useMemo(
     () => Array.from(new Set(pendingFacilities.map((f) => f.region).filter(Boolean))).sort(),
     [pendingFacilities]
@@ -293,6 +301,14 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "allocation_source",
           "resource_code",
           "resource_kind",
+          "implementation_ready",
+          "docs_url",
+          "docs_n_items",
+          "sheet_representative",
+          "sheet_phfdp_category",
+          "sheet_project_desc",
+          "sheet_amount",
+          "sheet_ranking",
           "nep_total",
           "gab_total",
           "senate_total",
@@ -310,6 +326,14 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             allocationSourceLabel(allocationSourceKey(f)),
             f.resource.resource_code,
             f.resource.resource_kind,
+            f.sheet_support?.implementation_ready || "",
+            f.sheet_support?.docs_url || "",
+            f.sheet_support?.docs_probe?.n_items ?? "",
+            f.sheet_support?.representative || "",
+            f.sheet_support?.phfdp_category || "",
+            f.sheet_support?.project_description || "",
+            f.sheet_support?.amount || "",
+            f.sheet_support?.ranking || "",
             f.budget.nep_total,
             f.budget.gab_total,
             f.budget.senate_total,
@@ -384,6 +408,43 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             </div>
           </div>
         ))}
+      </div>
+
+      <div
+        className="stats-kpis"
+        style={{
+          gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+          marginBottom: 10,
+        }}
+      >
+        <div className="stat-card" title="Pending facilities matched to CHD registry sheet rows">
+          <div style={{ marginBottom: 4 }}>
+            <span className="badge neutral">Sheet Matched</span>
+          </div>
+          <div className="stat-value">{sheetSupportSummary.matched}</div>
+          <div className="stat-sub">of {pendingFacilities.length} pending</div>
+        </div>
+        <div className="stat-card" title="IMPLEMENTATION READY? = TRUE in sheet">
+          <div style={{ marginBottom: 4 }}>
+            <span className="badge accent">Impl. Ready</span>
+          </div>
+          <div className="stat-value accent">{sheetSupportSummary.ready}</div>
+          <div className="stat-sub">from sheet flags</div>
+        </div>
+        <div className="stat-card" title="Pending facilities with docs Drive URL from sheets">
+          <div style={{ marginBottom: 4 }}>
+            <span className="badge warn">Docs Links</span>
+          </div>
+          <div className="stat-value warn">{sheetSupportSummary.withDocs}</div>
+          <div className="stat-sub">Drive URLs found</div>
+        </div>
+        <div className="stat-card" title="Docs folders confirmed publicly viewable">
+          <div style={{ marginBottom: 4 }}>
+            <span className="badge purple">Public Docs</span>
+          </div>
+          <div className="stat-value purple">{sheetSupportSummary.publicDocs}</div>
+          <div className="stat-sub">folders viewable</div>
+        </div>
       </div>
 
       <div
@@ -512,6 +573,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                   <th style={{ textAlign: "left" }}>Region / Province</th>
                   <th style={{ textAlign: "left" }}>Pending Reason</th>
                   <th style={{ textAlign: "left" }}>Pending Source</th>
+                  <th title="From CHD HFEP registry sheets">Ready</th>
+                  <th title="Supporting docs Drive link from sheets">Docs</th>
                   <th>NEP</th>
                   <th>GAB</th>
                   <th>Senate</th>
@@ -522,14 +585,28 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
               <tbody>
                 {filteredFacilities.map((f) => {
                   const rl = reasonLabel(reasonKey(f));
+                  const ss = f.sheet_support;
+                  const ready = (ss?.implementation_ready || "").toUpperCase() === "TRUE";
+                  const docsUrl = ss?.docs_url || "";
+                  const docsItems = ss?.docs_probe?.n_items;
                   return (
                     <tr key={f.facility_code}>
                       <td>
                         <div style={{ fontWeight: 600 }}>{f.facility}</div>
                         <div className="code-tag">{f.facility_code}</div>
+                        {ss?.representative ? (
+                          <div style={{ color: "var(--text-muted)", fontSize: 11, marginTop: 2 }}>
+                            {ss.representative}
+                          </div>
+                        ) : null}
                       </td>
                       <td style={{ textAlign: "left" }}>
                         {f.region} / {f.province}
+                        {ss?.phfdp_category ? (
+                          <div style={{ color: "var(--text-muted)", fontSize: 11, marginTop: 2 }}>
+                            {ss.phfdp_category}
+                          </div>
+                        ) : null}
                       </td>
                       <td style={{ textAlign: "left" }}>
                         <span className={`badge ${rl.cls}`}>{rl.label}</span>
@@ -551,6 +628,36 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                             <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>No URL</span>
                           )}
                         </div>
+                      </td>
+                      <td>
+                        {ss?.matched ? (
+                          <span className={`badge ${ready ? "accent" : "neutral"}`}>
+                            {ready ? "Ready" : ss.implementation_ready || "—"}
+                          </span>
+                        ) : (
+                          <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>—</span>
+                        )}
+                      </td>
+                      <td style={{ textAlign: "left", maxWidth: 180 }}>
+                        {docsUrl ? (
+                          <div>
+                            <a href={docsUrl} target="_blank" rel="noreferrer" style={{ fontSize: 11.5 }}>
+                              Docs ↗
+                            </a>
+                            {typeof docsItems === "number" ? (
+                              <div style={{ color: "var(--text-muted)", fontSize: 11 }}>
+                                {docsItems} file{docsItems === 1 ? "" : "s"}
+                              </div>
+                            ) : null}
+                          </div>
+                        ) : ss?.docs_text_ref ? (
+                          <span style={{ color: "var(--text-muted)", fontSize: 11 }} title={ss.docs_text_ref}>
+                            {ss.docs_text_ref.slice(0, 28)}
+                            {ss.docs_text_ref.length > 28 ? "…" : ""}
+                          </span>
+                        ) : (
+                          <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>—</span>
+                        )}
                       </td>
                       <td>{fmtPhp(f.budget.nep_total)}</td>
                       <td>{fmtPhp(f.budget.gab_total)}</td>
