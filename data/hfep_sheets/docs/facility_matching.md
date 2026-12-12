@@ -78,3 +78,12 @@ Results after first download pass (pending-linked public non-empty folders):
 - 66/66 folders downloaded (10 already known + 56 new)
 - **72 pending facilities** now have local supporting docs (**1,118 files**)
 - Pending count stays 494 (primary sheet still blocked); Docs Local KPI shows coverage
+
+## Pending drop via concrete docs (2026-12-12)
+
+Facilities with downloaded sheet-docs folders are promoted out of pending:
+`download.downloaded=true`, `match_type=sheet_docs_folder`.
+
+- Before: 494 pending
+- Promoted: 72 (1,118 files)
+- After: **422 pending** / **335 downloaded**
