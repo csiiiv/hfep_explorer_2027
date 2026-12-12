@@ -1,0 +1,5 @@
+# Large fetched data — regenerate with sheet_fetcher.py (~12 min)
+raw/
+out/
+analysis/
+logs/

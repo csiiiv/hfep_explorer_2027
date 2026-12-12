@@ -1,0 +1,2518 @@
+[
+ {
+  "code": "RES-0203",
+  "sheet_id": "133bJ9TPxq6lXgeyRxVwC5N57HXIpDZ-L9B76l61hZ0Y",
+  "fetched_at": "2026-12-12T05:33:44.349594+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "REQUIREMENTS",
+   "2027",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 1999,
+   "REQUIREMENTS": 14,
+   "2027": 104,
+   "COMPLIANT": 9,
+   "VETTED": 37
+  }
+ },
+ {
+  "code": "RES-0254",
+  "sheet_id": "1WIwqC3-8ZrIloT6gzQvXDWYmnR6LuaeSIqClAulkzMM",
+  "fetched_at": "2026-12-12T05:38:47.122137+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 74,
+   "VETTED": 50
+  }
+ },
+ {
+  "code": "RES-0200",
+  "sheet_id": "12WKGmHgtD9fxGCyG-CypxMNzejYG4jalu2mmcuJECEw",
+  "fetched_at": "2026-12-12T05:33:42.794784+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 48,
+   "VETTED": 12
+  }
+ },
+ {
+  "code": "RES-0201",
+  "sheet_id": "12bxhfAzEFEKN3cAQe_Ov5Riop5Cx0zaRUpFqmJTP5ws",
+  "fetched_at": "2026-12-12T05:33:43.307030+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 277,
+   "VETTED": 277
+  }
+ },
+ {
+  "code": "RES-0202",
+  "sheet_id": "12fPp-vC_9KIFZYsxh_cqRaRqvJTDMFWwtpZfEW2ghic",
+  "fetched_at": "2026-12-12T05:33:43.834442+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0204",
+  "sheet_id": "13RiVfc4wXLIsnyZDjaENyRmFp0HwRuTvrLqkXHWrn6M",
+  "fetched_at": "2026-12-12T05:33:44.875968+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 15,
+   "VETTED": 15
+  }
+ },
+ {
+  "code": "RES-0205",
+  "sheet_id": "13sA3hrCSmMZAaXJPWCJRwjoAD6EEoBjQNo6TNNxg7l8",
+  "fetched_at": "2026-12-12T05:33:45.387386+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 64,
+   "VETTED": 12
+  }
+ },
+ {
+  "code": "RES-0206",
+  "sheet_id": "14NqPnISfi87uiW8oEksK_MSkvmZ8rDOmHgWpyh5OPGg",
+  "fetched_at": "2026-12-12T05:33:45.911476+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 39,
+   "VETTED": 39
+  }
+ },
+ {
+  "code": "RES-0207",
+  "sheet_id": "15U5moLqB-cQnefqCzp1ds9ZadnEQFNVrA4tj_cEWv-0",
+  "fetched_at": "2026-12-12T05:33:46.422085+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "2026",
+   "2027",
+   "Sheet4",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "Sheet4": 0,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 7,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0208",
+  "sheet_id": "16L5JIn_yAWkiu_m3nfuSLK3VczYuw9dC87DSJ-U_Rto",
+  "fetched_at": "2026-12-12T05:33:46.932581+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 998,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 28,
+   "VETTED": 28
+  }
+ },
+ {
+  "code": "RES-0209",
+  "sheet_id": "17-Iitg2w3ESzbXx5jaleMv6iKX_vCOol7XZohmO-YiY",
+  "fetched_at": "2026-12-12T05:33:47.445509+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 11,
+   "VETTED": 11
+  }
+ },
+ {
+  "code": "RES-0210",
+  "sheet_id": "18ntpLoigUYgim1h7cHfyp9ZqcH5rjqZ50W1nTgBWZhY",
+  "fetched_at": "2026-12-12T05:33:47.956255+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 27,
+   "VETTED": 9
+  }
+ },
+ {
+  "code": "RES-0211",
+  "sheet_id": "18prWpRF4dasey4OXtQafvdBF-HAnrtIJKJoNEiKaRmc",
+  "fetched_at": "2026-12-12T05:33:48.469016+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 45,
+   "VETTED": 45
+  }
+ },
+ {
+  "code": "RES-0212",
+  "sheet_id": "19GPzvk6buyv5iW2n0dxbiyzAzHV4zkvw4Ho0JJFTCxE",
+  "fetched_at": "2026-12-12T05:33:48.980532+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0213",
+  "sheet_id": "19joBNKfTTdlwLHLSW2_1a8W4d6ohKQnohZ9DkmV9zEI",
+  "fetched_at": "2026-12-12T05:33:49.507744+00:00",
+  "from_cache": true,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 21,
+   "VETTED": 18
+  }
+ },
+ {
+  "code": "RES-0214",
+  "sheet_id": "1AA1Gi5C2lnjsFmz8g4MWHkAJGPqPLJeIPubzuJbpEVY",
+  "fetched_at": "2026-12-12T05:33:50.040207+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 86,
+   "VETTED": 86
+  }
+ },
+ {
+  "code": "RES-0215",
+  "sheet_id": "1AR4fqPqVFb92usUQC5gby-8lIT160hex8GAa_9iT_s0",
+  "fetched_at": "2026-12-12T05:33:57.543548+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0216",
+  "sheet_id": "1B2Er-rt_s_BvSww808Jghvq7pOCLaZGGvpMkLguYjvc",
+  "fetched_at": "2026-12-12T05:34:04.313628+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 27,
+   "VETTED": 27
+  }
+ },
+ {
+  "code": "RES-0217",
+  "sheet_id": "1BqRmsrNmVP6fO_TYOE9LdwNBhfvNW7qIjH0kknUuKA4",
+  "fetched_at": "2026-12-12T05:34:11.396199+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 19,
+   "VETTED": 16
+  }
+ },
+ {
+  "code": "RES-0218",
+  "sheet_id": "1CP01YWjJ54TkKgZcsAKy6D3Am5VzzTm3qj1L7oEJbGo",
+  "fetched_at": "2026-12-12T05:34:17.861377+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 22,
+   "VETTED": 5
+  }
+ },
+ {
+  "code": "RES-0219",
+  "sheet_id": "1EdXdfHEIt7FSBQz0oS4_3XKLeCtrNLB492t2xOixeHo",
+  "fetched_at": "2026-12-12T05:34:24.888317+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 4,
+   "VETTED": 4
+  }
+ },
+ {
+  "code": "RES-0220",
+  "sheet_id": "1Ftqxe7ekfLdA1FkWqm92ZlLADIbAAV40i0vpELISV-E",
+  "fetched_at": "2026-12-12T05:34:31.243556+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 4,
+   "VETTED": 4
+  }
+ },
+ {
+  "code": "RES-0221",
+  "sheet_id": "1GvS_jeLz_yheVv410uQh5Oqib6oD_sCny1w8mX2WkNM",
+  "fetched_at": "2026-12-12T05:34:38.138828+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 165,
+   "VETTED": 19
+  }
+ },
+ {
+  "code": "RES-0222",
+  "sheet_id": "1Hu3cydiDKSW8HZOSqIy1hhOMNCexTIrD4tut0mIOErQ",
+  "fetched_at": "2026-12-12T05:34:46.232577+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 14,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0223",
+  "sheet_id": "1IC34eIBg3Qjk1cUJuyhIde7awjXBsCXF7Az96o96Tps",
+  "fetched_at": "2026-12-12T05:34:52.920338+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 2,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0224",
+  "sheet_id": "1IoPD3_0EYZLDaM-fxR3kNDCLjy5vV_Bz8qnstX8r6kc",
+  "fetched_at": "2026-12-12T05:34:59.559040+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 43,
+   "VETTED": 43
+  }
+ },
+ {
+  "code": "RES-0225",
+  "sheet_id": "1KA-UDlUQUXiw2TOyWhHBt5V6P1jOET-l-gCiG6uwWjQ",
+  "fetched_at": "2026-12-12T05:35:06.816419+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "Sheet4",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "Sheet4": 0,
+   "2026": 954,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 7,
+   "VETTED": 46
+  }
+ },
+ {
+  "code": "RES-0226",
+  "sheet_id": "1KiQjE5PcWUovS6YZClimIXoYSDMl-bsjbtGZALsDfA4",
+  "fetched_at": "2026-12-12T05:35:16.002832+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 2,
+   "VETTED": 2
+  }
+ },
+ {
+  "code": "RES-0227",
+  "sheet_id": "1Kmc42JH1CmAPJicuNE3sNjxi969vMIT1yVpOEfd_WTc",
+  "fetched_at": "2026-12-12T05:35:23.189235+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 41,
+   "VETTED": 41
+  }
+ },
+ {
+  "code": "RES-0228",
+  "sheet_id": "1KzGf4yaCQj6QZjtOhrKkdxrntKo44EaOvxBN91fkfss",
+  "fetched_at": "2026-12-12T05:35:30.711628+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 998,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 27,
+   "VETTED": 27
+  }
+ },
+ {
+  "code": "RES-0229",
+  "sheet_id": "1MtPvbx_JERDFe48Qj8U4Ly2-TzzWiAVe55ztrma72D4",
+  "fetched_at": "2026-12-12T05:35:37.933469+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 5,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0230",
+  "sheet_id": "1MyT4Nib7_JLsL1m5QNwblCFui8IABx0Qpo4ltgCAqKI",
+  "fetched_at": "2026-12-12T05:35:45.814690+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 7,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0231",
+  "sheet_id": "1NGis1t5SrJv7r7_8gqdvUM3pt1Ofrah6M9sJ-DIfspU",
+  "fetched_at": "2026-12-12T05:35:52.115551+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 70,
+   "VETTED": 48
+  }
+ },
+ {
+  "code": "RES-0232",
+  "sheet_id": "1NRo_9Yr4yVMGNAGMqYaqdUzsGMtfMmPrDVZMjW9yyBo",
+  "fetched_at": "2026-12-12T05:35:59.792473+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 26,
+   "VETTED": 26
+  }
+ },
+ {
+  "code": "RES-0233",
+  "sheet_id": "1Nje4YV8IbdQMq1cwBlhU1AlnqmGnIj3ZVBvtYEHLvP0",
+  "fetched_at": "2026-12-12T05:36:06.500969+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 4,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 8,
+   "VETTED": 10
+  }
+ },
+ {
+  "code": "RES-0234",
+  "sheet_id": "1NosdUNykBmTdi78cM88K51hr0Xnf0V3gqk0quMgG1TY",
+  "fetched_at": "2026-12-12T05:36:14.197486+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 25,
+   "VETTED": 10
+  }
+ },
+ {
+  "code": "RES-0235",
+  "sheet_id": "1OpOlMtpmFQXg-B-eALKmcdJyGOiuuAp4mXIqSQXKVLI",
+  "fetched_at": "2026-12-12T05:36:21.221638+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "DD",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 5301,
+   "2026": 999,
+   "2027": 2299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 314,
+   "VETTED": 314
+  }
+ },
+ {
+  "code": "RES-0236",
+  "sheet_id": "1P-LsIKZt89_1YiVZK7eHDJQDDYeQpCY8YEeEO80ROuM",
+  "fetched_at": "2026-12-12T05:36:31.930429+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "VETTED",
+   "COMPLIANT"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 2,
+   "REQUIREMENTS": 14,
+   "VETTED": 1,
+   "COMPLIANT": 2
+  }
+ },
+ {
+  "code": "RES-0237",
+  "sheet_id": "1PC-eu-vpXN-911XUOgBf8Pu3kmODiJrQP4d-Pt-FNwA",
+  "fetched_at": "2026-12-12T05:36:39.543944+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 71,
+   "VETTED": 5
+  }
+ },
+ {
+  "code": "RES-0238",
+  "sheet_id": "1PEWcTjKVQePxwEs6cuE5EezmlSZDnTDH0rHbD9RFPQ8",
+  "fetched_at": "2026-12-12T05:36:46.524610+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 21,
+   "VETTED": 21
+  }
+ },
+ {
+  "code": "RES-0239",
+  "sheet_id": "1PRictMB5FVBm0p3_3qqfolJMBwsx98krskI_qRrbkvY",
+  "fetched_at": "2026-12-12T05:36:54.186409+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 111,
+   "VETTED": 110
+  }
+ },
+ {
+  "code": "RES-0240",
+  "sheet_id": "1Puw3MjmFYX03kHJV41ca2KN3dOuIvgvm2BbVGV648TM",
+  "fetched_at": "2026-12-12T05:37:01.331318+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "DD",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 1657,
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 26,
+   "VETTED": 2
+  }
+ },
+ {
+  "code": "RES-0241",
+  "sheet_id": "1QCYzKBTGgnE-CH_9HDI00GR1ozXZUkYBd0KAqa305zU",
+  "fetched_at": "2026-12-12T05:37:08.773917+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "DD",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 4901,
+   "2026": 999,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 98,
+   "VETTED": 98
+  }
+ },
+ {
+  "code": "RES-0242",
+  "sheet_id": "1R4CmPib5MZtolpTtcOeiKjW4tCMcGiYUre_MHmASqQU",
+  "fetched_at": "2026-12-12T05:37:18.209458+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 7,
+  "n_tabs_ok": 7,
+  "tab_names": [
+   "DD",
+   "Summary 1",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 4901,
+   "Summary 1": 30,
+   "2026": 2999,
+   "2027": 9,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 17,
+   "VETTED": 65
+  }
+ },
+ {
+  "code": "RES-0243",
+  "sheet_id": "1SBMGk9ceeDCqQaQLbHEwfaDvVybb9HcTEg68MMyMAqk",
+  "fetched_at": "2026-12-12T05:37:28.006475+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 37,
+   "VETTED": 37
+  }
+ },
+ {
+  "code": "RES-0244",
+  "sheet_id": "1SDTaUiqTcXvxT6NG_BSasAoeTgpNqWUmcOB6Xj1N0s8",
+  "fetched_at": "2026-12-12T05:37:35.525142+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 5,
+   "VETTED": 5
+  }
+ },
+ {
+  "code": "RES-0245",
+  "sheet_id": "1SmxuoNzwqlE8jRqDzYP0kI7MqsxD9-aAcZqOqBdzMEo",
+  "fetched_at": "2026-12-12T05:37:43.255310+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 29,
+   "VETTED": 29
+  }
+ },
+ {
+  "code": "RES-0246",
+  "sheet_id": "1Tsi24vZT2YSBKgf96ZbeNxZYJivcWdVlB9dHfzfNofs",
+  "fetched_at": "2026-12-12T05:37:49.012178+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 129,
+   "VETTED": 19
+  }
+ },
+ {
+  "code": "RES-0247",
+  "sheet_id": "1TxMxfnFDJ6PqHkGYXYIBiFXzh30ZnWh-HMLDDGFLG7I",
+  "fetched_at": "2026-12-12T05:37:56.459703+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 16,
+   "VETTED": 15
+  }
+ },
+ {
+  "code": "RES-0248",
+  "sheet_id": "1U0cxbMkMaHJ1J5fpxOI27GFSkxdjxSDFeR-dJyACkoU",
+  "fetched_at": "2026-12-12T05:38:03.185044+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 15,
+   "VETTED": 4
+  }
+ },
+ {
+  "code": "RES-0249",
+  "sheet_id": "1V-Kq6OzhTdpgF77EDzB7WdyEup4PMnZatyUoztjKlVk",
+  "fetched_at": "2026-12-12T05:38:10.223187+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 13,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0250",
+  "sheet_id": "1VHnAcTYP_b2A8K-NlCMaVXBJcFW1H60eQZgT9a4v45k",
+  "fetched_at": "2026-12-12T05:38:16.868015+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 82,
+   "VETTED": 74
+  }
+ },
+ {
+  "code": "RES-0251",
+  "sheet_id": "1VWShcIJzwN05ONVyL4kVAwe1aEFUXldLJcYKqD_grJ8",
+  "fetched_at": "2026-12-12T05:38:24.051390+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "DD",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 1657,
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 3,
+   "VETTED": 2
+  }
+ },
+ {
+  "code": "RES-0252",
+  "sheet_id": "1V_C1-d3_Uom1lr_tiebI2pe6vdC6itWBgMW0tnG3P9Y",
+  "fetched_at": "2026-12-12T05:38:32.444917+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 3,
+   "VETTED": 3
+  }
+ },
+ {
+  "code": "RES-0253",
+  "sheet_id": "1WIs0yVhn_A0aYubZKBrz2mWQJp9SE7ec1luZzN6rr9M",
+  "fetched_at": "2026-12-12T05:38:39.247763+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 7,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0255",
+  "sheet_id": "1XajATxROrFpuCNJcFMFz6ZJedu7_UAoXbGaj4tHrgZ8",
+  "fetched_at": "2026-12-12T05:38:54.972206+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 26,
+   "VETTED": 25
+  }
+ },
+ {
+  "code": "RES-0256",
+  "sheet_id": "1XgC4ggSh_HrIixhkLh846HV0Aj40tQarXpXtUX2IL8Y",
+  "fetched_at": "2026-12-12T05:39:02.464425+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 15,
+   "VETTED": 4
+  }
+ },
+ {
+  "code": "RES-0257",
+  "sheet_id": "1XmnwPLI2Q8Qal_y85rQkkk0NbAmQCT5frriCV1DH6r4",
+  "fetched_at": "2026-12-12T05:39:09.983507+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 27,
+   "VETTED": 26
+  }
+ },
+ {
+  "code": "RES-0258",
+  "sheet_id": "1XpMoxpt_cF3CYktd3FZ-B0QmOaCtAOmtE5iWhQAXEPw",
+  "fetched_at": "2026-12-12T05:39:16.844253+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED",
+   "Copy of VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 17,
+   "VETTED": 15,
+   "Copy of VETTED": 0
+  }
+ },
+ {
+  "code": "RES-0259",
+  "sheet_id": "1YBLQJ2C3I6bI55Vhyz_bGdivfFCycp0P6kmiqH2qnT8",
+  "fetched_at": "2026-12-12T05:39:25.128667+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 19,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0260",
+  "sheet_id": "1Yq2INOk0sMKg_c29qilMAdPOIHGxALVMxB5jzHTcJo8",
+  "fetched_at": "2026-12-12T05:39:32.310223+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 5,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0261",
+  "sheet_id": "1Z8n9laOJsM7n82hOXMUpGtmTX9uz1COlxDRFXdsF1KY",
+  "fetched_at": "2026-12-12T05:39:39.975012+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 19,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0262",
+  "sheet_id": "1Z_hTcjKP24O6buiTuB5_yr30Z4TLkpBc1cWBwV6RSpQ",
+  "fetched_at": "2026-12-12T05:39:46.909420+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 10,
+   "VETTED": 9
+  }
+ },
+ {
+  "code": "RES-0263",
+  "sheet_id": "1_toAP01L_KBeJlkKEwEmXum17q0q3OktHx3FCwk6fos",
+  "fetched_at": "2026-12-12T05:39:53.430241+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 41,
+   "VETTED": 41
+  }
+ },
+ {
+  "code": "RES-0264",
+  "sheet_id": "1a08zR4rMBaHjPXc7Co_mQO9cj2wB9gw4U6-dPt5lHMo",
+  "fetched_at": "2026-12-12T05:40:02.037094+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 26,
+   "VETTED": 26
+  }
+ },
+ {
+  "code": "RES-0265",
+  "sheet_id": "1aMBsPKsxI2AN6oN2gy-YVXKnlyC07A0ydJEg52iE4_w",
+  "fetched_at": "2026-12-12T05:40:08.778047+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 2,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0266",
+  "sheet_id": "1aXvneTKeNVc7ks_oWUo9K4WNsKmei7_6Ir3mOMUkaHg",
+  "fetched_at": "2026-12-12T05:40:15.785539+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0267",
+  "sheet_id": "1b_rGnda8RxW2YARD5A1oqRZM-0_Za4y-Fx-0sTGr--E",
+  "fetched_at": "2026-12-12T05:40:22.034692+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 7,
+  "n_tabs_ok": 7,
+  "tab_names": [
+   "2026",
+   "2027",
+   "DD",
+   "Sheet6",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 994,
+   "2027": 1299,
+   "DD": 4931,
+   "Sheet6": 99,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 266,
+   "VETTED": 127
+  }
+ },
+ {
+  "code": "RES-0268",
+  "sheet_id": "1bzEDLQfu3x_itF0_sSHtxi9VxWFjLk6vuOANAKT2hG8",
+  "fetched_at": "2026-12-12T05:40:35.309634+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 6,
+   "VETTED": 6
+  }
+ },
+ {
+  "code": "RES-0269",
+  "sheet_id": "1dpQf-Q8kWx159Tl84VTZ7WzVnrR3zEa1Snu-n2Dnciw",
+  "fetched_at": "2026-12-12T05:40:42.375507+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 23,
+   "2027": 11,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 105,
+   "VETTED": 113
+  }
+ },
+ {
+  "code": "RES-0270",
+  "sheet_id": "1e3gMqQc-x6fWjG7duA0QKCI3h9VaG9dqj2TFSrFYANg",
+  "fetched_at": "2026-12-12T05:40:48.911839+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 7,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0271",
+  "sheet_id": "1eQAqKR82Se0J5eK3eg1SYb1jj51qPXRynsnZr6SwYKE",
+  "fetched_at": "2026-12-12T05:40:55.173171+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 998,
+   "2027": 1296,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 14,
+   "VETTED": 14
+  }
+ },
+ {
+  "code": "RES-0272",
+  "sheet_id": "1evDSBM41soEmgHf9EcQp0EvmMx1TwFzfVkUKXXMv1Zo",
+  "fetched_at": "2026-12-12T05:41:02.763020+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 5,
+   "VETTED": 5
+  }
+ },
+ {
+  "code": "RES-0273",
+  "sheet_id": "1fMgaepjf2qmrh23yhUtwwDqSuLs2BRp5rElBBS46vxU",
+  "fetched_at": "2026-12-12T05:41:09.074945+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 12,
+   "VETTED": 12
+  }
+ },
+ {
+  "code": "RES-0274",
+  "sheet_id": "1ge5lzifZQuaG7NNh8h2865QXKGP5UslpBCk74TFOK8Q",
+  "fetched_at": "2026-12-12T05:41:15.591618+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 3,
+   "VETTED": 3
+  }
+ },
+ {
+  "code": "RES-0275",
+  "sheet_id": "1hRNnf-or1HspIVeNk3o_votRjBMNCN37iRiGYuWpza8",
+  "fetched_at": "2026-12-12T05:41:22.527313+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 2,
+   "VETTED": 2
+  }
+ },
+ {
+  "code": "RES-0276",
+  "sheet_id": "1iAvEu6XsckD5sL-BWxXy4EX6o65rYqQygirQOrERY0Y",
+  "fetched_at": "2026-12-12T05:41:28.910349+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 9,
+  "n_tabs_ok": 9,
+  "tab_names": [
+   "2026",
+   "2027",
+   "Copy of 2027",
+   "Copy of 2026 1",
+   "2026_V3",
+   "2026_v2",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "Copy of 2027": 299,
+   "Copy of 2026 1": 999,
+   "2026_V3": 43,
+   "2026_v2": 974,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 39,
+   "VETTED": 39
+  }
+ },
+ {
+  "code": "RES-0277",
+  "sheet_id": "1iZlWWK6s5buSZ7CpUi2BSrYZGCJV3TKDpwP90AFq2gs",
+  "fetched_at": "2026-12-12T05:41:41.297478+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 10,
+   "VETTED": 10
+  }
+ },
+ {
+  "code": "RES-0278",
+  "sheet_id": "1j5jYMLuFuP3zHhQMkiJhW-dDtsGR3R3ysfz4LRTxuGE",
+  "fetched_at": "2026-12-12T05:41:48.397367+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 85,
+   "VETTED": 85
+  }
+ },
+ {
+  "code": "RES-0279",
+  "sheet_id": "1jXcr6hwP6zXO1Jbz5RfYA03KsmVzgz89TZEDhWEUtlE",
+  "fetched_at": "2026-12-12T05:41:55.164880+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0280",
+  "sheet_id": "1jbZc0HiUvGjxnlhhHeVdSDhRXZZH_M4yNc_F9vckKFY",
+  "fetched_at": "2026-12-12T05:42:02.021638+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 3,
+   "VETTED": 3
+  }
+ },
+ {
+  "code": "RES-0281",
+  "sheet_id": "1kWiqiWFn7TN6wfDkAxCH6V9hlXTloSyZKtRk6axHV8A",
+  "fetched_at": "2026-12-12T05:42:09.072329+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 10,
+   "VETTED": 4
+  }
+ },
+ {
+  "code": "RES-0282",
+  "sheet_id": "1kpx8pN1KstkmNDQt-zH3knCJTwCMxMT8weCp2FGrEO8",
+  "fetched_at": "2026-12-12T05:42:15.884614+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 35,
+   "VETTED": 35
+  }
+ },
+ {
+  "code": "RES-0283",
+  "sheet_id": "1lbA_vme3QpuHIB53UFXkfXk7GLjRZfLRwvZz6pLHrKI",
+  "fetched_at": "2026-12-12T05:42:21.829436+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 3,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 2,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0284",
+  "sheet_id": "1milCuAuiCiHu5p_GJO_Eico71vH9-9__Mk6DM79OC4w",
+  "fetched_at": "2026-12-12T05:42:28.674579+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 991,
+   "2027": 1299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 33,
+   "VETTED": 25
+  }
+ },
+ {
+  "code": "RES-0285",
+  "sheet_id": "1mumRZJ4Nb2ddfqYkQ4Ccnb59WARMLRPwV2MtKWhBQU0",
+  "fetched_at": "2026-12-12T05:42:36.381129+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 33,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0286",
+  "sheet_id": "1nE6jnGhTSOOx54-4qDJLk_wLyir4Xhl_RreBaCtRU7g",
+  "fetched_at": "2026-12-12T05:42:42.532605+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0287",
+  "sheet_id": "1oFuQNX7gBEtQ8H00dunRZ-knltbvtlMxFQ1KLriQoP0",
+  "fetched_at": "2026-12-12T05:42:48.985662+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 8,
+   "VETTED": 7
+  }
+ },
+ {
+  "code": "RES-0288",
+  "sheet_id": "1odo75PfMC67XGRrUa9ZObBxZN3qDj04-XFJ7iXKp2Zo",
+  "fetched_at": "2026-12-12T05:42:54.450574+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 13,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0289",
+  "sheet_id": "1osMYF76MCWAtxqhvmyCWhNrCNNHsIPSqdyKprA45ML0",
+  "fetched_at": "2026-12-12T05:43:00.112747+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 10,
+   "VETTED": 6
+  }
+ },
+ {
+  "code": "RES-0290",
+  "sheet_id": "1pvNQBr-9RLJnAvB-n8cLkiVqTXQ_nNgQ2v4UETHKGbE",
+  "fetched_at": "2026-12-12T05:43:06.217832+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 18,
+   "VETTED": 17
+  }
+ },
+ {
+  "code": "RES-0291",
+  "sheet_id": "1qFe3k9o_toLklpueJ1OAG96H65kQrPVuF45xFjq_Wk4",
+  "fetched_at": "2026-12-12T05:43:12.680478+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 19,
+   "VETTED": 13
+  }
+ },
+ {
+  "code": "RES-0292",
+  "sheet_id": "1qTR2tblK7xBVx8fAvKvne20YaVE8-PMOSG7nvZ2sgJ4",
+  "fetched_at": "2026-12-12T05:43:19.179772+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 120,
+   "VETTED": 8
+  }
+ },
+ {
+  "code": "RES-0293",
+  "sheet_id": "1qsv-yqxVdcY096na_uowyG4e_82j9UsAK7-nxyFA8O8",
+  "fetched_at": "2026-12-12T05:43:25.577063+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 10,
+   "VETTED": 10
+  }
+ },
+ {
+  "code": "RES-0294",
+  "sheet_id": "1rhKaPrGiBZrN2xRMw3cn9zG7WwdtOyRdah2PisPO9I8",
+  "fetched_at": "2026-12-12T05:43:32.210324+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 12,
+   "VETTED": 12
+  }
+ },
+ {
+  "code": "RES-0295",
+  "sheet_id": "1sHX2umUhgOZuCpX6Q2gZdl9bZZ8Jp9ehFqvhrcXZZ9A",
+  "fetched_at": "2026-12-12T05:43:38.775043+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 17,
+   "VETTED": 17
+  }
+ },
+ {
+  "code": "RES-0296",
+  "sheet_id": "1t3iLI0KTKRUIPqZLVLrhvLEopFrEgTOIfTSkFDYxsFc",
+  "fetched_at": "2026-12-12T05:43:44.723394+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 22,
+   "VETTED": 16
+  }
+ },
+ {
+  "code": "RES-0297",
+  "sheet_id": "1tXdLIMlhlZAwpVVYidY5939k-f9eco1F-5_swtjYWZw",
+  "fetched_at": "2026-12-12T05:43:50.859365+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 23,
+   "VETTED": 17
+  }
+ },
+ {
+  "code": "RES-0298",
+  "sheet_id": "1uVHkm4KuujegsqRJc3jeWXHSXCwcIWjmAWHvDx9leGs",
+  "fetched_at": "2026-12-12T05:43:57.057925+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 14,
+   "VETTED": 14
+  }
+ },
+ {
+  "code": "RES-0299",
+  "sheet_id": "1um6e--N_eEs_NOttA7UBNndJKmyuEapdhFJ294nsm0I",
+  "fetched_at": "2026-12-12T05:44:03.222351+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2027",
+   "2026",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2027": 299,
+   "2026": 999,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 66,
+   "VETTED": 62
+  }
+ },
+ {
+  "code": "RES-0300",
+  "sheet_id": "1uo-XYbdNefbMJ2H-E1BnkpQZoKJu2Ue_HOmIOvthvWc",
+  "fetched_at": "2026-12-12T05:44:09.525255+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 29,
+   "VETTED": 29
+  }
+ },
+ {
+  "code": "RES-0301",
+  "sheet_id": "1vFn7tSQz_0pELPWyGW35MnlOvyzJDtpmjxoa-aPVDj8",
+  "fetched_at": "2026-12-12T05:44:15.315095+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 4,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0302",
+  "sheet_id": "1vpvI7mWk_GiSUOhPgsSx0x0_nuv98y0CANBKFexqDC4",
+  "fetched_at": "2026-12-12T05:44:21.855959+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 119,
+   "VETTED": 12
+  }
+ },
+ {
+  "code": "RES-0303",
+  "sheet_id": "1vsPho0i6xoXiG3-9OpaCJIw6wirmJC5rBocOePhgk4U",
+  "fetched_at": "2026-12-12T05:44:28.419606+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 1,
+   "VETTED": 1
+  }
+ },
+ {
+  "code": "RES-0304",
+  "sheet_id": "1w0OWOLcFVdn8QEBQIGPdg0EHHpIO5UXCmJEe8rxKXOI",
+  "fetched_at": "2026-12-12T05:44:34.198405+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 998,
+   "2027": 1,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 273,
+   "VETTED": 118
+  }
+ },
+ {
+  "code": "RES-0305",
+  "sheet_id": "1w45-_ntnijw4dM9hVelBCu7hx5jZhuDl8Qz4x7J8dt8",
+  "fetched_at": "2026-12-12T05:44:40.099706+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 6,
+  "n_tabs_ok": 6,
+  "tab_names": [
+   "DD",
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "DD": 1657,
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 6,
+   "VETTED": 6
+  }
+ },
+ {
+  "code": "RES-0306",
+  "sheet_id": "1w_03hCci5i98lm0-9135xYIUOtVUOIoBGEdmVruNxDs",
+  "fetched_at": "2026-12-12T05:44:47.888470+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 39,
+   "VETTED": 39
+  }
+ },
+ {
+  "code": "RES-0307",
+  "sheet_id": "1yMVDxyEwNgxQ1dLOG799EOwMmhkvumf8YDgx515NXeo",
+  "fetched_at": "2026-12-12T05:44:54.516060+00:00",
+  "from_cache": false,
+  "status": "ok",
+  "n_tabs": 5,
+  "n_tabs_ok": 5,
+  "tab_names": [
+   "2026",
+   "2027",
+   "REQUIREMENTS",
+   "COMPLIANT",
+   "VETTED"
+  ],
+  "n_rows_per_tab": {
+   "2026": 999,
+   "2027": 299,
+   "REQUIREMENTS": 14,
+   "COMPLIANT": 19,
+   "VETTED": 19
+  }
+ }
+]
