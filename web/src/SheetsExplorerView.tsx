@@ -160,7 +160,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
   const initialSp = useMemo(() => new URLSearchParams(window.location.search), []);
   const [search, setSearch] = useState(initialSp.get("q") || "");
   const [regionFilter, setRegionFilter] = useState(initialSp.get("region") || "all");
-  const [matchFilter, setMatchFilter] = useState(initialSp.get("match") || "all");
+  // Default to sheet-matched only — Sheets tab is for CHD registry rows, not all 2R names.
+  const [matchFilter, setMatchFilter] = useState(initialSp.get("match") || "matched");
   const [scope, setScope] = useState<"senate_2r" | "sheet_matched" | "all">(
     (initialSp.get("scope") as "senate_2r" | "sheet_matched" | "all") || "senate_2r"
   );
@@ -169,6 +170,10 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
   const senate2rFacilities = useMemo(
     () => catalog.facilities.filter(hasSenate2r),
     [catalog]
+  );
+  const senate2rMatchedCount = useMemo(
+    () => senate2rFacilities.filter((f) => f.sheet_support?.matched).length,
+    [senate2rFacilities]
   );
 
   const regions = useMemo(
@@ -234,7 +239,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
     const sp = new URLSearchParams();
     if (search) sp.set("q", search);
     if (regionFilter !== "all") sp.set("region", regionFilter);
-    if (matchFilter !== "all") sp.set("match", matchFilter);
+    if (matchFilter !== "matched") sp.set("match", matchFilter);
     if (scope !== "senate_2r") sp.set("scope", scope);
     if (selectedCode) sp.set("facility", selectedCode);
     const qs = sp.toString();
@@ -393,7 +398,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
       <div className="filters" style={{ borderRadius: 8, border: "1px solid var(--border)" }}>
         <div className="tabs">
           <button className={`tab ${scope === "senate_2r" ? "active" : ""}`} onClick={() => setScope("senate_2r")}>
-            Senate 2R ({senate2rFacilities.length})
+            Senate 2R sheets ({senate2rMatchedCount}/{senate2rFacilities.length})
           </button>
           <button
             className={`tab ${scope === "sheet_matched" ? "active" : ""}`}
@@ -423,8 +428,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
         </select>
 
         <select value={matchFilter} onChange={(e) => setMatchFilter(e.target.value)}>
-          <option value="all">All match states</option>
           <option value="matched">Sheet matched only</option>
+          <option value="all">Include unmatched</option>
           <option value="unmatched">Unmatched only</option>
           <option value="with_docs">Has docs URL</option>
           <option value="docs_local">Docs downloaded</option>
