@@ -1,0 +1,109 @@
+resource_code,name,owner,last_modified,version,can_download,copy_requires_writer,facility_count,regions
+RES-0236,HFEP-BP-CALABARZON Center for Health Development,hfepcentraloffice.report@gmail.com,2026-12-11T09:54:05.669Z,1301,False,True,30,f. Region IVA
+RES-0262,HFEP-BP-Mariveles Mental Wellness and General Hospital,hfepcentraloffice.report@gmail.com,2026-12-10T02:34:43.608Z,472,False,True,1,e. Region III
+RES-0297,"HFEP-BP-DATRC San Fernando, La Union",hfepcentraloffice.report@gmail.com,2026-12-10T02:12:36.646Z,510,False,True,1,c. Region I
+RES-0271,HFEP-BP-Eastern Visayas Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T08:36:14.276Z,2251,False,True,23,l. Region VIII
+RES-0221,HFEP-BP-Metro Manila Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:29.813Z,2513,False,True,3,a. NCR
+RES-0238,HFEP-BP-Quirino Memorial Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:19.660Z,747,False,True,1,a. NCR
+RES-0208,HFEP-BP-Rizal Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:16.851Z,559,False,True,1,a. NCR
+RES-0214,HFEP-BP-San Lazaro Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:13.740Z,424,False,True,1,a. NCR
+RES-0216,HFEP-BP-San Lorenzo Ruiz General Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:11.085Z,520,False,True,1,a. NCR
+RES-0300,HFEP-BP-Tondo Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:09.482Z,618,False,True,1,a. NCR
+RES-0229,HFEP-BP-Philippine Orthopedic Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:05.883Z,587,False,True,1,a. NCR
+RES-0286,HFEP-BP-Philippine Cancer Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:18:04.465Z,265,False,True,1,a. NCR
+RES-0279,HFEP-BP-National Kidney and Transplant Institute,hfepcentraloffice.report@gmail.com,2026-11-26T06:17:56.538Z,242,False,True,1,a. NCR
+RES-0252,HFEP-BP-National Children's Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T06:17:53.958Z,380,False,True,1,a. NCR
+RES-0301,HFEP-BP-Las Piñas General Hospital and Satellite Trauma Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:17:49.947Z,530,False,True,1,a. NCR
+RES-0280,HFEP-BP-Jose R. Reyes Memorial Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T06:17:46.989Z,518,False,True,1,a. NCR
+RES-0263,HFEP-BP-Dr. Jose Fabella Memorial Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T06:17:43.351Z,620,False,True,1,a. NCR
+RES-0235,HFEP-BP-Western Visayas Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T06:12:17.501Z,4028,False,True,30,b. CAR; i. Region VI
+RES-0299,HFEP-BP-Bicol Regional Hospital And Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:49:48.993Z,648,False,True,1,h. Region V
+RES-0296,HFEP-BP-Bicol Region General Hospital and Geriatric Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:49:09.704Z,512,False,True,1,h. Region V
+RES-0253,HFEP-BP-Bicol Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:48:19.509Z,727,False,True,1,h. Region V
+RES-0283,HFEP-BP-Bicol Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T05:48:04.658Z,2522,False,True,14,h. Region V
+RES-0284,HFEP-BP-Zamboanga Peninsula Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T05:48:04.345Z,1034,False,True,17,m. Region IX
+RES-0239,HFEP-BP-Batangas Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:47:52.409Z,850,False,True,1,f. Region IVA
+RES-0240,HFEP-BP-Batanes General Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T05:47:40.693Z,708,False,True,1,d. Region II
+RES-0251,HFEP-BP-Bataan General Hospital and Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:47:27.991Z,491,False,True,1,e. Region III
+RES-0205,HFEP-BP-Basilan General Hospital,hfepcentraloffice.report@gmail.com,2026-11-26T05:47:14.250Z,552,False,True,1,r. BARMM
+RES-0287,HFEP-BP-DATRC CARAGA,hfepcentraloffice.report@gmail.com,2026-11-26T05:46:43.815Z,415,False,True,1,q. Region XIII
+RES-0248,HFEP-BP-Amai Pakpak Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:46:35.630Z,568,False,True,1,n. Region X
+RES-0291,HFEP-BP-Adela Serra Ty Memorial Medical Center,hfepcentraloffice.report@gmail.com,2026-11-26T05:46:06.487Z,699,False,True,1,q. Region XIII
+RES-0303,HFEP-BP-Ministry of Health - BARMM,hfepcentraloffice.report@gmail.com,2026-11-26T05:44:38.074Z,474,False,True,19,r. BARMM
+RES-0233,HFEP-BP-Davao Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-26T02:58:29.342Z,1450,False,True,36,o. Region XI; p. Region XII
+RES-0268,HFEP-BP-Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium,hfepcentraloffice.report@gmail.com,2026-11-25T03:21:38.814Z,435,False,True,1,a. NCR
+RES-0285,HFEP-BP-Davao Occidental General Hospital,hfepcentraloffice.report@gmail.com,2026-11-17T03:33:52.798Z,463,False,True,1,o. Region XI
+RES-0218,HFEP-BP-Northeastern Misamis General Hospital,hfepcentraloffice.report@gmail.com,2026-11-13T07:53:36.664Z,349,False,True,1,n. Region X
+RES-0294,HFEP-BP-DATRC Agusan del Sur,hfepcentraloffice.report@gmail.com,2026-11-10T13:15:20.051Z,488,False,True,1,q. Region XIII
+RES-0265,HFEP-BP-Maria L. Eleazar General Hospital,hfepcentraloffice.report@gmail.com,2026-11-10T06:28:17.733Z,347,False,True,1,f. Region IVA
+RES-0225,HFEP-BP-Northern Mindanao Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-10T06:27:49.439Z,3890,False,True,20,n. Region X
+RES-0304,HFEP-BP-Cordillera Center for Health Development,hfepcentraloffice.report@gmail.com,2026-11-09T05:47:17.671Z,2554,False,True,25,b. CAR; e. Region III
+RES-0264,HFEP-BP-Southern Isabela Medical Center,hfepcentraloffice.report@gmail.com,2026-11-04T02:52:25.928Z,605,False,True,1,d. Region II
+RES-0242,HFEP-BP-Cagayan Valley Center for Health Development,hfepcentraloffice.report@gmail.com,2026-10-29T02:55:51.694Z,3043,False,True,11,d. Region II
+RES-0254,HFEP-BP-Central Luzon Center for Health Development,hfepcentraloffice.report@gmail.com,2026-10-27T06:12:53.679Z,1837,False,True,77,e. Region III; l. Region VIII; n. Region X
+RES-0257,HFEP-BP-Joni Villanueva General Hospital,hfepcentraloffice.report@gmail.com,2026-10-23T01:58:16.553Z,439,False,True,1,e. Region III
+RES-0210,HFEP-BP-Dr. Jose Rizal Memorial Hospital,hfepcentraloffice.report@gmail.com,2026-10-21T03:26:32.387Z,801,False,True,1,m. Region IX
+RES-0217,HFEP-BP-Siargao Island Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:57:39.090Z,597,False,True,1,q. Region XIII
+RES-0200,HFEP-BP-Caraga Regional Hospital,hfepcentraloffice.report@gmail.com,2026-10-15T02:57:23.638Z,826,False,True,1,q. Region XIII
+RES-0289,HFEP-BP-SOCCSKSARGEN General Hospital,hfepcentraloffice.report@gmail.com,2026-10-15T02:56:31.989Z,512,False,True,1,p. Region XII
+RES-0281,HFEP-BP-Cotabato Sanitarium And General Hospital,hfepcentraloffice.report@gmail.com,2026-10-15T02:56:12.001Z,489,False,True,1,p. Region XII
+RES-0246,HFEP-BP-Cotabato Regional and Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:55:40.782Z,537,False,True,1,p. Region XII
+RES-0292,HFEP-BP-Davao Regional Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:54:57.399Z,544,False,True,1,o. Region XI
+RES-0275,HFEP-BP-First Misamis Oriental General Hospital,hfepcentraloffice.report@gmail.com,2026-10-15T02:52:40.281Z,485,False,True,1,n. Region X
+RES-0237,HFEP-BP-Northern Mindanao Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:52:13.036Z,712,False,True,1,n. Region X
+RES-0302,HFEP-BP-Mayor Hilarion A. Ramiro Sr. Medical Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:51:32.474Z,702,False,True,1,n. Region X
+RES-0256,HFEP-BP-Camiguin General Hospital,hfepcentraloffice.report@gmail.com,2026-10-15T02:50:53.631Z,703,False,True,1,n. Region X
+RES-0213,HFEP-BP-Zamboanga City Medical Center,hfepcentraloffice.report@gmail.com,2026-10-15T02:46:09.892Z,834,False,True,1,m. Region IX
+RES-0267,HFEP-BP-CARAGA Center for Health Development,hfepcentraloffice.report@gmail.com,2026-10-15T01:38:53.440Z,2664,False,True,18,q. Region XIII
+RES-0270,HFEP-BP-Governor Benjamin T. Romualdez General Hospital And Schistosomiasis Center,hfepcentraloffice.report@gmail.com,2026-10-14T01:22:41.684Z,373,False,True,1,l. Region VIII
+RES-0209,HFEP-BP-Western Visayas Medical Center,hfepcentraloffice.report@gmail.com,2026-10-14T01:22:29.353Z,839,False,True,1,i. Region VI
+RES-0222,HFEP-BP-DATRC Tagaytay,hfepcentraloffice.report@gmail.com,2026-10-14T01:22:22.542Z,535,False,True,1,f. Region IVA
+RES-0241,HFEP-BP-Central Visayas Center for Health Development,hfepcentraloffice.report@gmail.com,2026-10-08T06:20:33.101Z,2339,False,True,18,k. Region VII
+RES-0266,HFEP-BP-Southern Luzon Multi-specialty Medical Center,hfepcentraloffice.report@gmail.com,2026-10-07T07:08:05.841Z,256,False,True,1,f. Region IVA
+RES-0276,HFEP-BP-East Avenue Medical Center,hfepcentraloffice.report@gmail.com,2026-10-06T03:54:36.303Z,759,False,True,1,a. NCR
+RES-0202,HFEP-BP-Valenzuela Medical Center,hfepcentraloffice.report@gmail.com,2026-09-23T01:22:23.107Z,422,False,True,1,a. NCR
+RES-0219,HFEP-BP-Corazon Locsin Montelibano Memorial Regional Hospital,hfepcentraloffice.report@gmail.com,2026-09-14T08:08:08.003Z,507,False,True,1,j. NIR
+RES-0269,HFEP-BP-Negros Island Center for Health Development,hfepcentraloffice.report@gmail.com,2026-09-12T13:59:29.918Z,2163,False,True,19,j. NIR
+RES-0306,HFEP-BP-Southern Tagalog Regional Hospital,hfepcentraloffice.report@gmail.com,2026-09-10T02:16:29.920Z,452,False,True,1,f. Region IVA
+RES-0255,HFEP-BP-Cagayan Valley Medical Center,hfepcentraloffice.report@gmail.com,2026-09-09T11:51:08.735Z,594,False,True,1,d. Region II
+RES-0203,HFEP-BP-Ilocos Center for Health Development,hfepcentraloffice.report@gmail.com,2026-09-09T02:06:35.154Z,2444,False,True,3,c. Region I
+RES-0298,HFEP-BP-DATRC CALABARZON,hfepcentraloffice.report@gmail.com,2026-09-08T01:55:33.201Z,463,False,True,1,f. Region IVA
+RES-0305,HFEP-BP-Jose B. Lingad Memorial General Hospital,hfepcentraloffice.report@gmail.com,2026-08-28T07:01:48.310Z,1091,False,True,1,e. Region III
+RES-0295,HFEP-BP-Northwestern Cagayan General Hospital,hfepcentraloffice.report@gmail.com,2026-08-24T06:49:24.543Z,645,False,True,1,d. Region II
+RES-0231,HFEP-BP-MIMAROPA Center for Health Development,hfepcentraloffice.report@gmail.com,2026-08-20T08:31:31.458Z,2596,False,True,9,g. Region IVB
+RES-0288,HFEP-BP-DATRC Dagupan,hfepcentraloffice.report@gmail.com,2026-08-19T03:41:29.719Z,612,False,True,1,c. Region I
+RES-0245,"HFEP-BP-DATRC Pilar, Bataan",hfepcentraloffice.report@gmail.com,2026-08-19T01:32:15.245Z,603,False,True,1,e. Region III
+RES-0282,HFEP-BP-Far North Luzon General Hospital and Training Center,hfepcentraloffice.report@gmail.com,2026-08-18T03:03:47.890Z,474,False,True,1,b. CAR
+RES-0228,HFEP-BP-Don Emilio del Valle Memorial Hospital,hfepcentraloffice.report@gmail.com,2026-08-14T02:32:28.901Z,742,False,True,1,k. Region VII
+RES-0250,HFEP-BP-Region I Medical Center,hfepcentraloffice.report@gmail.com,2026-03-11T03:13:22.188Z,469,False,True,1,c. Region I
+RES-0201,HFEP-BP-Vicente Sotto Memorial Medical Center,hfepcentraloffice.report@gmail.com,2026-03-10T05:53:58.858Z,890,False,True,1,k. Region VII
+RES-0278,HFEP-BP-Mariano Marcos Memorial Hospital and Medical Center,hfepcentraloffice.report@gmail.com,2026-03-05T01:51:46.390Z,893,False,True,1,c. Region I
+RES-0220,HFEP-BP-Dr. Paulino J. Garcia Memorial Research & Medical Center,hfepcentraloffice.report@gmail.com,2026-03-05T01:42:56.426Z,375,False,True,1,e. Region III
+RES-0273,HFEP-BP-Region II Trauma and Medical Center,hfepcentraloffice.report@gmail.com,2026-03-05T01:27:58.312Z,522,False,True,1,d. Region II
+RES-0232,HFEP-BP-Talavera General Hospital,hfepcentraloffice.report@gmail.com,2026-03-05T01:18:23.235Z,504,False,True,1,e. Region III
+RES-0247,HFEP-BP-MEGA DATRC,hfepcentraloffice.report@gmail.com,2026-03-05T01:16:27.596Z,441,False,True,1,e. Region III
+RES-0212,HFEP-BP-Philippine Heart Center,hfepcentraloffice.report@gmail.com,2026-03-04T11:10:30.804Z,385,False,True,1,a. NCR
+RES-0260,"HFEP-BP-DATRC San Fernando, Camarines Sur",hfepcentraloffice.report@gmail.com,2026-03-04T10:48:11.025Z,360,False,True,1,h. Region V
+RES-0261,HFEP-BP-DATRC Malinao,hfepcentraloffice.report@gmail.com,2026-03-04T10:41:07.847Z,492,False,True,1,h. Region V
+RES-0224,HFEP-BP-National Center for Mental Health,hfepcentraloffice.report@gmail.com,2026-03-04T09:53:37.027Z,514,False,True,1,a. NCR
+RES-0204,HFEP-BP-Ilocos Training and Regional Medical Center,hfepcentraloffice.report@gmail.com,2026-03-04T08:55:44.781Z,682,False,True,1,c. Region I
+RES-0243,HFEP-BP-Conrado F. Estrella Regional Medical and Trauma Center,hfepcentraloffice.report@gmail.com,2026-03-04T08:45:27.033Z,499,False,True,1,c. Region I
+RES-0244,"HFEP-BP-DATRC Ilagan, Isabela",hfepcentraloffice.report@gmail.com,2026-03-04T08:25:02.149Z,458,False,True,1,d. Region II
+RES-0234,HFEP-BP-DATRC Alabel Sarangani,hfepcentraloffice.report@gmail.com,2026-03-04T03:39:27.499Z,362,False,True,1,p. Region XII
+RES-0259,"HFEP-BP-DATRC Malaybalay, Bukidnon",hfepcentraloffice.report@gmail.com,2026-03-04T03:34:50.795Z,404,False,True,1,n. Region X
+RES-0258,HFEP-BP-DATRC CDO,hfepcentraloffice.report@gmail.com,2026-03-04T03:30:28.462Z,709,False,True,1,n. Region X
+RES-0249,HFEP-BP-DATRC Zamboanga,hfepcentraloffice.report@gmail.com,2026-03-04T03:27:24.913Z,405,False,True,1,m. Region IX
+RES-0293,"HFEP-BP-DATRC Pototan, Iloilo",hfepcentraloffice.report@gmail.com,2026-03-03T22:36:42.118Z,265,False,True,1,i. Region VI
+RES-0223,HFEP-BP-Ospital ng Palawan,hfepcentraloffice.report@gmail.com,2026-03-03T08:05:51.688Z,365,False,True,1,g. Region IVB
+RES-0207,HFEP-BP-Culion Sanitarium and General Hospital,hfepcentraloffice.report@gmail.com,2026-03-02T09:58:53.350Z,428,False,True,1,g. Region IVB
+RES-0290,HFEP-BP-Ilocos Sur Medical Center,hfepcentraloffice.report@gmail.com,2026-03-02T02:19:13.301Z,467,False,True,1,c. Region I
+RES-0274,HFEP-BP-Samar Island Medical Center,hfepcentraloffice.report@gmail.com,2026-03-02T00:49:58.836Z,211,False,True,1,l. Region VIII
+RES-0215,"HFEP-BP-DATRC Malagos, Davao",hfepcentraloffice.report@gmail.com,2026-02-27T07:21:04.653Z,363,False,True,1,o. Region XI
+RES-0206,HFEP-BP-Gov. Celestino Gallares Memorial Medical Center,hfepcentraloffice.report@gmail.com,2026-02-27T06:02:05.438Z,602,False,True,1,k. Region VII
+RES-0230,"HFEP-BP-DATRC Dulag, Leyte",hfepcentraloffice.report@gmail.com,2026-02-27T04:23:49.017Z,510,False,True,1,l. Region VIII
+RES-0227,HFEP-BP-St. Anthony Mother and Child Hospital,hfepcentraloffice.report@gmail.com,2026-02-27T03:47:22.921Z,476,False,True,1,k. Region VII
+RES-0272,HFEP-BP-Don Jose S. Monfort Medical Center,hfepcentraloffice.report@gmail.com,2026-02-26T07:56:51.149Z,463,False,True,1,i. Region VI
+RES-0226,HFEP-BP-Eastern Visayas Medical Center,hfepcentraloffice.report@gmail.com,2026-02-26T06:47:25.102Z,374,False,True,1,l. Region VIII
+RES-0307,HFEP-BP-Cebu South Medical Center,hfepcentraloffice.report@gmail.com,2026-02-26T06:46:15.008Z,470,False,True,1,k. Region VII
+RES-0277,HFEP-BP-Eversley Child Sanitarium and General Hospital,hfepcentraloffice.report@gmail.com,2026-02-26T06:44:42.761Z,323,False,True,1,k. Region VII
+RES-0211,HFEP-BP-Western Visayas Sanitarium and General Hospital,hfepcentraloffice.report@gmail.com,2026-02-26T01:02:45.623Z,585,False,True,1,i. Region VI

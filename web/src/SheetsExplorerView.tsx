@@ -1,3 +1,4 @@
+import { isPending, reasonKey, reasonLabel } from "./pendingReasons";
 import { useEffect, useMemo, useState } from "react";
 import type { FacilitiesCatalog, FacilityRecord, SheetSupport } from "./types";
 
@@ -46,7 +47,10 @@ function Flag({ label, value }: { label: string; value?: string | null }) {
 
 function SheetDetail({ ss }: { ss: SheetSupport }) {
   const rows: Array<[string, string | null | undefined]> = [
-    ["Sheet / tab", ss.sheet && ss.tab ? `${ss.sheet} · ${ss.tab}` : ss.sheet || ss.tab],
+    [
+      "Sheet / tab / row",
+      [ss.sheet, ss.tab, ss.row != null ? `row ${ss.row}` : null].filter(Boolean).join(" · ") || null,
+    ],
     ["Sheet facility name", ss.sheet_facility],
     ["Match", [ss.strategy, ss.confidence].filter(Boolean).join(" · ")],
     ["District", ss.district],
@@ -84,7 +88,18 @@ function SheetDetail({ ss }: { ss: SheetSupport }) {
           <span style={{ fontWeight: 600 }}>CHD registry sheet</span>
           {ss.sheet ? <span className="code-tag">{ss.sheet}</span> : null}
           {ss.tab ? <span className="badge neutral">{ss.tab}</span> : null}
-          <a href={ss.sheet_url} target="_blank" rel="noreferrer" style={{ fontWeight: 600 }}>
+          {ss.row != null ? <span className="badge neutral">row {ss.row}</span> : null}
+          <a
+            href={(() => {
+              const base = ss.sheet_url!.split("#")[0].replace(/\/(edit|htmlview).*$/i, "");
+              if (ss.gid && ss.row != null) return `${base}/edit#gid=${ss.gid}&range=A${ss.row}`;
+              if (ss.gid) return `${base}/edit#gid=${ss.gid}`;
+              return ss.sheet_url!;
+            })()}
+            target="_blank"
+            rel="noreferrer"
+            style={{ fontWeight: 600 }}
+          >
             Open Google Sheet ↗
           </a>
         </div>
@@ -126,6 +141,7 @@ function SheetDetail({ ss }: { ss: SheetSupport }) {
 
       <div>
         <div style={{ fontWeight: 600, marginBottom: 6 }}>Documentary requirements</div>
+        <p>Sheet evidence · {ss.docs_evidence ?? "unknown"}</p>
         {ss.docs_url ? (
           <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
             <a href={ss.docs_url} target="_blank" rel="noreferrer">
@@ -147,7 +163,12 @@ function SheetDetail({ ss }: { ss: SheetSupport }) {
             ) : null}
           </div>
         ) : ss.docs_text_ref ? (
-          <span style={{ color: "var(--text-muted)" }}>{ss.docs_text_ref}</span>
+          <span style={{ color: "var(--text-muted)" }} title="gviz returns display text only; hyperlink URL needs Sheets API recovery">
+            {ss.docs_link_kind === "hyperlink_label" ? (
+              <span className="badge warn">Link label (URL not retrieved)</span>
+            ) : null}{" "}
+            {ss.docs_text_ref}
+          </span>
         ) : (
           <span style={{ color: "var(--text-muted)" }}>No docs link in sheet row</span>
         )}
@@ -253,6 +274,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
     const matched = filtered.filter((f) => f.sheet_support?.matched);
     return {
       total: filtered.length,
+      linked: filtered.filter(f => !isPending(f)).length,
       matched: matched.length,
       ready: matched.filter((f) => (f.sheet_support?.implementation_ready || "").toUpperCase() === "TRUE").length,
       withDocs: matched.filter((f) => !!f.sheet_support?.docs_url).length,
@@ -273,6 +295,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
         "sheet_matched",
         "sheet",
         "tab",
+        "sheet_row",
+        "sheet_gid",
         "sheet_url",
         "sheet_facility",
         "representative",
@@ -293,6 +317,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
         "ranking",
         "requirements",
         "remarks",
+        "docs_evidence",
+        "pending_reason",
         "docs_url",
         "docs_local_files",
         "match_confidence",
@@ -310,6 +336,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
           ss?.matched ? "TRUE" : "FALSE",
           ss?.sheet || "",
           ss?.tab || "",
+          ss?.row ?? "",
+          ss?.gid || "",
           ss?.sheet_url || "",
           ss?.sheet_facility || "",
           ss?.representative || "",
@@ -330,6 +358,8 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
           ss?.ranking || "",
           ss?.requirements || "",
           ss?.remarks || "",
+          ss?.docs_evidence || "unknown",
+          isPending(f) ? reasonKey(f) : "",
           ss?.docs_url || "",
           ss?.docs_local?.downloaded ? ss.docs_local.file_count ?? "" : "",
           ss?.confidence || "",
@@ -350,13 +380,18 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
 
   return (
     <div className="stats-page">
-      <div className="stats-kpis" style={{ gridTemplateColumns: "repeat(6, minmax(0, 1fr))", marginBottom: 10 }}>
+      <div className="stats-kpis" style={{ gridTemplateColumns: "repeat(7, minmax(0, 1fr))", marginBottom: 10 }}>
         <div className="stat-card">
           <div style={{ marginBottom: 4 }}>
             <span className="badge purple">In scope</span>
           </div>
           <div className="stat-value purple">{summary.total}</div>
           <div className="stat-sub">facilities shown</div>
+        </div>
+        <div className="stat-card">
+          <div className="stat-label">With accessible supporting docs</div>
+          <div className="stat-value ok">{summary.linked}</div>
+          <div className="stat-sub">{summary.total - summary.linked} pending</div>
         </div>
         <div className="stat-card">
           <div style={{ marginBottom: 4 }}>
@@ -522,6 +557,7 @@ export default function SheetsExplorerView({ catalog, onSelectFacility }: Props)
                         )}
                       </td>
                       <td>
+                        {isPending(f) && <div>{reasonLabel(reasonKey(f)).label}</div>}
                         {ss?.docs_local?.downloaded ? (
                           <span className="badge accent">Local</span>
                         ) : ss?.docs_url ? (

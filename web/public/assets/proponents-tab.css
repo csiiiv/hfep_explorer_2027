@@ -1,0 +1,257 @@
+/* HFEP Proponents Tab */
+.pp-hidden {
+  display: none !important;
+}
+
+#hfep-proponents-view {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 20px 40px;
+  background: var(--bg);
+}
+
+.pp-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pp-header {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.pp-header h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.pp-header p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  max-width: 900px;
+}
+
+.pp-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 10px;
+}
+
+.pp-kpi {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border-top: 3px solid var(--border-strong);
+}
+
+.pp-kpi.accent { border-top-color: var(--accent); }
+.pp-kpi.accent .pp-kpi-val { color: var(--accent); }
+.pp-kpi.warn { border-top-color: var(--warn); }
+.pp-kpi.warn .pp-kpi-val { color: var(--warn); }
+.pp-kpi.purple { border-top-color: var(--purple, #7c3aed); }
+.pp-kpi.purple .pp-kpi-val { color: var(--purple, #7c3aed); }
+
+.pp-kpi-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.pp-kpi-val {
+  font-size: 20px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pp-kpi-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.pp-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pp-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pp-card-title h3 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+}
+
+.pp-card-sub {
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.pp-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.pp-btn:hover { background: var(--surface-muted); }
+
+.pp-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pp-tab {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pp-tab:hover { background: var(--surface-muted); }
+.pp-tab.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.pp-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pp-filters input,
+.pp-filters select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+}
+
+.pp-table-wrap {
+  overflow-x: auto;
+}
+
+.pp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pp-table th,
+.pp-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+}
+
+.pp-table th:first-child,
+.pp-table td:first-child {
+  text-align: left;
+}
+
+.pp-table th {
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface-muted);
+  white-space: nowrap;
+}
+
+.pp-fac-row,
+.pp-prop-row {
+  cursor: pointer;
+}
+.pp-fac-row:hover,
+.pp-prop-row:hover {
+  background: var(--accent-soft);
+}
+
+.pp-fac-name {
+  font-weight: 600;
+}
+
+.pp-fac-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.pp-cell {
+  text-align: left;
+}
+
+.pp-pol {
+  color: var(--warn);
+  font-weight: 600;
+  font-size: 11px;
+}
+
+.pp-stages {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.pp-stage {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  background: var(--surface);
+}
+.pp-stage.on {
+  background: var(--ok-soft);
+  color: var(--ok);
+  border-color: #bbf7d0;
+}
+
+.pp-empty {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 18px 0;
+}
+
+.pp-footnote {
+  margin: 0;
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}

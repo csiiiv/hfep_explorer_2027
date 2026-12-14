@@ -65,6 +65,21 @@ Key columns (letters refer to the 2027 tab):
 - **AMOUNT** (col S) — requested amount in PHP
 - Flags in G–L: UHC SITE, GIDA, MYCA, AOP/LIPH, RDC-endorsed, GAD
 
+## Docs column hyperlinks (important)
+
+`sheet_fetcher.py` uses **gviz/tq**, which returns only cell **display text**. Many
+`DRIVE LINK OF DOCUMENTARY REQUIREMENTS` cells are Google Sheets *Insert → Link*
+hyperlinks whose visible label is a filename or `File`, while the real Drive URL
+is stored as hyperlink metadata. Roughly half of non-empty docs cells across the
+108 sheets fall into this category.
+
+- Export / rclone download of these workbooks is blocked (`copyRequiresWriterPermission`).
+- Recovery path: `scripts/recover_docs_hyperlinks.py` via the **Google Sheets API**
+  (`includeGridData` → cell `hyperlink`). Requires Sheets API enabled on the rclone
+  OAuth project and `spreadsheets.readonly` scope on the `hfep` remote.
+- Until recovered, catalog `docs_link_kind=hyperlink_label` marks filename/`File`
+  cells that likely have a hidden URL (`docs_text_ref` keeps the label).
+
 ## Confirmed findings (RES-0203)
 
 - 5 tabs: `2026`, `REQUIREMENTS`, `2027`, `COMPLI`, `VETTED` → all fetched

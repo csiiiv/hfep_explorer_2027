@@ -3,10 +3,14 @@
     { path: "/explorer", aliases: ["/", "/explorer"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "explorer" },
     { path: "/pending", aliases: ["/pending"], external: false, match: (btn) => btn.textContent.trim().toLowerCase().startsWith("pending") },
     { path: "/sheets", aliases: ["/sheets", "/sheets-explorer"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "sheets" },
+    { path: "/senate-insertions", aliases: ["/senate-insertions", "/insertions"], external: false, match: (btn) => btn.textContent.trim() === "Senate Insertions" },
     { path: "/statistics", aliases: ["/statistics", "/stats"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "statistics" },
     { path: "/data-coverage", aliases: ["/data-coverage", "/coverage"], external: true, match: (btn) => btn.hasAttribute("data-hfep-coverage-tab") },
     { path: "/movements", aliases: ["/movements"], external: true, match: (btn) => btn.hasAttribute("data-hfep-movements-tab") },
     { path: "/flags", aliases: ["/flags", "/flag-overview"], external: true, match: (btn) => btn.hasAttribute("data-hfep-flags-tab") },
+    { path: "/regions", aliases: ["/regions", "/regional-distribution"], external: true, match: (btn) => btn.hasAttribute("data-hfep-regions-tab") },
+    // Proponents tab hidden for now
+    // { path: "/proponents", aliases: ["/proponents", "/proponents-explorer"], external: true, match: (btn) => btn.hasAttribute("data-hfep-proponents-tab") },
     { path: "/about", aliases: ["/about"], external: false, match: (btn) => btn.textContent.trim().toLowerCase() === "about" },
   ];
 
@@ -47,7 +51,9 @@
     const hasCoverage = buttons.some((b) => b.hasAttribute("data-hfep-coverage-tab"));
     const hasMovements = buttons.some((b) => b.hasAttribute("data-hfep-movements-tab"));
     const hasFlags = buttons.some((b) => b.hasAttribute("data-hfep-flags-tab"));
-    if (!hasCoverage || !hasMovements || !hasFlags) return false;
+    const hasRegions = buttons.some((b) => b.hasAttribute("data-hfep-regions-tab"));
+    // Proponents tab is hidden; do not require it before routing.
+    if (!hasCoverage || !hasMovements || !hasFlags || !hasRegions) return false;
 
     const route = findRouteByPath(pathname);
     if (!route) return true;

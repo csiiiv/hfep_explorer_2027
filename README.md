@@ -7,6 +7,12 @@ Working set, data pipeline, SQLite validation backend, and React web explorer fo
 Requires **Node.js 26+** (uses built-in `node:sqlite`, no native compilation needed).
 
 ```bash
+./runserver.sh            # starts both API server + frontend (Ctrl+C stops both)
+```
+
+Or start them manually in separate terminals:
+
+```bash
 # 1. Install frontend dependencies (first time only)
 cd web && npm install && cd ..
 
@@ -14,10 +20,10 @@ cd web && npm install && cd ..
 node server/index.mjs
 
 # 3. Terminal 2 — start Vite frontend (http://127.0.0.1:5177)
-cd web && npm run dev
+cd web && npm run dev -- --port 5177
 ```
 
-- **App URL**: `http://127.0.0.1:5177` (routes: `/`, `/pending`, `/statistics`, `/about`)
+- **App URL**: `http://127.0.0.1:5177` (routes: `/`, `/pending`, `/sheets`, `/senate-insertions`, `/statistics`, `/movements`, `/data-coverage`, `/flags`, `/about`)
 - **Default Reviewer Login**: `admin` / `admin123` (override via `HFEP_ADMIN_PASSWORD`; reviewers can also self-register from the Sign In modal)
 - **SQLite Database**: `data/hfep_validator.sqlite` (auto-created on first boot, gitignored)
 
@@ -50,11 +56,12 @@ Only **SENATE** and **COMP-FINAL** were visible; the rest were **hidden** but re
 
 ## Headline Budget Summary
 
-| Source | Projects | Total |
+| Source | Entries | Total |
 |---|---:|---:|
 | NEP | 464 | ₱14.47B |
 | HREP-GAB | 513 | ₱10.02B |
 | Senate (`SENATE` sheet & Annex A-2 PDF) | 174 | ₱5.49B* |
+| Senate second reading (Annex A-3, net change over House GAB) | 240 | ₱8.05175B |
 | **NEP → GAB Δ** | | **−₱4.45B** |
 
 \* *Note: `COMP-FINAL` sums `sen_total` to ₱5.69B (+₱200M) because **Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium** is a `−₱100M` deduction in the Senate Annex A-2 PDF and `SENATE` sheet, but entered as `+₱100M` in `COMP-FINAL`.*
@@ -63,7 +70,11 @@ Main shift: **DOH hospitals cut**, **LGU hospitals inserted/increased**. See `da
 
 ## Documentary Links & Downloads
 
-758 facility rows (757 unique facilities) in `COMP-FINAL` map to **318 unique Drive/Docs resources** (`RES-####`).
+Explorer and Pending include 37 additional Senate 2R insertions, bringing the review list to 794 records. The web app counts 756 with a Drive, Docs or registry spreadsheet link and 38 pending. Link presence does not confirm permissions or local download. The 24 additions to existing facilities retain their original document status.
+
+The December 13 source catalog has 335 records with local documents and 422 without local files, including 48 ready to download. CHD sheet recovery supplied documents for 72 of the 335. See [pending reasons](docs/pending_reasons.md) and the [sheet pipeline](data/hfep_sheets/docs/README.md).
+
+The following table describes the original link probes. 758 facility rows (757 catalog records) in `COMP-FINAL` map to **318 unique Drive/Docs resources** (`RES-####`).
 
 | Access (probe) | Resources | Facilities |
 |---|---:|---:|

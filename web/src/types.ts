@@ -46,6 +46,10 @@ export interface SheetSupport {
   strategy?: string | null;
   sheet?: string | null;
   tab?: string | null;
+  /** Google Sheets tab gid (for deep links). */
+  gid?: string | null;
+  /** 1-based spreadsheet row (header = 1). */
+  row?: number | null;
   /** Google Sheets URL for the matched CHD registry workbook. */
   sheet_url?: string | null;
   sheet_facility?: string | null;
@@ -72,7 +76,20 @@ export interface SheetSupport {
   implementation_ready?: string | null;
   docs_url?: string | null;
   docs_text_ref?: string | null;
+  /**
+   * How the docs cell was stored in the sheet:
+   * url_in_text | hyperlink_label (filename/"File" with hidden URL) | other_text | empty
+   */
+  docs_link_kind?: string | null;
+  /**
+   * Canonical docs-evidence level for the matched row:
+   * linked | label | referenced | none | unknown
+   * (unknown = unmatched or fuzzy medium/low match)
+   */
+  docs_evidence?: string | null;
   docs_folder_id?: string | null;
+  /** URL shape: 'folder' | 'file' | null (non-Drive or missing). */
+  docs_link_shape?: string | null;
   docs_probe?: {
     status?: string | null;
     n_items?: number | null;
@@ -89,6 +106,7 @@ export interface SheetSupport {
 }
 
 export interface FacilityRecord {
+  addition?: SenateInsertionRow;
   facility_code: string;
   facility: string;
   region: string;
@@ -114,6 +132,13 @@ export interface FacilityRecord {
     access_status: string;
   };
   download: FacilityDownload;
+  /**
+   * Canonical pending reason (pending_reasons.py taxonomy). Present iff the
+   * facility is currently pending — families:
+   * no_sheet_match | match_uncertain | no_docs_recorded | link_unresolved |
+   * link_blocked | actionable.
+   */
+  pending_reason?: string;
   /** Supporting data extracted from CHD HFEP registry sheets (gviz/tq). */
   sheet_support?: SheetSupport | null;
 }
@@ -123,8 +148,14 @@ export interface FacilitiesCatalog {
   counts: {
     total_facilities: number;
     downloaded_facilities: number;
+    linked_facilities: number;
     pending_facilities: number;
     needs_review: number;
+    sheet_matched?: number;
+    promoted_via_sheet_docs?: number;
+    pending_reasons?: Record<string, number>;
+    pending_reason_families?: Record<string, number>;
+    pending_docs_evidence?: Record<string, number>;
   };
   facilities: FacilityRecord[];
 }
@@ -180,6 +211,61 @@ export interface AuthUser {
   username: string;
   display_name: string;
   role: string;
+}
+
+export interface SenateInsertionRow {
+  annex_name: string;
+  category: string | null;
+  subcategory: string | null;
+  region: string | null;
+  province: string | null;
+  kind: string;
+  infra_php: number;
+  equipment_php: number;
+  motor_vehicle_php: number;
+  total_php: number;
+  r2_page: number | null;
+  r2_id: string | null;
+  match_tier?: string | null;
+  fuzzy?: boolean;
+  note?: string | null;
+  facility_code?: string | null;
+  catalog_name?: string | null;
+  catalog_region?: string | null;
+  catalog_province?: string | null;
+  present_in?: string[];
+  nep_total?: number;
+  gab_total?: number;
+  senate_total?: number;
+}
+
+export interface SenateInsertionsDoc {
+  schema_version: number;
+  generated_at: string;
+  definition: string;
+  summary: {
+    added_at_2r: { count: number; total_php: number };
+    insertions: {
+      count: number;
+      total_php: number;
+      infra_php: number;
+      equipment_php: number;
+      motor_vehicle_php: number;
+      by_category: Array<{ key: string; count: number; total_php: number }>;
+      by_region: Array<{ key: string; count: number; total_php: number }>;
+      top: Array<{ name: string; region: string | null; total_php: number; r2_page: number | null }>;
+    };
+    on_existing_lines: {
+      count: number;
+      total_php: number;
+      infra_php: number;
+      equipment_php: number;
+      motor_vehicle_php: number;
+      by_presence: Record<string, number>;
+    };
+  };
+  insertions: SenateInsertionRow[];
+  on_existing_lines: SenateInsertionRow[];
 }
 
 export interface AuditLogEntry {

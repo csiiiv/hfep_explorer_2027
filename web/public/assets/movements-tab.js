@@ -407,7 +407,7 @@
     const view = document.getElementById(VIEW_ID);
     if (!view) return;
     if (!rowsCache) {
-      view.innerHTML = `<div class="mv-container"><div class="mv-card">Loading facility movements from /api/facilities…</div></div>`;
+      view.innerHTML = `<div class="mv-container"><div class="mv-card">Loading facility movements from the facility catalog…</div></div>`;
       return;
     }
 
@@ -427,7 +427,7 @@
             <h2>Budget Movements Across Stages (NEP → HGAB → Senate SCR → Senate 2R)</h2>
             <p>
               Per-facility stage comparison with component sub-items (Infra, Equipment, Motor Vehicle).
-              SCR column = reconstructed <strong>HGAB + Senate amendment</strong> from <code>/api/facilities</code>.
+              SCR column = reconstructed <strong>HGAB + Senate amendment</strong> from <code>the facility catalog</code>.
               Senate 2R column uses Annex A-3 net changes from <code>/api/movements</code> (SCR → 2R collation).
             </p>
           </div>
@@ -453,7 +453,7 @@
           <div class="mv-kpi accent">
             <span class="mv-kpi-label">Senate 2R Amend.</span>
             <span class="mv-kpi-val">${fmtPhpSigned(summary.totals.r2Amend)}</span>
-            <span class="mv-kpi-sub">${summary.totals.r2Count} in annex · ${fmtPhpSigned(r2VsScr)} vs SCR</span>
+            <span class="mv-kpi-sub">${summary.totals.r2Count} grouped movement records · ${fmtPhpSigned(r2VsScr)} vs SCR</span>
           </div>
           <div class="mv-kpi ${summary.totals.net >= 0 ? "pos" : "neg"}">
             <span class="mv-kpi-label">Net Change (SCR vs NEP)</span>
@@ -716,16 +716,10 @@
   async function ensureDataLoaded() {
     if (rowsCache) return;
     try {
-      const [facRes, movRes] = await Promise.all([
-        fetch("/api/facilities", { credentials: "same-origin" }),
-        fetch("/api/movements", { credentials: "same-origin" }),
-      ]);
-      if (!facRes.ok) return;
-
+      const { catalog: data, movements: mov } = window.hfepData;
       movements2rCache = new Map();
       let annexOnly = [];
-      if (movRes.ok) {
-        const mov = await movRes.json();
+      if (mov) {
         for (const r of mov.facility_movements || []) {
           if (!r.facility_code) {
             annexOnly.push(r);
@@ -761,7 +755,6 @@
         }
       }
 
-      const data = await facRes.json();
       const list = Array.isArray(data.facilities) ? data.facilities : [];
       rowsCache = list.map(buildRow).concat(annexOnly.map(buildAnnexOnlyRow));
       if (isActive) renderView();

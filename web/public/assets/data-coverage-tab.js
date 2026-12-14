@@ -5,74 +5,6 @@
   let lastValidations = null;
 
   const DATA = {
-    scr: {
-      totalAllocation: 15513059000,
-      facilityRecords: 651,
-      componentRecords: 727,
-      nepEntries: 464,
-      hgabEntries: 513,
-      hgabAllocation: 10022000000,
-      senateEntries: 174,
-      senateNetAmendment: 5491400000,
-    },
-    coverage: {
-      notDownloaded: {
-        records: 404,
-        recordShare: 62.06,
-        allocation: 10870753000,
-        allocationShare: 70.07,
-        signInRequiredRecords: 381,
-        signInRequiredAllocation: 10242000000,
-        otherRecords: 23,
-        otherAllocation: 628750000,
-      },
-      downloaded: {
-        records: 247,
-        recordShare: 37.94,
-        allocation: 4642306000,
-        allocationShare: 29.93,
-      },
-      validatedBaseline: {
-        records: 0,
-        recordShare: 0,
-        allocation: 0,
-      },
-    },
-    origins: [
-      {
-        origin: "NEP",
-        records: 358,
-        notDownloadedRecords: 168,
-        downloadedRecords: 190,
-        notDownloadedRecordPct: 46.93,
-        notDownloadedAlloc: 5885771000,
-        downloadedAlloc: 3166391000,
-        totalAlloc: 9052162000,
-        notDownloadedAllocPct: 65.02,
-      },
-      {
-        origin: "House GAB",
-        records: 159,
-        notDownloadedRecords: 119,
-        downloadedRecords: 40,
-        notDownloadedRecordPct: 74.84,
-        notDownloadedAlloc: 1702422000,
-        downloadedAlloc: 992865000,
-        totalAlloc: 2695287000,
-        notDownloadedAllocPct: 63.16,
-      },
-      {
-        origin: "Senate CR",
-        records: 134,
-        notDownloadedRecords: 117,
-        downloadedRecords: 17,
-        notDownloadedRecordPct: 87.31,
-        notDownloadedAlloc: 3282560000,
-        downloadedAlloc: 483050000,
-        totalAlloc: 3765610000,
-        notDownloadedAllocPct: 87.17,
-      },
-    ],
     senateBreakdown: [
       { component: "Medical infrastructure", amount: 2855000000 },
       { component: "Medical equipment", amount: 2631400000 },
@@ -168,51 +100,104 @@
     return { totalTouched, validatedCount, byStatus };
   }
 
+  function summarizeCoverage() {
+    const { catalog, movements, isPending, reasonKey, reasonLabel } = window.hfepData;
+    const origins = new Map();
+    const reasons = new Map();
+    const funded = new Set();
+    const linked = { records: 0, allocation: 0 };
+    const pending = { records: 0, allocation: 0 };
+    const pct = (n, total) => total ? +(100 * n / total).toFixed(2) : 0;
+    for (const f of catalog.facilities) {
+      const { nep_total, gab_total, senate_total } = f.budget;
+      const amount = gab_total + senate_total;
+      if (amount <= 0) continue;
+      funded.add(f.facility_code);
+      const origin = nep_total > 0 ? "NEP" : gab_total > 0 ? "House GAB" : "Senate CR";
+      const row = origins.get(origin) || {
+        origin, records: 0, totalAlloc: 0, missingLinkRecords: 0,
+        linkedRecords: 0, missingLinkAlloc: 0, linkedAlloc: 0,
+      };
+      origins.set(origin, row);
+      row.records++;
+      row.totalAlloc += amount;
+      const missing = isPending(f);
+      const group = missing ? pending : linked;
+      group.records++;
+      group.allocation += amount;
+      if (missing) {
+        row.missingLinkRecords++;
+        row.missingLinkAlloc += amount;
+        const label = reasonLabel(reasonKey(f)).label;
+        const reason = reasons.get(label) || { label, count: 0, amount: 0 };
+        reason.count++;
+        reason.amount += amount;
+        reasons.set(label, reason);
+      } else {
+        row.linkedRecords++;
+        row.linkedAlloc += amount;
+      }
+    }
+    const total = linked.allocation + pending.allocation;
+    for (const group of [linked, pending]) {
+      group.recordShare = pct(group.records, funded.size);
+      group.allocationShare = pct(group.allocation, total);
+    }
+    for (const row of origins.values()) {
+      row.missingLinkRecordPct = pct(row.missingLinkRecords, row.records);
+      row.missingLinkAllocPct = pct(row.missingLinkAlloc, row.totalAlloc);
+    }
+    const second = movements?.stages?.find(stage => stage.key === "senate_2r");
+    return { funded, total, linked, pending, origins: [...origins.values()],
+      reasons: [...reasons.values()].sort((a, b) => b.count - a.count), second };
+  }
+
   function renderHtml(liveSummary) {
+    const { funded, total, linked, pending, origins, reasons, second } = summarizeCoverage();
     const liveValidated = liveSummary ? liveSummary.validatedCount : 0;
     const liveTouched = liveSummary ? liveSummary.totalTouched : 0;
     const liveStatusText = liveSummary
-      ? `${liveValidated} reviewed / ${liveTouched} touched in SQLite (baseline: 0 / ₱0)`
+      ? `${liveValidated} reviewed / ${liveTouched} touched across the full catalog`
       : "Loading live SQLite validation count…";
 
-    const originBarsHtml = DATA.origins
+    const originBarsHtml = origins
       .map((o) => {
-        const dlPct = (100 - o.notDownloadedAllocPct).toFixed(2);
-        const dlRecPct = (100 - o.notDownloadedRecordPct).toFixed(2);
+        const dlPct = (100 - o.missingLinkAllocPct).toFixed(2);
+        const dlRecPct = (100 - o.missingLinkRecordPct).toFixed(2);
         return `
           <div class="dc-origin-row">
             <div class="dc-origin-head">
               <strong>${escapeHtml(o.origin)}</strong>
               <span>
-                <strong>${o.notDownloadedAllocPct.toFixed(2)}%</strong> of allocation not downloaded
-                (${fmtPhpShort(o.notDownloadedAlloc)} / ${fmtPhpShort(o.totalAlloc)}) ·
-                ${o.notDownloadedRecords}/${o.records} records (${o.notDownloadedRecordPct.toFixed(2)}%)
+                <strong>${o.missingLinkAllocPct.toFixed(2)}%</strong> of allocation without a supporting link
+                (${fmtPhpShort(o.missingLinkAlloc)} / ${fmtPhpShort(o.totalAlloc)}) ·
+                ${o.missingLinkRecords}/${o.records} records (${o.missingLinkRecordPct.toFixed(2)}%)
               </span>
             </div>
-            <div class="dc-stacked-bar" title="${escapeHtml(o.origin)}: ${o.notDownloadedAllocPct}% allocation not downloaded, ${dlPct}% downloaded">
-              <div class="dc-seg bad" style="width:${o.notDownloadedAllocPct}%"></div>
+            <div class="dc-stacked-bar" title="${escapeHtml(o.origin)}: ${o.missingLinkAllocPct}% allocation without links, ${dlPct}% linked">
+              <div class="dc-seg bad" style="width:${o.missingLinkAllocPct}%"></div>
               <div class="dc-seg warn" style="width:${dlPct}%"></div>
             </div>
             <div style="font-size:11.5px;color:var(--text-muted)">
-              Record count: ${o.notDownloadedRecords} not downloaded (${o.notDownloadedRecordPct.toFixed(2)}%) · ${o.downloadedRecords} downloaded (${dlRecPct}%)
+              Record count: ${o.missingLinkRecords} without links (${o.missingLinkRecordPct.toFixed(2)}%) · ${o.linkedRecords} linked (${dlRecPct}%)
             </div>
           </div>
         `;
       })
       .join("");
 
-    const originRowsHtml = DATA.origins
+    const originRowsHtml = origins
       .map(
         (o) => `
         <tr>
           <td><strong>${escapeHtml(o.origin)}</strong></td>
           <td class="num">${o.records}</td>
-          <td class="num">${o.notDownloadedRecords} (${o.notDownloadedRecordPct.toFixed(2)}%)</td>
-          <td class="num">${o.downloadedRecords}</td>
-          <td class="num">${fmtPhp(o.notDownloadedAlloc)}</td>
-          <td class="num">${fmtPhp(o.downloadedAlloc)}</td>
+          <td class="num">${o.missingLinkRecords} (${o.missingLinkRecordPct.toFixed(2)}%)</td>
+          <td class="num">${o.linkedRecords}</td>
+          <td class="num">${fmtPhp(o.missingLinkAlloc)}</td>
+          <td class="num">${fmtPhp(o.linkedAlloc)}</td>
           <td class="num">${fmtPhp(o.totalAlloc)}</td>
-          <td class="num"><span class="dc-pill ${o.notDownloadedAllocPct >= 80 ? "bad" : "warn"}">${o.notDownloadedAllocPct.toFixed(2)}%</span></td>
+          <td class="num"><span class="dc-pill ${o.missingLinkAllocPct >= 80 ? "bad" : "warn"}">${o.missingLinkAllocPct.toFixed(2)}%</span></td>
         </tr>
       `
       )
@@ -265,32 +250,33 @@
             <button type="button" class="dc-refresh-btn" id="dc-refresh-btn">Refresh Live Validation</button>
           </div>
           <div class="dc-callout">
-            <strong>Bottom line:</strong> Based on the reconstructed Senate Committee Report, approximately
-            <strong>₱15.513 billion</strong> in HFEP capital outlays is allocated across <strong>651 facility records</strong>
-            (727 component records). Of this amount, <strong>₱10.871 billion (70.07%)</strong> does not have supporting documents
-            downloaded for review, while the remaining <strong>₱4.642 billion (29.93%)</strong> has yet to undergo document validation.
-            Senate-origin facility records exhibit the largest coverage gap at <strong>87.17%</strong> of allocation.
+            Of ${funded.size} records with a positive SCR allocation, <strong>${pending.records}</strong>
+            have no supporting link. The Pending tab includes all budget stages.
+            Drive, Docs and registry spreadsheet links count regardless of permissions or download status.
+            ${second ? `<br>At second reading, Annex A-3 records a net change of <strong>${fmtPhp(second.total_php)}</strong>
+            over House GAB across ${second.facilities} entries, including rows without a catalog match.
+            <a href="/senate-insertions">Explore Senate insertions</a>.` : ""}
           </div>
         </div>
 
         <div class="dc-kpi-grid">
           <div class="dc-kpi-card accent">
             <span class="dc-kpi-label">Reconstructed SCR Capital Outlay</span>
-            <span class="dc-kpi-val">${fmtPhp(DATA.scr.totalAllocation)}</span>
-            <span class="dc-kpi-sub">${DATA.scr.facilityRecords} funded facility records · ${DATA.scr.componentRecords} component records</span>
+            <span class="dc-kpi-val">${fmtPhp(total)}</span>
+            <span class="dc-kpi-sub">${funded.size} funded facility records</span>
           </div>
           <div class="dc-kpi-card bad">
-            <span class="dc-kpi-label">Not Downloaded (Allocation)</span>
-            <span class="dc-kpi-val">${fmtPhpShort(DATA.coverage.notDownloaded.allocation)} (${DATA.coverage.notDownloaded.allocationShare}%)</span>
-            <span class="dc-kpi-sub">${DATA.coverage.notDownloaded.records} records (${DATA.coverage.notDownloaded.recordShare}%) · 381 require sign-in (₱10.242B)</span>
+            <span class="dc-kpi-label">Pending · no supporting link</span>
+            <span class="dc-kpi-val">${fmtPhpShort(pending.allocation)} (${pending.allocationShare}%)</span>
+            <span class="dc-kpi-sub">${pending.records} records (${pending.recordShare}%)</span>
           </div>
           <div class="dc-kpi-card warn">
-            <span class="dc-kpi-label">Downloaded, Not Validated</span>
-            <span class="dc-kpi-val">${fmtPhpShort(DATA.coverage.downloaded.allocation)} (${DATA.coverage.downloaded.allocationShare}%)</span>
-            <span class="dc-kpi-sub">${DATA.coverage.downloaded.records} records (${DATA.coverage.downloaded.recordShare}%) available locally</span>
+            <span class="dc-kpi-label">With accessible supporting docs</span>
+            <span class="dc-kpi-val">${fmtPhpShort(linked.allocation)} (${linked.allocationShare}%)</span>
+            <span class="dc-kpi-sub">${linked.records} records (${linked.recordShare}%) with links</span>
           </div>
           <div class="dc-kpi-card ok">
-            <span class="dc-kpi-label">Validated (Live DB)</span>
+            <span class="dc-kpi-label">Reviewed across all stages</span>
             <span class="dc-kpi-val" id="dc-live-val">${liveValidated}</span>
             <span class="dc-kpi-sub" id="dc-live-sub">${escapeHtml(liveStatusText)}</span>
           </div>
@@ -299,77 +285,20 @@
         <div class="dc-grid-2">
           <div class="dc-card">
             <div class="dc-card-header">
-              <h3>Supporting Document Coverage</h3>
-              <span class="dc-pill bad">70.07% Allocation Undownloaded</span>
+              <h3>Missing supporting links by reason</h3>
             </div>
-            <p class="dc-card-sub">
-              Supersedes earlier estimate of 605 records worth ₱18.404B. Document accessibility ≠ document existence.
-            </p>
-            <div class="dc-stacked-bar">
-              <div class="dc-seg bad" style="width:${DATA.coverage.notDownloaded.allocationShare}%" title="Not downloaded: 70.07% (₱10.871B)"></div>
-              <div class="dc-seg warn" style="width:${DATA.coverage.downloaded.allocationShare}%" title="Downloaded, not validated: 29.93% (₱4.642B)"></div>
-            </div>
-            <div class="dc-legend">
-              <span class="dc-legend-item"><span class="dc-dot bad"></span>Not downloaded: ₱10.871B (70.07%)</span>
-              <span class="dc-legend-item"><span class="dc-dot warn"></span>Downloaded, not validated: ₱4.642B (29.93%)</span>
-              <span class="dc-legend-item"><span class="dc-dot ok"></span>Validated: ₱0 (baseline)</span>
-            </div>
+            <p class="dc-card-sub">SCR-funded records only. Each record has one primary reason.</p>
             <div class="dc-table-wrap">
               <table class="dc-table">
-                <thead>
-                  <tr>
-                    <th>Supporting Documents</th>
-                    <th class="num">Facility Records</th>
-                    <th class="num">Share</th>
-                    <th class="num">Allocation</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Not downloaded — sign-in required</td>
-                    <td class="num">381</td>
-                    <td class="num">58.53%</td>
-                    <td class="num">~₱10.242B</td>
-                  </tr>
-                  <tr>
-                    <td>Not downloaded — other</td>
-                    <td class="num">23</td>
-                    <td class="num">3.53%</td>
-                    <td class="num">~₱628.75M</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Subtotal: Not downloaded</strong></td>
-                    <td class="num"><strong>404</strong></td>
-                    <td class="num"><strong>62.06%</strong></td>
-                    <td class="num"><strong>₱10.871B</strong></td>
-                  </tr>
-                  <tr>
-                    <td>Downloaded (unvalidated)</td>
-                    <td class="num">247</td>
-                    <td class="num">37.94%</td>
-                    <td class="num">₱4.642B</td>
-                  </tr>
-                  <tr>
-                    <td>Validated (baseline)</td>
-                    <td class="num">0</td>
-                    <td class="num">0%</td>
-                    <td class="num">₱0</td>
-                  </tr>
-                  <tr class="total-row">
-                    <td>Total</td>
-                    <td class="num">651</td>
-                    <td class="num">100%</td>
-                    <td class="num">₱15.513B</td>
-                  </tr>
-                </tbody>
+                <thead><tr><th>Reason</th><th class="num">Records</th><th class="num">SCR amount</th></tr></thead>
+                <tbody>${reasons.map(r => `<tr><td>${escapeHtml(r.label)}</td>
+                  <td class="num">${r.count}</td><td class="num">${fmtPhp(r.amount)}</td></tr>`).join("")}</tbody>
               </table>
             </div>
           </div>
-
           <div class="dc-card">
             <div class="dc-card-header">
               <h3>Coverage by Budget Origin</h3>
-              <span class="dc-pill bad">Senate CR: 87.17% Undownloaded</span>
             </div>
             <p class="dc-card-sub">
               Disaggregated by the budget stage in which each funded facility record was first identified.
@@ -377,8 +306,8 @@
             </p>
             <div class="dc-origin-bars">${originBarsHtml}</div>
             <div class="dc-legend">
-              <span class="dc-legend-item"><span class="dc-dot bad"></span>Not downloaded</span>
-              <span class="dc-legend-item"><span class="dc-dot warn"></span>Downloaded (not validated)</span>
+              <span class="dc-legend-item"><span class="dc-dot bad"></span>No link</span>
+              <span class="dc-legend-item"><span class="dc-dot warn"></span>With accessible supporting docs</span>
             </div>
           </div>
         </div>
@@ -393,25 +322,25 @@
                 <tr>
                   <th>Origin</th>
                   <th class="num">Records</th>
-                  <th class="num">Not Downloaded</th>
-                  <th class="num">Downloaded</th>
-                  <th class="num">Not Downloaded (₱)</th>
-                  <th class="num">Downloaded (₱)</th>
+                  <th class="num">No link</th>
+                  <th class="num">Linked</th>
+                  <th class="num">No link (₱)</th>
+                  <th class="num">Linked (₱)</th>
                   <th class="num">Total Allocation</th>
-                  <th class="num">% Alloc. Undownloaded</th>
+                  <th class="num">% Alloc. without links</th>
                 </tr>
               </thead>
               <tbody>
                 ${originRowsHtml}
                 <tr class="total-row">
                   <td>Total</td>
-                  <td class="num">651</td>
-                  <td class="num">404 (62.06%)</td>
-                  <td class="num">247</td>
-                  <td class="num">₱10,870,753,000</td>
-                  <td class="num">₱4,642,306,000</td>
-                  <td class="num">₱15,513,059,000</td>
-                  <td class="num">70.07%</td>
+                  <td class="num">${funded.size}</td>
+                  <td class="num">${pending.records} (${pending.recordShare}%)</td>
+                  <td class="num">${linked.records}</td>
+                  <td class="num">${fmtPhp(pending.allocation)}</td>
+                  <td class="num">${fmtPhp(linked.allocation)}</td>
+                  <td class="num">${fmtPhp(total)}</td>
+                  <td class="num">${pending.allocationShare}%</td>
                 </tr>
               </tbody>
             </table>
@@ -441,8 +370,8 @@
             </div>
             <div class="dc-stage highlight">
               <span class="dc-stage-tag">4. Reconstructed Senate CR</span>
-              <span class="dc-stage-val">₱15.513B</span>
-              <span class="dc-stage-desc">651 funded facility records · 727 funded component records.</span>
+              <span class="dc-stage-val">${fmtPhp(total)}</span>
+              <span class="dc-stage-desc">${funded.size} funded facility records · 727 funded component records.</span>
             </div>
           </div>
 
@@ -556,7 +485,7 @@
             </div>
             <div class="dc-principle">
               <h4>2. Facilities ≠ Components ≠ Projects</h4>
-              <p>651 funded facility records, 727 component records, and 174 Senate amendment entries are distinct units of analysis and should not be conflated with individual projects.</p>
+              <p>${funded.size} funded facility records, 727 component records, and 174 Senate amendment entries are distinct units of analysis and should not be conflated with individual projects.</p>
             </div>
             <div class="dc-principle">
               <h4>3. Availability ≠ Compliance</h4>
@@ -590,7 +519,7 @@
       const subEl = document.getElementById("dc-live-sub");
       if (valEl) valEl.textContent = String(summary.validatedCount);
       if (subEl) {
-        subEl.textContent = `${summary.validatedCount} reviewed / ${summary.totalTouched} touched in SQLite (baseline: 0 / ₱0)`;
+        subEl.textContent = `${summary.validatedCount} reviewed / ${summary.totalTouched} touched across the full catalog`;
       }
     } catch {
       // Ignore network errors (e.g. if unauthenticated)

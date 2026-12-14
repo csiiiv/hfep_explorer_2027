@@ -1,0 +1,375 @@
+/* HFEP Regions Tab */
+.rg-hidden {
+  display: none !important;
+}
+
+#hfep-regions-view {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 20px 40px;
+  background: var(--bg);
+}
+
+/* Reuse flags-tab component classes (fl-*) where they fit; add region specifics below. */
+
+.rg-subtabs {
+  display: flex;
+  gap: 6px;
+  padding: 4px 0 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.rg-subtab {
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  top: 1px;
+}
+.rg-subtab:hover {
+  color: var(--text);
+  background: var(--surface-muted, rgba(127, 127, 127, 0.06));
+}
+.rg-subtab.active {
+  color: var(--accent);
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 2px 0 0 var(--surface) inset, 0 -1px 0 0 var(--border) inset;
+}
+.rg-subtab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--surface);
+}
+
+.rg-csv-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rg-csv-btn:hover {
+  background: var(--accent-soft, #eff6ff);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Allocation lens selector */
+.rg-lens-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0 2px;
+}
+.rg-lens-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-right: 2px;
+}
+.rg-lens-btn {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rg-lens-btn:hover {
+  color: var(--text);
+  background: var(--surface-muted, rgba(127, 127, 127, 0.08));
+}
+.rg-lens-btn.active {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft, #eff6ff);
+}
+
+.rg-lens-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border-strong);
+  margin: 0 6px;
+}
+.rg-cat-select {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  max-width: 360px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rg-cat-select:hover { border-color: var(--accent); }
+
+.rg-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 12px;
+}
+
+.rg-toolbar input,
+.rg-toolbar select {
+  padding: 6px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12.5px;
+}
+.rg-toolbar input { min-width: 180px; }
+
+.rg-region-row {
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+.rg-region-row:hover {
+  background: var(--surface-muted, rgba(127, 127, 127, 0.08));
+}
+.rg-region-row td:first-child strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.rg-caret {
+  display: inline-block;
+  width: 1em;
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.rg-open-chip {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.rg-region-row:hover .rg-open-chip {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ */
+/* Modal (drill-down)                                                  */
+/* ------------------------------------------------------------------ */
+
+.rg-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4vh 16px;
+  z-index: 9999;
+  animation: rgFadeIn 0.12s ease;
+}
+
+@keyframes rgFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.rg-modal {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  width: min(1120px, 96vw);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  animation: rgSlideUp 0.14s ease;
+}
+
+@keyframes rgSlideUp {
+  from { transform: translateY(12px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.rg-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px 10px 0 0;
+  flex-shrink: 0;
+}
+
+.rg-modal-head h3 {
+  margin: 0 0 2px;
+  font-size: 15px;
+  font-weight: 650;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rg-modal-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.rg-modal-close {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+.rg-modal-close:hover { background: var(--bad-soft); color: var(--bad); }
+
+.rg-back-btn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rg-back-btn:hover { background: var(--surface-muted); }
+
+.rg-modal-kpis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 16px 0;
+  flex-shrink: 0;
+}
+
+.rg-chip {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  min-width: 120px;
+}
+.rg-chip-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.rg-chip-val {
+  font-size: 13.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.rg-modal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 16px;
+  flex-shrink: 0;
+}
+
+.rg-modal-toolbar input,
+.rg-modal-toolbar select {
+  padding: 5px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+}
+.rg-modal-toolbar input { flex: 1 1 200px; min-width: 160px; }
+.rg-modal-toolbar .rg-count {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.rg-modal-body {
+  overflow-y: auto;
+  padding: 0 16px 12px;
+}
+
+.rg-modal-body .fl-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.rg-modal-fac-row {
+  cursor: pointer;
+}
+.rg-modal-fac-row:hover {
+  background: var(--surface-muted, rgba(127, 127, 127, 0.08));
+}
+.rg-modal-fac-row td:first-child {
+  text-align: left;
+  max-width: 360px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rg-annex-head {
+  padding: 8px 0 4px;
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--text-muted);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.rg-modal-foot {
+  padding: 8px 16px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}

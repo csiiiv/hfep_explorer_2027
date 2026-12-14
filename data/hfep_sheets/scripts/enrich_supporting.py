@@ -58,7 +58,10 @@ def load_best_matches():
 
 
 def load_sheet_row(sheet_code: str, tab_name: str, facility_norm: str):
-    """Return the full row dict for the first row in (sheet, tab) whose FACILITY NAME matches."""
+    """Return the full row dict for the first row in (sheet, tab) whose FACILITY NAME matches.
+
+    Also sets `_row` (1-based Google Sheets row; header = 1) and `_gid`.
+    """
     rf = RAW / f"{sheet_code}.json"
     if not rf.exists():
         return None
@@ -70,11 +73,14 @@ def load_sheet_row(sheet_code: str, tab_name: str, facility_norm: str):
         if "FACILITY NAME" not in hdr:
             continue
         fi = hdr.index("FACILITY NAME")
-        for r in tb.get("data", []):
+        for i, r in enumerate(tb.get("data", [])):
             fac = (r[fi] if fi < len(r) else "") or ""
             if norm(fac) == facility_norm:
-                idx = {h: i for i, h in enumerate(hdr)}
-                return {h: (r[i] if i < len(r) else "") or "" for h, i in idx.items()}
+                idx = {h: j for j, h in enumerate(hdr)}
+                out = {h: (r[j] if j < len(r) else "") or "" for h, j in idx.items()}
+                out["_gid"] = tb.get("gid")
+                out["_row"] = i + 2  # header row 1
+                return out
     return None
 
 
@@ -109,19 +115,40 @@ def main() -> None:
             sheet_fac = rec["sheet_facility"]
             conf, strat = rec["confidence"], rec["strategy"]
 
+        # Prefer row/gid already captured on the match record when present.
+        match_row = (rec or {}).get("sheet_row") or ""
+        match_gid = (rec or {}).get("sheet_gid") or ""
+
         row = {"facility_code": code, "facility": f["facility"], "region": f["region"],
                "catalog_province": f["province"], "is_pending": code in pending_codes,
                "matched": bool(sheet_code), "confidence": conf or "", "match_strategy": strat or "",
-               "sheet": sheet_code or "", "tab": tab or "", "sheet_facility": sheet_fac or ""}
+               "sheet": sheet_code or "", "tab": tab or "", "sheet_facility": sheet_fac or "",
+               "sheet_row": match_row, "sheet_gid": match_gid}
 
         full = load_sheet_row(sheet_code, tab, norm(sheet_fac)) if sheet_code else None
         for col in SUPPORT_COLS:
             v = (full or {}).get(col, "")
             row[col] = v
-        # extract clean docs URL
-        d = row["DRIVE LINK OF DOCUMENTARY REQUIREMENTS"]
-        m = re.search(r"https://\S*drive\.google\.com/\S+", d or "")
+        if full:
+            if full.get("_row") is not None:
+                row["sheet_row"] = str(full["_row"])
+            if full.get("_gid") is not None:
+                row["sheet_gid"] = str(full["_gid"])
+        # extract clean docs URL from visible text (gviz does not return hyperlink
+        # metadata — filename/"File" labels need recover_docs_hyperlinks.py)
+        d = (row["DRIVE LINK OF DOCUMENTARY REQUIREMENTS"] or "").strip()
+        m = re.search(r"https://\S*drive\.google\.com/\S+", d)
         row["docs_url"] = m.group(0).rstrip(").,") if m else ""
+        if row["docs_url"]:
+            row["docs_link_kind"] = "url_in_text"
+        elif not d:
+            row["docs_link_kind"] = "empty"
+        elif d.lower() in ("file", "files", "folder", "link", "see file", "see folder"):
+            row["docs_link_kind"] = "hyperlink_label"
+        elif re.search(r"\.(pdf|docx?|xlsx?|zip)\b", d, re.I):
+            row["docs_link_kind"] = "hyperlink_label"
+        else:
+            row["docs_link_kind"] = "other_text"
         out_rows.append(row)
 
     out = SHARED / "facility_supporting_data.csv"

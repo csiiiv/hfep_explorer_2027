@@ -1,6 +1,30 @@
+import { additionLabel } from "./senate2r";
+import { REASON_FAMILIES, REASON_ORDER, isPending, reasonKey, reasonLabel } from "./pendingReasons";
 import { useEffect, useMemo, useState } from "react";
 import { ALLOC_OPTIONS, countAllocOptions, matchesAllocFilter } from "./allocFilter";
-import type { FacilitiesCatalog, FacilityRecord } from "./types";
+import type { FacilitiesCatalog, FacilityRecord, SheetSupport } from "./types";
+
+/** Deep-link into the matched CHD sheet tab/row when possible. */
+function sheetRefUrl(ss: SheetSupport | null | undefined): string | null {
+  if (!ss?.sheet_url) return null;
+  const base = ss.sheet_url.split("#")[0].replace(/\/(edit|htmlview).*$/i, "");
+  if (ss.gid != null && ss.gid !== "" && ss.row != null) {
+    return `${base}/edit#gid=${ss.gid}&range=A${ss.row}`;
+  }
+  if (ss.gid != null && ss.gid !== "") {
+    return `${base}/edit#gid=${ss.gid}`;
+  }
+  return ss.sheet_url;
+}
+
+function sheetRefLabel(ss: SheetSupport | null | undefined): string | null {
+  if (!ss?.matched) return null;
+  const bits: string[] = [];
+  if (ss.sheet) bits.push(ss.sheet);
+  if (ss.tab) bits.push(ss.tab);
+  if (ss.row != null) bits.push(`row ${ss.row}`);
+  return bits.length ? bits.join(" · ") : null;
+}
 
 interface PendingViewProps {
   catalog: FacilitiesCatalog;
@@ -17,23 +41,11 @@ function fmtPhp(v: number): string {
   return `${sign}₱${abs.toLocaleString()}`;
 }
 
-function reasonKey(f: FacilityRecord): string {
-  if (f.download.remote_updated || f.download.reason === "remote_updated") {
-    return "remote_updated";
-  }
-  const r = f.download.reason || "other";
-  if (r === "auth_required") {
-    return f.resource.resource_kind === "spreadsheet"
-      ? "auth_required_sheet"
-      : "auth_required_folder";
-  }
-  return r;
-}
-
 function allocationSourceKey(f: FacilityRecord): string {
+  if (f.addition && !f.addition.facility_code) return "senate_2r_insertions";
   const nep = (f.budget.nep_total || 0) > 0;
   const gab = (f.budget.gab_total || 0) > 0;
-  const sen = (f.budget.senate_total || 0) > 0;
+  const sen = (f.budget.senate_total || 0) !== 0;
   if (nep && gab && sen) return "nep_hgab_senate";
   if (nep && gab && !sen) return "nep_hgab";
   if (nep && !gab && sen) return "nep_senate";
@@ -46,6 +58,8 @@ function allocationSourceKey(f: FacilityRecord): string {
 
 function allocationSourceLabel(key: string): string {
   switch (key) {
+    case "senate_2r_insertions":
+      return "Senate 2R insertion";
     case "nep_only":
       return "NEP Only";
     case "hgab_only":
@@ -62,27 +76,6 @@ function allocationSourceLabel(key: string): string {
       return "NEP + HGAB + Senate";
     default:
       return "None";
-  }
-}
-
-function reasonLabel(key: string): { label: string; cls: string } {
-  switch (key) {
-    case "view_only_no_download":
-      return { label: "View-Only (No Download)", cls: "accent" };
-    case "auth_required_sheet":
-      return { label: "Auth Required (Sheet)", cls: "warn" };
-    case "auth_required_folder":
-      return { label: "Auth Required (Folder)", cls: "warn" };
-    case "empty_public_folder":
-      return { label: "Empty Public Folder", cls: "purple" };
-    case "remote_updated":
-      return { label: "Remote Updated (Sync Needed)", cls: "accent" };
-    case "no_url":
-      return { label: "No URL", cls: "bad" };
-    case "not_found":
-      return { label: "Not Found (404)", cls: "bad" };
-    default:
-      return { label: key, cls: "neutral" };
   }
 }
 
@@ -117,26 +110,31 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
 
   const pendingFacilities = useMemo(
     () =>
-      catalog.facilities.filter(
-        (f) => !f.download.downloaded || f.download.remote_updated || f.download.reason === "remote_updated"
-      ),
+      catalog.facilities.filter(isPending),
     [catalog]
   );
 
   const sheetSupportSummary = useMemo(() => {
     const matched = pendingFacilities.filter((f) => f.sheet_support?.matched);
+    const trustedMatch = pendingFacilities.filter(
+      (f) =>
+        f.sheet_support?.matched &&
+        (f.sheet_support.confidence || "low") === "high"
+    );
     const ready = matched.filter((f) => (f.sheet_support?.implementation_ready || "").toUpperCase() === "TRUE");
-    const withDocs = matched.filter((f) => !!f.sheet_support?.docs_url);
-    const publicDocs = withDocs.filter((f) => f.sheet_support?.docs_probe?.status === "public_view");
-    const docsDownloaded = pendingFacilities.filter((f) => f.sheet_support?.docs_local?.downloaded);
+    return { matched: matched.length, trustedMatch: trustedMatch.length, ready: ready.length };
+  }, [pendingFacilities]);
+
+  const sourceSupportSummary = useMemo(() => {
+    const codes = (rows: FacilityRecord[]) =>
+      new Set(rows.map(f => f.resource.resource_code || f.facility_code)).size;
     return {
-      matched: matched.length,
-      ready: ready.length,
-      withDocs: withDocs.length,
-      publicDocs: publicDocs.length,
-      docsDownloaded: docsDownloaded.length,
+      total: codes(pendingFacilities),
+      withMatch: codes(pendingFacilities.filter(f => f.sheet_support?.matched)),
     };
   }, [pendingFacilities]);
+
+  const totalPendingSources = sourceSupportSummary.total;
 
   const regions = useMemo(
     () => Array.from(new Set(pendingFacilities.map((f) => f.region).filter(Boolean))).sort(),
@@ -157,6 +155,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         const hay = [
           f.facility_code,
           f.facility,
+          f.addition?.annex_name,
           f.region,
           f.province,
           f.resource.resource_code,
@@ -212,39 +211,52 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
   }, [baseFilteredFacilities]);
 
   const reasonSummary = useMemo(() => {
-    const keys = [
-      "remote_updated",
-      "view_only_no_download",
-      "auth_required_sheet",
-      "auth_required_folder",
-      "empty_public_folder",
-      "no_url",
-      "not_found",
-    ] as const;
-    return keys.map((k) => {
-      const matched = baseFilteredFacilities.filter((f) => reasonKey(f) === k);
-      const resCount = new Set(matched.map((f) => f.resource.resource_code || f.facility_code)).size;
-      const sheetLinks = new Set(
-        matched
-          .filter((f) => f.resource.resource_kind === "spreadsheet")
-          .map((f) => f.resource.resource_code || f.facility_code)
-      ).size;
-      const folderLinks = new Set(
-        matched
-          .filter((f) =>
-            ["folder", "open_id", "file"].includes(f.resource.resource_kind || "")
-          )
-          .map((f) => f.resource.resource_code || f.facility_code)
-      ).size;
-      return {
-        key: k,
-        ...reasonLabel(k),
-        facilities: matched.length,
-        sources: resCount,
-        sheetLinks,
-        folderLinks,
-      };
-    });
+    const counts = new Map<string, { facilities: number; sources: Set<string> }>();
+    for (const f of baseFilteredFacilities) {
+      const k = reasonKey(f);
+      const cur = counts.get(k) || { facilities: 0, sources: new Set<string>() };
+      cur.facilities += 1;
+      cur.sources.add(f.resource.resource_code || f.facility_code);
+      counts.set(k, cur);
+    }
+    return REASON_ORDER.concat(
+      Array.from(counts.keys()).filter((k) => !REASON_ORDER.includes(k))
+    )
+      .map((k) => {
+        const c = counts.get(k);
+        if (!c) return null;
+        const matched = baseFilteredFacilities.filter((f) => reasonKey(f) === k);
+        const sheetLinks = new Set(
+          matched
+            .filter((f) => f.resource.resource_kind === "spreadsheet")
+            .map((f) => f.resource.resource_code || f.facility_code)
+        ).size;
+        const folderLinks = new Set(
+          matched
+            .filter((f) => ["folder", "open_id", "file"].includes(f.resource.resource_kind || ""))
+            .map((f) => f.resource.resource_code || f.facility_code)
+        ).size;
+        return {
+          key: k,
+          ...reasonLabel(k),
+          facilities: c.facilities,
+          sources: c.sources.size,
+          sheetLinks,
+          folderLinks,
+        };
+      })
+      .filter((x): x is NonNullable<typeof x> => x != null && x.facilities > 0);
+  }, [baseFilteredFacilities]);
+
+  const familySummary = useMemo(() => {
+    const out: Array<{ key: string; label: string; facilities: number; sources: Set<string> }> = [];
+    for (const fam of REASON_FAMILIES) {
+      const facs = baseFilteredFacilities.filter((f) => fam.reasons.includes(reasonKey(f)));
+      if (!facs.length) continue;
+      const sources = new Set(facs.map((f) => f.resource.resource_code || f.facility_code));
+      out.push({ key: fam.key, label: fam.label, facilities: facs.length, sources });
+    }
+    return out;
   }, [baseFilteredFacilities]);
 
   const filteredFacilities = useMemo(() => {
@@ -266,28 +278,56 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         gab: number;
         senate: number;
         senate_2r: number;
+        /** tab -> facility refs with row when this source is a sheet */
+        tabRefs: Map<string, Array<{ facility_code: string; row: number | null; url: string | null }>>;
       }
     >();
     for (const f of filteredFacilities) {
       const code = f.resource.resource_code || f.facility_code;
-      const cur = map.get(code) || {
-        resource_code: f.resource.resource_code,
-        resource_kind: f.resource.resource_kind,
-        reason_key: reasonKey(f),
-        canonical_url: f.resource.canonical_url,
-        facilities: [],
-        regions: new Set<string>(),
-        nep: 0,
-        gab: 0,
-        senate: 0,
-        senate_2r: 0,
+      type SourceGroup = {
+        resource_code: string;
+        resource_kind: string;
+        reason_key: string;
+        canonical_url: string | null;
+        facilities: FacilityRecord[];
+        regions: Set<string>;
+        nep: number;
+        gab: number;
+        senate: number;
+        senate_2r: number;
+        tabRefs: Map<string, Array<{ facility_code: string; row: number | null; url: string | null }>>;
       };
+      const cur: SourceGroup =
+        map.get(code) || {
+          resource_code: f.resource.resource_code,
+          resource_kind: f.resource.resource_kind,
+          reason_key: reasonKey(f),
+          canonical_url: f.resource.canonical_url,
+          facilities: [],
+          regions: new Set<string>(),
+          nep: 0,
+          gab: 0,
+          senate: 0,
+          senate_2r: 0,
+          tabRefs: new Map(),
+        };
       cur.facilities.push(f);
       if (f.region) cur.regions.add(f.region);
       cur.nep += f.budget.nep_total || 0;
       cur.gab += f.budget.gab_total || 0;
       cur.senate += f.budget.senate_total || 0;
       cur.senate_2r += f.budget.senate_2r_total || 0;
+      const ss = f.sheet_support;
+      if (ss?.matched && (ss.tab || ss.row != null)) {
+        const tabKey = ss.tab || "(tab?)";
+        const list = cur.tabRefs.get(tabKey) || [];
+        list.push({
+          facility_code: f.facility_code,
+          row: ss.row ?? null,
+          url: sheetRefUrl(ss),
+        });
+        cur.tabRefs.set(tabKey, list);
+      }
       map.set(code, cur);
     }
     return Array.from(map.values()).sort((a, b) => b.facilities.length - a.facilities.length);
@@ -308,6 +348,11 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "allocation_source",
           "resource_code",
           "resource_kind",
+          "sheet_code",
+          "sheet_tab",
+          "sheet_row",
+          "sheet_gid",
+          "sheet_ref_url",
           "implementation_ready",
           "docs_url",
           "docs_n_items",
@@ -321,6 +366,11 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "senate_total",
           "senate_2r_total",
           "senate_2r_status",
+          "addition_type",
+          "addition_php",
+          "annex_id",
+          "match_tier",
+          "fuzzy_match",
           "pending_source_url",
         ].join(","),
         ...filteredFacilities.map((f) =>
@@ -333,6 +383,11 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             allocationSourceLabel(allocationSourceKey(f)),
             f.resource.resource_code,
             f.resource.resource_kind,
+            f.sheet_support?.sheet || "",
+            f.sheet_support?.tab || "",
+            f.sheet_support?.row ?? "",
+            f.sheet_support?.gid || "",
+            sheetRefUrl(f.sheet_support) || "",
             f.sheet_support?.implementation_ready || "",
             f.sheet_support?.docs_url || "",
             f.sheet_support?.docs_probe?.n_items ?? "",
@@ -346,6 +401,11 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             f.budget.senate_total,
             f.budget.senate_2r_total ?? "",
             f.budget.senate_2r_status ?? "",
+            f.addition ? additionLabel(f.addition) : "",
+            f.addition?.total_php ?? "",
+            f.addition?.r2_id ?? "",
+            f.addition?.match_tier ?? "",
+            f.addition?.fuzzy ?? "",
             f.resource.canonical_url || "",
           ]
             .map(csvEscape)
@@ -360,6 +420,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "resource_kind",
           "pending_reason",
           "facility_count",
+          "sheet_tabs",
+          "sheet_row_refs",
           "regions",
           "nep_total",
           "gab_total",
@@ -367,12 +429,24 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
           "senate_2r_total",
           "pending_source_url",
         ].join(","),
-        ...groupedSources.map((s) =>
-          [
+        ...groupedSources.map((s) => {
+          const tabEntries = Array.from(s.tabRefs.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+          const rowRefs = tabEntries
+            .map(([tab, refs]) => {
+              const rows = refs
+                .map((r) => r.row)
+                .filter((n): n is number => n != null)
+                .sort((a, b) => a - b);
+              return rows.length ? `${tab}: ${rows.join(" ")}` : `${tab}: ${refs.length} matched`;
+            })
+            .join("; ");
+          return [
             s.resource_code,
             s.resource_kind,
             s.reason_key,
             s.facilities.length,
+            tabEntries.map(([t]) => t).join("; "),
+            rowRefs,
             Array.from(s.regions).join("; "),
             s.nep,
             s.gab,
@@ -381,8 +455,8 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
             s.canonical_url || "",
           ]
             .map(csvEscape)
-            .join(",")
-        ),
+            .join(",");
+        }),
       ];
     }
     const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
@@ -396,119 +470,19 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
 
   return (
     <div className="stats-page">
-      <div
-        className="stats-kpis"
-        style={{
-          gridTemplateColumns: `repeat(${Math.max(linkKindSummary.length, 1)}, minmax(0, 1fr))`,
-          marginBottom: 10,
-        }}
-      >
-        {linkKindSummary.map((item) => (
-          <div key={item.key} className="stat-card" title="Unique pending Drive links by kind">
-            <div style={{ marginBottom: 4 }}>
-              <span className={`badge ${item.cls}`}>{item.label}</span>
-            </div>
-            <div className={`stat-value ${item.cls}`}>{item.sources}</div>
-            <div className="stat-sub">
-              {item.sources} link{item.sources === 1 ? "" : "s"} · {item.facilities}{" "}
-              {item.facilities === 1 ? "facility" : "facilities"}
-            </div>
-          </div>
-        ))}
-      </div>
-
-      <div
-        className="stats-kpis"
-        style={{
-          gridTemplateColumns: "repeat(5, minmax(0, 1fr))",
-          marginBottom: 10,
-        }}
-      >
-        <div className="stat-card" title="Pending facilities matched to CHD registry sheet rows">
-          <div style={{ marginBottom: 4 }}>
-            <span className="badge neutral">Sheet Matched</span>
-          </div>
-          <div className="stat-value">{sheetSupportSummary.matched}</div>
-          <div className="stat-sub">of {pendingFacilities.length} pending</div>
-        </div>
-        <div className="stat-card" title="IMPLEMENTATION READY? = TRUE in sheet">
-          <div style={{ marginBottom: 4 }}>
-            <span className="badge accent">Impl. Ready</span>
-          </div>
-          <div className="stat-value accent">{sheetSupportSummary.ready}</div>
-          <div className="stat-sub">from sheet flags</div>
-        </div>
-        <div className="stat-card" title="Pending facilities with docs Drive URL from sheets">
-          <div style={{ marginBottom: 4 }}>
-            <span className="badge warn">Docs Links</span>
-          </div>
-          <div className="stat-value warn">{sheetSupportSummary.withDocs}</div>
-          <div className="stat-sub">Drive URLs found</div>
-        </div>
-        <div className="stat-card" title="Docs folders confirmed publicly viewable">
-          <div style={{ marginBottom: 4 }}>
-            <span className="badge purple">Public Docs</span>
-          </div>
-          <div className="stat-value purple">{sheetSupportSummary.publicDocs}</div>
-          <div className="stat-sub">folders viewable</div>
-        </div>
-        <div className="stat-card" title="Supporting docs folders downloaded locally">
-          <div style={{ marginBottom: 4 }}>
-            <span className="badge accent">Docs Local</span>
-          </div>
-          <div className="stat-value accent">{sheetSupportSummary.docsDownloaded}</div>
-          <div className="stat-sub">folders on disk</div>
-        </div>
-      </div>
-
-      <div
-        className="stats-kpis"
-        style={{ gridTemplateColumns: "repeat(6, minmax(0, 1fr))" }}
-      >
-        {reasonSummary.map((item) => {
-          const active = reasonFilter === item.key;
-          const kindBits = [
-            item.folderLinks ? `${item.folderLinks} folder` : null,
-            item.sheetLinks ? `${item.sheetLinks} sheet` : null,
-          ].filter(Boolean);
-          return (
-            <div
-              key={item.key}
-              className="stat-card"
-              onClick={() => setReasonFilter(active ? "all" : item.key)}
-              style={{
-                cursor: "pointer",
-                borderColor: active ? "var(--accent)" : undefined,
-                boxShadow: active ? "0 0 0 2px var(--accent-soft)" : undefined,
-              }}
-              title="Click to filter by this pending reason"
-            >
-              <div style={{ marginBottom: 4 }}>
-                <span className={`badge ${item.cls}`}>{item.label}</span>
-              </div>
-              <div className={`stat-value ${item.cls}`}>{item.facilities}</div>
-              <div className="stat-sub">
-                {item.sources} source(s)
-                {kindBits.length ? ` · ${kindBits.join(" · ")}` : ""}
-              </div>
-            </div>
-          );
-        })}
-      </div>
-
       <div className="filters" style={{ borderRadius: 8, border: "1px solid var(--border)" }}>
         <div className="tabs">
           <button
             className={`tab ${groupBy === "facility" ? "active" : ""}`}
             onClick={() => setGroupBy("facility")}
           >
-            By Facility ({filteredFacilities.length})
+            Facilities ({filteredFacilities.length})
           </button>
           <button
             className={`tab ${groupBy === "source" ? "active" : ""}`}
             onClick={() => setGroupBy("source")}
           >
-            By Pending Source ({groupedSources.length})
+            Sources ({groupedSources.length})
           </button>
         </div>
 
@@ -520,14 +494,16 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         />
 
         <select value={reasonFilter} onChange={(e) => setReasonFilter(e.target.value)}>
-          <option value="all">All pending reasons ({pendingFacilities.length})</option>
-          <option value="remote_updated">Remote Updated (Sync Needed)</option>
-          <option value="view_only_no_download">View-Only (Download Disabled)</option>
-          <option value="auth_required_sheet">Auth Required (Google Sheets)</option>
-          <option value="auth_required_folder">Auth Required (Drive Folder)</option>
-          <option value="empty_public_folder">Empty Public Folder</option>
-          <option value="no_url">No URL Provided</option>
-          <option value="not_found">Not Found (404)</option>
+          <option value="all">
+            All reasons (
+            {groupBy === "facility"
+              ? `${pendingFacilities.length} facilities`
+              : `${totalPendingSources} sources`}
+            )
+          </option>
+          {Object.entries(catalog.counts.pending_reasons ?? {}).map(([key, count]) => (
+            <option key={key} value={key}>{reasonLabel(key).label} ({count})</option>
+          ))}
         </select>
 
         <select value={regionFilter} onChange={(e) => setRegionFilter(e.target.value)}>
@@ -548,37 +524,252 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
         </select>
 
         <button className="btn primary" onClick={downloadCsv}>
-          Download CSV
+          Download {groupBy === "facility" ? "Facilities" : "Sources"} CSV
         </button>
       </div>
 
-      <section className="card" style={{ flex: 1, overflow: "hidden", display: "flex", flexDirection: "column" }}>
+      {groupBy === "facility" ? (
+        <section className="card" style={{ padding: "12px 14px" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "baseline",
+              justifyContent: "space-between",
+              gap: 12,
+              marginBottom: 10,
+              flexWrap: "wrap",
+            }}
+          >
+            <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700 }}>Pending facility stats</h3>
+            <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+              Pending records have no Drive, Docs or registry spreadsheet link
+              {totalPendingSources ? ` · span ${totalPendingSources} unique sources` : ""}
+            </span>
+          </div>
+          <div
+            className="stats-kpis"
+            style={{ gridTemplateColumns: "repeat(5, minmax(0, 1fr))", marginBottom: 10 }}
+          >
+            <div className="stat-card">
+              <div className="stat-label">With accessible supporting docs</div>
+              <div className="stat-value ok">{catalog.facilities.length - pendingFacilities.length}</div>
+              <div className="stat-sub">Link attached · access unverified</div>
+            </div>
+            <div className="stat-card" title="Records without a supporting link">
+              <div className="stat-label">Pending facilities</div>
+              <div className="stat-value">{pendingFacilities.length}</div>
+              <div className="stat-sub">of {catalog.facilities.length} catalog</div>
+            </div>
+            <div className="stat-card" title="Pending facilities matched to CHD registry sheet rows">
+              <div className="stat-label">Sheet matched</div>
+              <div className="stat-value">{sheetSupportSummary.matched}</div>
+              <div className="stat-sub">facilities with registry row</div>
+            </div>
+            <div className="stat-card" title="Matched + high-confidence (exact/core-name with province agreement)">
+              <div className="stat-label">Trusted match</div>
+              <div className="stat-value">{sheetSupportSummary.trustedMatch}</div>
+              <div className="stat-sub">high-confidence rows</div>
+            </div>
+            <div className="stat-card" title="IMPLEMENTATION READY? = TRUE in sheet">
+              <div className="stat-label">Impl. ready</div>
+              <div className="stat-value accent">{sheetSupportSummary.ready}</div>
+              <div className="stat-sub">facilities flagged ready</div>
+            </div>
+          </div>
+          <div className="stat-label" style={{ marginBottom: 6 }}>
+            Pending reason families · by facility
+          </div>
+          <div
+            className="stats-kpis"
+            style={{
+              gridTemplateColumns: `repeat(${Math.max(familySummary.length, 1)}, minmax(0, 1fr))`,
+              marginBottom: 10,
+            }}
+          >
+            {familySummary.map((item) => {
+              const active = REASON_FAMILIES.some(
+                (fam) =>
+                  fam.key === item.key &&
+                  (reasonFilter === "all" || fam.reasons.includes(reasonFilter))
+              );
+              const fam = REASON_FAMILIES.find((x) => x.key === item.key);
+              return (
+                <div
+                  key={item.key}
+                  className="stat-card"
+                  onClick={() =>
+                    setReasonFilter(fam?.reasons.length === 1 && reasonFilter !== fam.reasons[0] ? fam.reasons[0] : "all")
+                  }
+                  style={{ cursor: "pointer", borderColor: active ? "var(--accent)" : undefined }}
+                  title={`${item.label}: ${fam?.reasons.join(", ")}`}
+                >
+                  <div style={{ marginBottom: 4, fontSize: 12, fontWeight: 600 }}>
+                    {item.label}
+                  </div>
+                  <div className="stat-value">{item.facilities}</div>
+                  <div className="stat-sub">
+                    facilities · {item.sources.size} source{item.sources.size === 1 ? "" : "s"}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <div className="stat-label" style={{ marginBottom: 6 }}>
+            Pending reasons · by facility
+          </div>
+          <div
+            className="stats-kpis"
+            style={{
+              gridTemplateColumns: `repeat(${Math.max(reasonSummary.length, 1)}, minmax(0, 1fr))`,
+            }}
+          >
+            {reasonSummary.map((item) => {
+              const active = reasonFilter === item.key;
+              return (
+                <div
+                  key={item.key}
+                  className="stat-card"
+                  onClick={() => setReasonFilter(active ? "all" : item.key)}
+                  style={{
+                    cursor: "pointer",
+                    borderColor: active ? "var(--accent)" : undefined,
+                    boxShadow: active ? "0 0 0 2px var(--accent-soft)" : undefined,
+                  }}
+                  title="Filter table by this facility pending reason"
+                >
+                  <div style={{ marginBottom: 4 }}>
+                    <span className={`badge ${item.cls}`}>{item.label}</span>
+                  </div>
+                  <div className={`stat-value ${item.cls}`}>{item.facilities}</div>
+                  <div className="stat-sub">
+                    facilities · across {item.sources} source
+                    {item.sources === 1 ? "" : "s"}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      ) : (
+        <section className="card" style={{ padding: "12px 14px" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "baseline",
+              justifyContent: "space-between",
+              gap: 12,
+              marginBottom: 10,
+              flexWrap: "wrap",
+            }}
+          >
+            <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700 }}>Pending source stats</h3>
+            <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+              Grouped by primary resource or annex ID
+            </span>
+          </div>
+          <div
+            className="stats-kpis"
+            style={{
+              gridTemplateColumns: `repeat(${Math.max(linkKindSummary.length + 2, 1)}, minmax(0, 1fr))`,
+              marginBottom: 10,
+            }}
+          >
+            <div className="stat-card" title="Unique pending resource codes">
+              <div className="stat-label">Pending sources</div>
+              <div className="stat-value">{sourceSupportSummary.total}</div>
+              <div className="stat-sub">source IDs · {pendingFacilities.length} facilities</div>
+            </div>
+            {linkKindSummary.map((item) => (
+              <div key={item.key} className="stat-card" title="Unique pending Drive links by kind">
+                <div className="stat-label">{item.label}</div>
+                <div className={`stat-value ${item.cls}`}>{item.sources}</div>
+                <div className="stat-sub">
+                  sources · {item.facilities} facilit{item.facilities === 1 ? "y" : "ies"}
+                </div>
+              </div>
+            ))}
+            <div
+              className="stat-card"
+              title="Sources that include at least one facility matched to a CHD sheet row"
+            >
+              <div className="stat-label">With sheet match</div>
+              <div className="stat-value">{sourceSupportSummary.withMatch}</div>
+              <div className="stat-sub">sources (≥1 matched facility)</div>
+            </div>
+          </div>
+          <div className="stat-label" style={{ marginBottom: 6 }}>
+            Pending reasons · by source
+          </div>
+          <div
+            className="stats-kpis"
+            style={{
+              gridTemplateColumns: `repeat(${Math.max(reasonSummary.length, 1)}, minmax(0, 1fr))`,
+            }}
+          >
+            {reasonSummary.map((item) => {
+              const active = reasonFilter === item.key;
+              const kindBits = [
+                item.folderLinks ? `${item.folderLinks} folder` : null,
+                item.sheetLinks ? `${item.sheetLinks} sheet` : null,
+              ].filter(Boolean);
+              return (
+                <div
+                  key={item.key}
+                  className="stat-card"
+                  onClick={() => setReasonFilter(active ? "all" : item.key)}
+                  style={{
+                    cursor: "pointer",
+                    borderColor: active ? "var(--accent)" : undefined,
+                    boxShadow: active ? "0 0 0 2px var(--accent-soft)" : undefined,
+                  }}
+                  title="Filter table by this source pending reason"
+                >
+                  <div style={{ marginBottom: 4 }}>
+                    <span className={`badge ${item.cls}`}>{item.label}</span>
+                  </div>
+                  <div className={`stat-value ${item.cls}`}>{item.sources}</div>
+                  <div className="stat-sub">
+                    sources · {item.facilities} facilit{item.facilities === 1 ? "y" : "ies"}
+                    {kindBits.length ? ` · ${kindBits.join(" · ")}` : ""}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      <section className="card" style={{ display: "flex", flexDirection: "column" }}>
         <h2>
           <span>
             {groupBy === "facility"
-              ? `Pending Facilities (${filteredFacilities.length})`
-              : `Pending Sources / Drive Links (${groupedSources.length})`}
+              ? `Facility list (${filteredFacilities.length})`
+              : `Source list (${groupedSources.length})`}
           </span>
           <span style={{ fontWeight: 500, color: "var(--text-muted)", fontSize: 13, marginLeft: 10 }}>
-            {(() => {
-              const sheets = new Set(
-                filteredFacilities
-                  .filter((f) => f.resource.resource_kind === "spreadsheet")
-                  .map((f) => f.resource.resource_code)
-              ).size;
-              const folders = new Set(
-                filteredFacilities
-                  .filter((f) =>
-                    ["folder", "open_id", "file"].includes(f.resource.resource_kind || "")
-                  )
-                  .map((f) => f.resource.resource_code)
-              ).size;
-              return `${folders} folder link${folders === 1 ? "" : "s"} · ${sheets} sheet link${sheets === 1 ? "" : "s"}`;
-            })()}
+            {groupBy === "facility"
+              ? (() => {
+                  const src = new Set(
+                    filteredFacilities.map((f) => f.resource.resource_code || f.facility_code)
+                  ).size;
+                  return `${filteredFacilities.length} facilit${
+                    filteredFacilities.length === 1 ? "y" : "ies"
+                  } across ${src} source${src === 1 ? "" : "s"}`;
+                })()
+              : (() => {
+                  const nFac = filteredFacilities.length;
+                  const sheets = groupedSources.filter((s) => s.resource_kind === "spreadsheet").length;
+                  const folders = groupedSources.filter((s) =>
+                    ["folder", "open_id", "file"].includes(s.resource_kind || "")
+                  ).length;
+                  return `${groupedSources.length} unique link${
+                    groupedSources.length === 1 ? "" : "s"
+                  } · ${nFac} facilit${nFac === 1 ? "y" : "ies"} · ${folders} folder · ${sheets} sheet`;
+                })()}
           </span>
         </h2>
 
-        <div style={{ overflowY: "auto", flex: 1 }}>
+        <div>
           {groupBy === "facility" ? (
             <table className="mini">
               <thead>
@@ -587,6 +778,9 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                   <th style={{ textAlign: "left" }}>Region / Province</th>
                   <th style={{ textAlign: "left" }}>Pending Reason</th>
                   <th style={{ textAlign: "left" }}>Pending Source</th>
+                  <th style={{ textAlign: "left" }} title="CHD registry sheet tab + spreadsheet row">
+                    Sheet Ref
+                  </th>
                   <th title="From CHD HFEP registry sheets">Ready</th>
                   <th title="Supporting docs Drive link from sheets">Docs</th>
                   <th>NEP</th>
@@ -608,6 +802,10 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                       <td>
                         <div style={{ fontWeight: 600 }}>{f.facility}</div>
                         <div className="code-tag">{f.facility_code}</div>
+                        {f.addition && <div>
+                          <span className="badge purple">{additionLabel(f.addition)}</span>
+                          <div>Added {fmtPhp(f.addition.total_php)} · Annex A-3 · p. {f.addition.r2_page}{f.addition.fuzzy && " · Verify fuzzy match"}</div>
+                        </div>}
                         {ss?.representative ? (
                           <div style={{ color: "var(--text-muted)", fontSize: 11, marginTop: 2 }}>
                             {ss.representative}
@@ -643,6 +841,31 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                           )}
                         </div>
                       </td>
+                      <td style={{ textAlign: "left", maxWidth: 220 }}>
+                        {(() => {
+                          const label = sheetRefLabel(ss);
+                          const href = sheetRefUrl(ss);
+                          if (!label) {
+                            return <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>—</span>;
+                          }
+                          return (
+                            <div>
+                              {href ? (
+                                <a href={href} target="_blank" rel="noreferrer" style={{ fontSize: 11.5 }}>
+                                  {label} ↗
+                                </a>
+                              ) : (
+                                <span style={{ fontSize: 11.5 }}>{label}</span>
+                              )}
+                              {ss?.sheet_facility ? (
+                                <div style={{ color: "var(--text-muted)", fontSize: 11, marginTop: 2 }}>
+                                  {ss.sheet_facility}
+                                </div>
+                              ) : null}
+                            </div>
+                          );
+                        })()}
+                      </td>
                       <td>
                         {ss?.matched ? (
                           <span className={`badge ${ready ? "accent" : "neutral"}`}>
@@ -656,7 +879,7 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                         {docsUrl ? (
                           <div>
                             <a href={docsUrl} target="_blank" rel="noreferrer" style={{ fontSize: 11.5 }}>
-                              Docs ↗
+                              Docs {ss?.docs_link_shape === "file" ? "(file)" : ""}↗
                             </a>
                             {ss?.docs_local?.downloaded ? (
                               <div style={{ color: "var(--text-muted)", fontSize: 11 }}>
@@ -670,9 +893,26 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                             ) : null}
                           </div>
                         ) : ss?.docs_text_ref ? (
-                          <span style={{ color: "var(--text-muted)", fontSize: 11 }} title={ss.docs_text_ref}>
+                          <span
+                            style={{ color: "var(--text-muted)", fontSize: 11 }}
+                            title={
+                              ss.docs_link_kind === "hyperlink_label"
+                                ? `Sheet shows “${ss.docs_text_ref}” as a hyperlink label — underlying Drive URL not returned by gviz (needs Sheets API recovery)`
+                                : ss.docs_text_ref
+                            }
+                          >
+                            {ss.docs_link_kind === "hyperlink_label" ? (
+                              <span className="badge warn">Link label</span>
+                            ) : null}{" "}
                             {ss.docs_text_ref.slice(0, 28)}
                             {ss.docs_text_ref.length > 28 ? "…" : ""}
+                          </span>
+                        ) : ss?.matched && (ss.confidence || "low") === "high" ? (
+                          <span
+                            style={{ color: "var(--text-muted)", fontSize: 11.5 }}
+                            title="Matched row has no docs link recorded — no supporting documents attached in this sheet"
+                          >
+                            No docs link
                           </span>
                         ) : (
                           <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>—</span>
@@ -699,6 +939,9 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                   <th>Source</th>
                   <th style={{ textAlign: "left" }}>Pending Reason</th>
                   <th>Facilities</th>
+                  <th style={{ textAlign: "left" }} title="Matched CHD sheet tabs and row numbers">
+                    Tabs / Rows
+                  </th>
                   <th style={{ textAlign: "left" }}>Regions</th>
                   <th>NEP</th>
                   <th>GAB</th>
@@ -710,6 +953,9 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
               <tbody>
                 {groupedSources.map((s) => {
                   const rl = reasonLabel(s.reason_key);
+                  const tabEntries = Array.from(s.tabRefs.entries()).sort((a, b) =>
+                    a[0].localeCompare(b[0])
+                  );
                   return (
                     <tr key={s.resource_code}>
                       <td>
@@ -721,6 +967,48 @@ export default function PendingView({ catalog, onSelectFacility }: PendingViewPr
                       </td>
                       <td>
                         <strong>{s.facilities.length}</strong>
+                      </td>
+                      <td style={{ textAlign: "left", maxWidth: 340 }}>
+                        {s.resource_kind === "spreadsheet" || tabEntries.length > 0 ? (
+                          tabEntries.length ? (
+                            <div style={{ display: "grid", gap: 4 }}>
+                              {tabEntries.map(([tab, refs]) => {
+                                const rows = refs
+                                  .map((r) => r.row)
+                                  .filter((n): n is number => n != null)
+                                  .sort((a, b) => a - b);
+                                const sample = rows.slice(0, 8);
+                                const firstUrl = refs.find((r) => r.url)?.url;
+                                const summary =
+                                  sample.length > 0
+                                    ? `rows ${sample.join(", ")}${
+                                        rows.length > sample.length
+                                          ? `…(+${rows.length - sample.length})`
+                                          : ""
+                                      }`
+                                    : `${refs.length} matched`;
+                                return (
+                                  <div key={tab} style={{ fontSize: 11.5 }}>
+                                    <span className="badge neutral">{tab}</span>{" "}
+                                    {firstUrl ? (
+                                      <a href={firstUrl} target="_blank" rel="noreferrer">
+                                        {summary} ↗
+                                      </a>
+                                    ) : (
+                                      <span style={{ color: "var(--text-muted)" }}>{summary}</span>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          ) : (
+                            <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>
+                              No matched tab/row yet
+                            </span>
+                          )
+                        ) : (
+                          <span style={{ color: "var(--text-muted)", fontSize: 11.5 }}>—</span>
+                        )}
                       </td>
                       <td style={{ textAlign: "left" }}>{Array.from(s.regions).join(", ")}</td>
                       <td>{fmtPhp(s.nep)}</td>

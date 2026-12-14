@@ -1,0 +1,43 @@
+annex_name,region,province,category,status,match,r2_php,r2_infra_php,r2_equipment_php,r2_motor_vehicle_php,r2_page
+Taguig-Pateros District Hospital,National Capital Region,,2. LGU Hospitals,added,annex_only,500000000,500000000,0,0,2
+Camarines Norte Provincial Hospital,Region V,,2. LGU Hospitals,added,annex_only,150000000,150000000,0,0,3
+Casiguran District Hospital,Region III,,2. LGU Hospitals,added,annex_only,100000000,100000000,0,0,3
+Sta. Cruz District Hospital,Region IV-B,,2. LGU Hospitals,added,annex_only,80000000,0,80000000,0,3
+Sta. Maria Bulacan General Hospital,Region III,,2. LGU Hospitals,added,annex_only,80000000,80000000,0,0,3
+Bukidnon Provincial Hospital - Kalilangan,Region X,,2. LGU Hospitals,added,annex_only,57690000,20000000,37690000,0,4
+Batang Gapan Medical Center,Region III,,2. LGU Hospitals,added,annex_only,50000000,0,50000000,0,3
+Don Gregorio T. Lluch Hospital,Region X,,2. LGU Hospitals,added,annex_only,50000000,50000000,0,0,4
+City of San Fernando People's Hospital,Region III,,2. LGU Hospitals,added,annex_only,30000000,0,30000000,0,3
+Northwestern Cagayan District Hospital,Region II,,2. LGU Hospitals,added,annex_only,30000000,30000000,0,0,3
+Ospital ng Maynila,National Capital Region,,2. LGU Hospitals,added,annex_only,30000000,30000000,0,0,2
+Bacolod City General Hospital,Negros Island Region,,2. LGU Hospitals,added,annex_only,25000000,25000000,0,0,4
+Cebu City Medical Center,Region VII,,2. LGU Hospitals,added,annex_only,25000000,25000000,0,0,4
+Central Office,National Capital Region,,8. Provision of Motor Vehicle,added,annex_only,25000000,0,0,25000000,6
+Maayon Primary Care Facility,Region VI,,1. Primary Care Facilities,added,annex_only,20000000,20000000,0,0,1
+Santa Rosa Community Hospital,Region IV-A,,2. LGU Hospitals,added,annex_only,20000000,0,20000000,0,3
+"Brgy San Rafael, San Narciso Super Health Center",Region III,,1. Primary Care Facilities,added,annex_only,18000000,18000000,0,0,1
+Metro Manila Center for Health Development,National Capital Region,,7. Other Health Care Facilities,added,annex_only,18000000,0,18000000,0,6
+Carmen District Hospital,Region XI,,2. LGU Hospitals,added,annex_only,15000000,15000000,0,0,4
+Municipality of Catigbian,Region VII,,8. Provision of Motor Vehicle,added,annex_only,15000000,0,0,15000000,6
+"Brgy. Poblacion Norte, Carmen, Bohol Super Health Center",Region VII,,1. Primary Care Facilities,added,annex_only,13800000,0,13800000,0,2
+"Poblacion 1, San Jose, Batangas Rural Health Unit",Region IV-A,,1. Primary Care Facilities,added,annex_only,12000000,0,12000000,0,1
+Eversley Childs Sanitarium and General Hospital,Region VII,,7. Other Health Care Facilities,added,annex_only,10000000,10000000,0,0,6
+Ospital ng Imus,Region IV-A,,2. LGU Hospitals,added,annex_only,10000000,0,10000000,0,3
+Samal District Hospital,Region XI,,2. LGU Hospitals,added,annex_only,10000000,10000000,0,0,4
+Tuburan District Hospital,Region VII,,2. LGU Hospitals,added,annex_only,10000000,10000000,0,0,4
+Philippine Children's Medical Center,National Capital Region,,3. DOH Hospitals,added,annex_only,8360000,0,360000,8000000,5
+"Batuan, Masbate Super Health Center",Region V,,1. Primary Care Facilities,added,annex_only,8000000,8000000,0,0,1
+"Damulog, Bukidnon Super Health Center",Region X,,1. Primary Care Facilities,added,annex_only,8000000,8000000,0,0,1
+Municipality of Del Carmen,Region XIII,,8. Provision of Motor Vehicle,added,annex_only,6000000,0,0,6000000,6
+"Cuenca, Batangas Super Health Center",Region IV-A,,1. Primary Care Facilities,added,annex_only,5000000,5000000,0,0,1
+"Dauis, Bohol Super Health Center",Region VII,,1. Primary Care Facilities,added,annex_only,5000000,5000000,0,0,2
+"Laoang, Northern Samar Super Health Center",Region VIII,,1. Primary Care Facilities,added,annex_only,5000000,5000000,0,0,2
+Municipality of Baganga,Region XI,,8. Provision of Motor Vehicle,added,annex_only,5000000,0,0,5000000,6
+"Ubay, Bohol Super Health Center",Region VII,,1. Primary Care Facilities,added,annex_only,5000000,5000000,0,0,2
+Albor District Hospital,Region XIII,,2. LGU Hospitals,added,annex_only,4000000,4000000,0,0,5
+"Brgy. Concepcion, Valencia, Bukidnon Barangay Health Station",Region X,,1. Primary Care Facilities,added,annex_only,4000000,4000000,0,0,1
+"Balubal, Cagayan de Oro Super Health Center",Region X,,1. Primary Care Facilities,added,annex_only,2500000,0,2500000,0,2
+"Kauswagan, Cagayan de Oro Super Health Center",Region X,,1. Primary Care Facilities,added,annex_only,2500000,0,2500000,0,2
+Municipality of Alfonso Lista,Cordillera Administrative Region (CAR),,8. Provision of Motor Vehicle,added,annex_only,2500000,0,0,2500000,6
+Municipality of Maribojoc,Region VII,,8. Provision of Motor Vehicle,added,annex_only,2500000,0,0,2500000,6
+"Pangantucan, Bukidnon Super Health Center",Region X,,1. Primary Care Facilities,added,annex_only,2500000,0,2500000,0,2

@@ -68,13 +68,16 @@ def load_sheets():
             if "FACILITY NAME" not in hdr:
                 continue
             idx = {h: i for i, h in enumerate(hdr)}
-            for r in tb.get("data", []):
+            # gviz headers=1 → header is spreadsheet row 1; data[i] is row i+2
+            for i, r in enumerate(tb.get("data", [])):
                 fac = (r[idx["FACILITY NAME"]] or "") if idx["FACILITY NAME"] < len(r) else ""
                 if not fac.strip():
                     continue
-                row = {h: (r[i] if i < len(r) else "") or "" for h, i in idx.items()}
+                row = {h: (r[j] if j < len(r) else "") or "" for h, j in idx.items()}
                 row["_sheet"] = raw["code"]
                 row["_tab"] = tb["name"]
+                row["_gid"] = tb.get("gid")
+                row["_row"] = i + 2
                 yield row
 
 
@@ -128,6 +131,8 @@ def main() -> None:
             "is_pending": f["facility_code"] in pending_codes,
             "sheet": row["_sheet"],
             "tab": row["_tab"],
+            "sheet_gid": row.get("_gid") if row.get("_gid") is not None else "",
+            "sheet_row": row.get("_row") if row.get("_row") is not None else "",
             "sheet_facility": row["FACILITY NAME"],
             "sheet_province": row.get("PROVINCE", ""),
             "municipality": row.get("CITY/MUNICIPALITY", ""),
@@ -196,7 +201,8 @@ def main() -> None:
     # write per-facility summary
     spath = SHARED / "facility_match_summary.csv"
     sum_fields = ["facility_code", "facility", "region", "catalog_province", "is_pending",
-                  "matched", "n_matches", "best_sheet", "best_tab", "sheet_facility",
+                  "matched", "n_matches", "best_sheet", "best_tab", "best_gid", "best_row",
+                  "sheet_facility",
                   "implementation_ready", "docs_drive_link", "amount", "ranking",
                   "requirements", "confidence", "strategy"]
     with open(spath, "w", newline="") as fo:
@@ -214,6 +220,8 @@ def main() -> None:
                 "n_matches": sum(1 for m in match_rows if m["facility_code"] == f["facility_code"]),
                 "best_sheet": best["sheet"] if best else "",
                 "best_tab": best["tab"] if best else "",
+                "best_gid": best["sheet_gid"] if best else "",
+                "best_row": best["sheet_row"] if best else "",
                 "sheet_facility": best["sheet_facility"] if best else "",
                 "implementation_ready": best["implementation_ready"] if best else "",
                 "docs_drive_link": best["docs_drive_link"] if best else "",

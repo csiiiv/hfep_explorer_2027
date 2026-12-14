@@ -42,7 +42,8 @@ Vite Dev Server (web/, port 5177)
 | `POST /api/auth/logout` | Public | Revokes session and clears cookie |
 | `GET /api/facilities` | Public | Serves `data/json/facilities_catalog.json` |
 | `GET /api/resources` | Public | Serves `data/json/resources_catalog.json` |
-| `GET /api/movements` | Public | Serves `data/json/hfep_movements.json` (four-stage budget movements; regenerate with `data/senate_2nd_reading/scripts/collate_hfep_movements.py`) |
+| `GET /api/senate-insertions` | Public | Serves `data/json/senate_insertions.json` |
+| `GET /api/movements` | Public | Serves `data/json/hfep_movements.json` (four-stage budget movements; regenerate with `data/senate_2nd_reading/scripts/collate_hfep_movements.py` — `facility_movements[].r2_infra_php` / `r2_equipment_php` / `r2_motor_vehicle_php` carry the Annex A-3 per-component (project) amounts) |
 | `GET /api/validations` | Public | Returns all saved validations keyed by `facility_code` |
 | `POST /api/validations` | **Required** | Upserts or clears a validation record (`401` if unauthenticated) and appends to `audit_logs` |
 | `GET /api/validations/export.csv` | Public | Downloads all saved validations as CSV |
@@ -57,7 +58,7 @@ Vite Dev Server (web/, port 5177)
   - `web/src/PendingView.tsx` — **Pending** tab with **By Facility** / **By Pending Source** toggle, allocation source & reason filters, and CSV export.
   - `web/src/StatsView.tsx` — **Statistics** tab showing coverage, document types, match methods, resource kinds, validation progress, allocation sources, regions, and categories.
   - `web/src/AboutView.tsx` — **About** tab summarizing data sources, coverage, caveats, and validation workflow.
-  - `web/public/assets/movements-tab.{js,css}` + `tab-router.js` + `data-coverage-tab.{js,css}` — runtime-injected tabs (loaded from `index.html`) that sit outside the React tab state. **Movements** covers NEP → HGAB → Senate SCR → Senate 2R; SCR→2R data comes from `GET /api/movements`.
+  - `web/public/assets/movements-tab.{js,css}` + `tab-router.js` + `data-coverage-tab.{js,css}` + `flags-tab.{js,css}` — runtime-injected tabs (loaded from `index.html`) that sit outside the React tab state. **Movements** covers NEP → HGAB → Senate SCR → Senate 2R; SCR→2R data comes from `GET /api/movements`. **Flag Overview** (`/flags`) rolls the same 🟢🟡🟠🔴 supporting-document flags across the **HGAB → SCR → Senate 2R** funded sets: primary KPIs are **funded at Senate 2R** (House GAB plus surviving Annex A-3 amendments), with parallel SCR program amounts (HGAB + `senate_total` / annex `scr_php`) and House GAB / all-facilities context; it also breaks 2R facilities into component **projects** (infrastructure / equipment / motor vehicle, from GAB component allocations plus `facility_movements[].r2_infra_php`, `r2_equipment_php`, `r2_motor_vehicle_php`).
   - `web/src/allocFilter.ts` — Shared budget allocation source filter options (`NEP Only`, `HGAB Only`, `Senate Only`, combinations, and `All X funded`) and live count helper.
   - `web/src/types.ts` — Shared TypeScript interfaces.
 
@@ -67,10 +68,15 @@ Vite Dev Server (web/, port 5177)
 |---|---|---|
 | `/` (or `/explorer`) | Explorer | `q`, `region`, `budget`, `download`, `validation`, `alloc`, `facility` |
 | `/pending` | Pending | `view=source`, `q`, `reason`, `region`, `alloc` |
+| `/sheets` | Sheets | `q`, `region`, `match`, `scope`, `facility` |
+| `/senate-insertions` | Senate Insertions | `q`, `bucket`, `region`, `category`, `stage` |
 | `/statistics` (or `/stats`) | Statistics | — |
 | `/movements` | Movements (injected tab) | — |
 | `/data-coverage` | Data Coverage (injected tab) | — |
+| `/flags` (or `/flag-overview`) | Flag Overview (injected tab) | — |
 | `/about` | About | — |
+
+The React shell shares its catalog and movements through `window.hfepData` with the injected tabs. The displayed catalog applies the signed Rodriguez amendment from Annex A-2 while the source JSON preserves COMP-FINAL. Data Coverage groups records with positive House GAB plus SCR amendment by earliest funded stage. Explorer, Statistics, Sheets, Pending and Flag Overview use [the same pending reasons](pending_reasons.md). Flags also consider location evidence.
 
 ## Data Pipeline (`scripts/`)
 

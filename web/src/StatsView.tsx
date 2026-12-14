@@ -1,3 +1,4 @@
+import { isPending, reasonKey, reasonLabel } from "./pendingReasons";
 import { useMemo } from "react";
 import { ALLOC_OPTIONS, matchesAllocFilter } from "./allocFilter";
 import type { FacilitiesCatalog, ResourcesCatalog, ValidationRecord } from "./types";
@@ -45,14 +46,15 @@ export default function StatsView({
   const stats = useMemo(() => {
     const facs = catalog.facilities;
     const totalFacs = facs.length;
-    const downloadedFacs = facs.filter((f) => f.download.downloaded);
-    const pendingFacs = facs.filter((f) => !f.download.downloaded);
+    const downloadedFacs = facs.filter(f => f.download.downloaded);
+    const linkedFacs = facs.filter(f => !isPending(f));
+    const pendingFacs = facs.filter((f) => isPending(f));
 
     // Budget totals
     const totalNep = facs.reduce((s, f) => s + (f.budget.nep_total || 0), 0);
     const totalGab = facs.reduce((s, f) => s + (f.budget.gab_total || 0), 0);
-    const dlNep = downloadedFacs.reduce((s, f) => s + (f.budget.nep_total || 0), 0);
-    const dlGab = downloadedFacs.reduce((s, f) => s + (f.budget.gab_total || 0), 0);
+    const linkedNep = linkedFacs.reduce((s, f) => s + (f.budget.nep_total || 0), 0);
+    const linkedGab = linkedFacs.reduce((s, f) => s + (f.budget.gab_total || 0), 0);
 
     // Coverage by status/reason
     const coverageMap = new Map<
@@ -67,33 +69,12 @@ export default function StatsView({
       coverageMap.set(key, cur);
     };
     for (const f of facs) {
-      if (f.download.downloaded) {
-        addCov("downloaded", "Downloaded (local files)", "downloaded", "ok", f.budget.nep_total, f.budget.gab_total);
+      if (!isPending(f)) {
+        addCov("linked", "Supporting link attached", "linked", "ok", f.budget.nep_total, f.budget.gab_total);
       } else {
-        const r = f.download.reason || "other";
-        const kind = f.resource.resource_kind || "unknown";
-        const key = r === "auth_required" ? `auth_required:${kind}` : r;
-        const label =
-          key === "view_only_no_download"
-            ? "Pending: View-Only (Download Disabled)"
-            : key === "auth_required:spreadsheet"
-            ? "Pending: Auth Required (Google Sheets)"
-            : key === "auth_required:folder"
-            ? "Pending: Auth Required (Drive Folder)"
-            : key === "empty_public_folder"
-            ? "Pending: Empty Public Folder"
-            : key === "no_url"
-            ? "Pending: No URL Provided"
-            : key === "not_found"
-            ? "Pending: Link Not Found (404)"
-            : `Pending: ${r}`;
-        const cls =
-          key === "view_only_no_download"
-            ? "accent"
-            : r === "auth_required"
-            ? "warn"
-            : "bad";
-        addCov(key, label, r, cls, f.budget.nep_total, f.budget.gab_total);
+        const key = reasonKey(f);
+        const { label, cls } = reasonLabel(key);
+        addCov(key, "Pending · " + label, key, cls, f.budget.nep_total, f.budget.gab_total);
       }
     }
     const coverageRows = Array.from(coverageMap.values()).sort((a, b) => b.count - a.count);
@@ -170,7 +151,7 @@ export default function StatsView({
       {
         region: string;
         total: number;
-        downloaded: number;
+        linked: number;
         needsReview: number;
         validated: number;
         nep: number;
@@ -182,14 +163,14 @@ export default function StatsView({
       const cur = regionMap.get(reg) || {
         region: reg,
         total: 0,
-        downloaded: 0,
+        linked: 0,
         needsReview: 0,
         validated: 0,
         nep: 0,
         gab: 0,
       };
       cur.total += 1;
-      if (f.download.downloaded) cur.downloaded += 1;
+      if (!isPending(f)) cur.linked += 1;
       if (f.download.needs_review) cur.needsReview += 1;
       if (validations[f.facility_code]?.status) cur.validated += 1;
       cur.nep += f.budget.nep_total || 0;
@@ -201,13 +182,13 @@ export default function StatsView({
     // By Category
     const catMap = new Map<
       string,
-      { category: string; total: number; downloaded: number; nep: number; gab: number }
+      { category: string; total: number; linked: number; nep: number; gab: number }
     >();
     for (const f of facs) {
       const cat = f.category || "(Unspecified)";
-      const cur = catMap.get(cat) || { category: cat, total: 0, downloaded: 0, nep: 0, gab: 0 };
+      const cur = catMap.get(cat) || { category: cat, total: 0, linked: 0, nep: 0, gab: 0 };
       cur.total += 1;
-      if (f.download.downloaded) cur.downloaded += 1;
+      if (!isPending(f)) cur.linked += 1;
       cur.nep += f.budget.nep_total || 0;
       cur.gab += f.budget.gab_total || 0;
       catMap.set(cat, cur);
@@ -217,7 +198,7 @@ export default function StatsView({
     // By Funding Source (exact combinations + All X funded)
     const allocRows = ALLOC_OPTIONS.filter((o) => o.key !== "all").map((opt) => {
       const matched = facs.filter((f) => matchesAllocFilter(f, opt.key));
-      const dl = matched.filter((f) => f.download.downloaded).length;
+      const linked = matched.filter((f) => !isPending(f)).length;
       const nep = matched.reduce((s, f) => s + (f.budget.nep_total || 0), 0);
       const gab = matched.reduce((s, f) => s + (f.budget.gab_total || 0), 0);
       const sen = matched.reduce((s, f) => s + (f.budget.senate_total || 0), 0);
@@ -225,17 +206,19 @@ export default function StatsView({
         key: opt.key,
         label: opt.label,
         total: matched.length,
-        downloaded: dl,
-        pending: matched.length - dl,
+        linked,
+        pending: matched.length - linked,
         nep,
         gab,
         sen,
+        second: matched.reduce((sum, f) => sum + (f.budget.senate_2r_total ?? 0), 0),
         isSummary: opt.key.startsWith("all_"),
       };
     });
 
     return {
       totalFacs,
+      linkedCount: linkedFacs.length,
       downloadedCount: downloadedFacs.length,
       pendingCount: pendingFacs.length,
       totalResources: resList.length,
@@ -244,8 +227,8 @@ export default function StatsView({
       totalBytes,
       totalNep,
       totalGab,
-      dlNep,
-      dlGab,
+      linkedNep,
+      linkedGab,
       coverageRows,
       matchRows,
       resKindRows,
@@ -264,12 +247,12 @@ export default function StatsView({
       {/* Top KPI strip */}
       <div className="stats-kpis">
         <div className="stat-card">
-          <div className="stat-label">Facility Coverage</div>
+          <div className="stat-label">With accessible supporting docs</div>
           <div className="stat-value ok">
-            {stats.downloadedCount} / {stats.totalFacs}
+            {stats.linkedCount} / {stats.totalFacs}
           </div>
           <div className="stat-sub">
-            {pct(stats.downloadedCount, stats.totalFacs)} downloaded · {stats.pendingCount} pending
+            {pct(stats.linkedCount, stats.totalFacs)} linked · {stats.pendingCount} pending
           </div>
         </div>
         <div className="stat-card">
@@ -287,10 +270,10 @@ export default function StatsView({
           <div className="stat-sub">{fmtBytes(stats.totalBytes)} across all downloaded folders</div>
         </div>
         <div className="stat-card">
-          <div className="stat-label">Budget Covered (GAB)</div>
-          <div className="stat-value">{fmtPhp(stats.dlGab)}</div>
+          <div className="stat-label">GAB with supporting links</div>
+          <div className="stat-value">{fmtPhp(stats.linkedGab)}</div>
           <div className="stat-sub">
-            {pct(stats.dlGab, stats.totalGab)} of {fmtPhp(stats.totalGab)} total GAB (NEP:{" "}
+            {pct(stats.linkedGab, stats.totalGab)} of {fmtPhp(stats.totalGab)} total GAB (NEP:{" "}
             {fmtPhp(stats.totalNep)})
           </div>
         </div>
@@ -309,7 +292,7 @@ export default function StatsView({
       {/* Row 1: Coverage breakdown + Document types */}
       <div className="stats-grid-2">
         <section className="card">
-          <h2>Coverage by Download Status / Pending Reason</h2>
+          <h2>Supporting links and pending reasons</h2>
           <div className="bar-list">
             {stats.coverageRows.map((row) => (
               <div
@@ -366,17 +349,20 @@ export default function StatsView({
       {/* Row 1.5: Coverage by Allocation Source */}
       <section className="card">
         <h2>Coverage by Budget Allocation Source</h2>
+        <p>Senate columns show signed changes from House GAB. The 2R total includes annex-only insertions.
+          The 2R column sums all amendments for each facility. Senate Insertions shows only the added lines.</p>
         <table className="mini">
           <thead>
             <tr>
               <th>Allocation Source</th>
               <th>Total</th>
-              <th>Downloaded</th>
+              <th>Linked</th>
               <th>Pending</th>
               <th>Coverage</th>
               <th>NEP</th>
               <th>HGAB</th>
-              <th>Senate</th>
+              <th>SCR amendment</th>
+              <th>2R amendment</th>
             </tr>
           </thead>
           <tbody>
@@ -390,12 +376,13 @@ export default function StatsView({
               >
                 <td>{row.label}</td>
                 <td>{row.total}</td>
-                <td>{row.downloaded}</td>
+                <td>{row.linked}</td>
                 <td>{row.pending}</td>
-                <td>{pct(row.downloaded, row.total)}</td>
+                <td>{pct(row.linked, row.total)}</td>
                 <td>{fmtPhp(row.nep)}</td>
                 <td>{fmtPhp(row.gab)}</td>
                 <td>{fmtPhp(row.sen)}</td>
+                <td>{fmtPhp(row.second)}</td>
               </tr>
             ))}
           </tbody>
@@ -457,7 +444,7 @@ export default function StatsView({
           <div className="bar-list">
             {(
               [
-                ["verified", "Verified", "ok"],
+                ["verified", "Scientific Expert Reviewed", "ok"],
                 ["incomplete", "Incomplete Docs", "warn"],
                 ["needs_followup", "Needs Follow-up", "purple"],
                 ["mismatch", "Link Mismatch", "bad"],
@@ -500,7 +487,7 @@ export default function StatsView({
                 <tr>
                   <th>Region</th>
                   <th>Total</th>
-                  <th>Downloaded</th>
+                  <th>Linked</th>
                   <th>Coverage</th>
                   <th>Validated</th>
                   <th>GAB</th>
@@ -518,8 +505,8 @@ export default function StatsView({
                       <strong>{r.region}</strong>
                     </td>
                     <td>{r.total}</td>
-                    <td>{r.downloaded}</td>
-                    <td>{pct(r.downloaded, r.total)}</td>
+                    <td>{r.linked}</td>
+                    <td>{pct(r.linked, r.total)}</td>
                     <td>{r.validated}</td>
                     <td>{fmtPhp(r.gab)}</td>
                   </tr>
@@ -537,7 +524,7 @@ export default function StatsView({
                 <tr>
                   <th>Category</th>
                   <th>Total</th>
-                  <th>Downloaded</th>
+                  <th>Linked</th>
                   <th>Coverage</th>
                   <th>NEP</th>
                   <th>GAB</th>
@@ -548,8 +535,8 @@ export default function StatsView({
                   <tr key={c.category}>
                     <td>{c.category}</td>
                     <td>{c.total}</td>
-                    <td>{c.downloaded}</td>
-                    <td>{pct(c.downloaded, c.total)}</td>
+                    <td>{c.linked}</td>
+                    <td>{pct(c.linked, c.total)}</td>
                     <td>{fmtPhp(c.nep)}</td>
                     <td>{fmtPhp(c.gab)}</td>
                   </tr>

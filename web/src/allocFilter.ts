@@ -12,7 +12,9 @@ export type AllocFilterKey =
   | "all_nep"
   | "all_hgab"
   | "all_senate"
-  | "all_senate_2r";
+  | "all_senate_2r"
+  | "senate_2r_insertions"
+  | "senate_2r_existing";
 
 export const ALLOC_OPTIONS: Array<{ key: AllocFilterKey; label: string }> = [
   { key: "all", label: "All allocation sources" },
@@ -25,8 +27,10 @@ export const ALLOC_OPTIONS: Array<{ key: AllocFilterKey; label: string }> = [
   { key: "nep_hgab_senate", label: "NEP + HGAB + SENATE" },
   { key: "all_nep", label: "All NEP funded" },
   { key: "all_hgab", label: "All HGAB funded" },
-  { key: "all_senate", label: "All SENATE funded (SCR / workbook)" },
-  { key: "all_senate_2r", label: "All Senate 2R funded (Annex A-3)" },
+  { key: "all_senate", label: "All SCR amendments" },
+  { key: "all_senate_2r", label: "All Senate 2R amendments (Annex A-3)" },
+  { key: "senate_2r_insertions", label: "Senate 2R insertions only" },
+  { key: "senate_2r_existing", label: "2R additions on existing facilities" },
 ];
 
 function hasSenate2r(f: FacilityRecord): boolean {
@@ -40,7 +44,7 @@ export function matchesAllocFilter(f: FacilityRecord, key: string): boolean {
   if (!key || key === "all") return true;
   const nep = (f.budget.nep_total || 0) > 0;
   const gab = (f.budget.gab_total || 0) > 0;
-  const sen = (f.budget.senate_total || 0) > 0;
+  const sen = (f.budget.senate_total || 0) !== 0;
 
   switch (key) {
     case "nep_only":
@@ -63,6 +67,10 @@ export function matchesAllocFilter(f: FacilityRecord, key: string): boolean {
       return gab;
     case "all_senate":
       return sen;
+    case "senate_2r_insertions":
+      return !!f.addition && !f.addition.facility_code;
+    case "senate_2r_existing":
+      return !!f.addition?.facility_code;
     case "all_senate_2r":
       return hasSenate2r(f);
     default:
@@ -71,35 +79,7 @@ export function matchesAllocFilter(f: FacilityRecord, key: string): boolean {
 }
 
 export function countAllocOptions(facilities: FacilityRecord[]): Record<AllocFilterKey, number> {
-  const counts: Record<AllocFilterKey, number> = {
-    all: facilities.length,
-    nep_only: 0,
-    hgab_only: 0,
-    senate_only: 0,
-    nep_hgab: 0,
-    nep_senate: 0,
-    hgab_senate: 0,
-    nep_hgab_senate: 0,
-    all_nep: 0,
-    all_hgab: 0,
-    all_senate: 0,
-    all_senate_2r: 0,
-  };
-  for (const f of facilities) {
-    const nep = (f.budget.nep_total || 0) > 0;
-    const gab = (f.budget.gab_total || 0) > 0;
-    const sen = (f.budget.senate_total || 0) > 0;
-    if (nep) counts.all_nep += 1;
-    if (gab) counts.all_hgab += 1;
-    if (sen) counts.all_senate += 1;
-    if (hasSenate2r(f)) counts.all_senate_2r += 1;
-    if (nep && gab && sen) counts.nep_hgab_senate += 1;
-    else if (nep && gab && !sen) counts.nep_hgab += 1;
-    else if (nep && !gab && sen) counts.nep_senate += 1;
-    else if (!nep && gab && sen) counts.hgab_senate += 1;
-    else if (nep && !gab && !sen) counts.nep_only += 1;
-    else if (!nep && gab && !sen) counts.hgab_only += 1;
-    else if (!nep && !gab && sen) counts.senate_only += 1;
-  }
-  return counts;
+  return Object.fromEntries(ALLOC_OPTIONS.map(({ key }) =>
+    [key, facilities.filter(f => matchesAllocFilter(f, key)).length]
+  )) as Record<AllocFilterKey, number>;
 }

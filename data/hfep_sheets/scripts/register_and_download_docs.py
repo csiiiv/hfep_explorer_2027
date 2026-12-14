@@ -24,9 +24,13 @@ import json
 import re
 import subprocess
 import sys
+import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pending_reasons import classify_facility, extract_docs_id, is_pending, sanitize_docs_url  # noqa: E402
 
 BASE = Path(__file__).resolve().parents[3]
 SHEETS = BASE / "data" / "hfep_sheets"
@@ -46,7 +50,10 @@ def inventory_folder_ids() -> dict[str, dict]:
     out = {}
     with open(CSV_DIR / "link_inventory.csv", newline="") as f:
         for r in csv.DictReader(f):
-            m = re.search(r"/folders/([a-zA-Z0-9_-]{20,})|/d/([a-zA-Z0-9_-]{20,})", r.get("canonical_url") or "")
+            m = re.search(
+                r"/folders/([a-zA-Z0-9_-]{20,})|/d/([a-zA-Z0-9_-]{20,})|[?&]id=([a-zA-Z0-9_-]{20,})",
+                r.get("canonical_url") or "",
+            )
             rid = next((g for g in m.groups() if g), None) if m else None
             if rid:
                 out[rid] = r
@@ -60,45 +67,62 @@ def next_res_code() -> int:
 
 
 def collect_targets(pending_only: bool) -> list[dict]:
-    """Unique docs folders with facility list + probe info."""
+    """Unique docs targets (folders OR files) from the pending-reason queue.
+
+    Selection: facilities whose canonical pending_reason is
+    docs_queue_available (probe public_view/auth_ok with items) — i.e. links
+    we know are pullable but haven't downloaded yet.
+    """
     cat = json.loads(CATALOG.read_text())
     probes = {r["folder_id"]: r for r in csv.DictReader((SHARED / "docs_folder_probes.csv").open())}
-    by_folder: dict[str, dict] = {}
+    by_target: dict[tuple[str, str], dict] = {}
 
     for f in cat["facilities"]:
-        is_pend = (not f["download"].get("downloaded")) or f["download"].get("remote_updated") or f["download"].get("reason") == "remote_updated"
-        if pending_only and not is_pend:
+        if pending_only and not is_pending(f):
             continue
+        if f.get("pending_reason") != "docs_queue_available":
+            # fall back to live classification for robustness
+            if classify_facility(f) != "docs_queue_available":
+                continue
         ss = f.get("sheet_support") or {}
-        fid = ss.get("docs_folder_id")
-        url = ss.get("docs_url")
-        if not fid or not url:
+        url = sanitize_docs_url(ss.get("docs_url"))
+        doc_id, shape = extract_docs_id(url)
+        if not doc_id or shape not in ("folder", "file"):
             continue
-        probe = probes.get(fid) or (ss.get("docs_probe") or {})
+        probe = probes.get(doc_id) or (ss.get("docs_probe") or {})
         status = probe.get("status") or probe.get("probe") or ""
         n_items = probe.get("n_items")
         if n_items is None and isinstance(ss.get("docs_probe"), dict):
             n_items = ss["docs_probe"].get("n_items")
         try:
-            n_items = int(n_items) if n_items is not None else 0
+            n_items = int(n_items) if n_items is not None else None
         except (TypeError, ValueError):
-            n_items = 0
-        if fid not in by_folder:
-            by_folder[fid] = {
-                "folder_id": fid,
+            n_items = None
+        # auth_ok probes carry metadata only (no child count) — count unknown,
+        # not zero. The public_view embed probe is the one that counts items.
+        if status == "auth_ok" and n_items is None:
+            n_items = None
+        key = (shape, doc_id)
+        if key not in by_target:
+            by_target[key] = {
+                "target_kind": shape,
+                "folder_id": doc_id,  # legacy column name
                 "url": url,
                 "probe_status": status,
                 "n_items": n_items,
                 "folder_name": probe.get("folder_name") or "",
                 "facilities": [],
             }
-        by_folder[fid]["facilities"].append({
+        by_target[key]["facilities"].append({
             "facility_code": f["facility_code"],
             "facility": f["facility"],
             "region": f["region"],
             "province": f["province"],
         })
-    return sorted(by_folder.values(), key=lambda x: (-x["n_items"], x["folder_id"]))
+    return sorted(
+        by_target.values(),
+        key=lambda x: (-(x["n_items"] if x["n_items"] is not None else -1), x["folder_id"]),
+    )
 
 
 def append_inventory(new_rows: list[dict]) -> None:
@@ -112,7 +136,7 @@ def append_inventory(new_rows: list[dict]) -> None:
         row.update({k: r.get(k, "") for k in fields if k in r})
         # ensure required display fields
         row["resource_code"] = r["resource_code"]
-        row["resource_kind"] = "folder"
+        row["resource_kind"] = r.get("target_kind") or "folder"
         row["resource_id"] = r["folder_id"]
         row["canonical_url"] = r["url"]
         row["access_status"] = "public"
@@ -122,7 +146,7 @@ def append_inventory(new_rows: list[dict]) -> None:
         row["facilities_sample"] = "; ".join(x["facility"][:40] for x in r["facilities"][:3])
         row["download_strategy"] = "rclone_folder"
         row["suggested_dir"] = r["resource_code"]
-        row["access_detail"] = f"docs_folder_from_sheet;n_items={r['n_items']}"
+        row["access_detail"] = f"docs_target_from_sheet;kind={r.get('target_kind')};n_items={r['n_items'] if r['n_items'] is not None else 'unknown'}"
         existing.append(row)
     with path.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
@@ -143,6 +167,7 @@ def write_docs_map(rows: list[dict]) -> Path:
                 "docs_resource_code": r["resource_code"],
                 "docs_folder_id": r["folder_id"],
                 "docs_url": r["url"],
+                "target_kind": r.get("target_kind") or "folder",
                 "probe_status": r["probe_status"],
                 "n_items": r["n_items"],
                 "already_in_inventory": r.get("already_in_inventory", False),
@@ -154,12 +179,30 @@ def write_docs_map(rows: list[dict]) -> Path:
     return path
 
 
-def rclone_sync(folder_id: str, dest: Path) -> tuple[str, int]:
+def rclone_sync(folder_id: str, dest: Path, target_kind: str = "folder") -> tuple[str, int]:
     dest.mkdir(parents=True, exist_ok=True)
+    if target_kind == "file":
+        # single file: rclone copy the specific file id
+        src = f"{REMOTE}:{{{folder_id}}}"
+        p = subprocess.run(
+            ["rclone", "copyto", src, str(dest / "file"), "-v", "--stats", "0"],
+            capture_output=True, text=True,
+        )
+        if p.returncode != 0:
+            return f"error: {(p.stderr or p.stdout)[-300:]}", 0
+        # copyto writes a single extension-less file; keep original name via lsjson
+        pj = subprocess.run(
+            ["rclone", "lsjson", src], capture_output=True, text=True
+        )
+        try:
+            name = json.loads(pj.stdout)["Name"]
+            final = dest / name
+            (dest / "file").rename(final)
+        except Exception:
+            final = dest / "file"
+        files = [x for x in dest.rglob("*") if x.is_file()]
+        return "downloaded", len(files)
     src = f"{REMOTE}:{{{folder_id}}}"
-    cmd = ["rclone", "sync", src, str(dest), "--drive-root-folder-id", folder_id, "-v", "--stats", "0"]
-    # Prefer copyurl-style: rclone backend for shared folder by id
-    # Using: rclone sync hfep: dest --drive-root-folder-id FOLDER_ID
     cmd = ["rclone", "sync", f"{REMOTE}:", str(dest), "--drive-root-folder-id", folder_id, "--fast-list"]
     p = subprocess.run(cmd, capture_output=True, text=True)
     if p.returncode != 0:
@@ -194,14 +237,25 @@ def main() -> None:
 
     known = inventory_folder_ids()
     targets = collect_targets(pending_only=pending_only)
-    public = [t for t in targets if t["probe_status"] == "public_view" and t["n_items"] >= args.min_items]
-    print(f"targets (pending_only={pending_only}): {len(targets)} folders", file=sys.stderr)
-    print(f"public non-empty (>= {args.min_items}): {len(public)}", file=sys.stderr)
+    # taxonomy queue: probed public_view OR auth_ok (token-visible).
+    # n_items: public_view embed counts items (0 = empty, exclude);
+    # auth_ok metadata has no child count (None = unknown, include).
+    def _pullable(t: dict) -> bool:
+        if t["probe_status"] not in ("public_view", "auth_ok"):
+            return False
+        n = t["n_items"]
+        if t["probe_status"] == "public_view" and n is not None and n < args.min_items:
+            return False
+        return True
+
+    pullable = [t for t in targets if _pullable(t)]
+    print(f"targets (pending_only={pending_only}): {len(targets)} docs targets", file=sys.stderr)
+    print(f"pullable (public_view/auth_ok): {len(pullable)}", file=sys.stderr)
 
     next_n = next_res_code()
     to_register = []
     already = []
-    for t in public:
+    for t in pullable:
         if t["folder_id"] in known:
             t["resource_code"] = known[t["folder_id"]]["resource_code"]
             t["already_in_inventory"] = True
@@ -235,10 +289,10 @@ def main() -> None:
         print("registered only (pass --download to sync folders)", file=sys.stderr)
         return
 
-    # download NEW + already-known public folders that aren't downloaded yet
+    # download NEW + already-known pullable targets that aren't downloaded yet
     man = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {"resources": []}
     man_by_code = {r["resource_code"]: r for r in man.get("resources", [])}
-    download_list = [t for t in (already + to_register) if t["n_items"] >= args.min_items]
+    download_list = [t for t in (already + to_register) if _pullable(t)]
     if args.limit is not None:
         # when limiting, prefer new ones already sliced
         download_list = to_register if to_register else download_list[: args.limit]
@@ -252,11 +306,11 @@ def main() -> None:
             print(f"[{i}/{len(download_list)}] {code} already downloaded ({existing['file_count']} files)", file=sys.stderr)
             results.append(existing)
             continue
-        print(f"[{i}/{len(download_list)}] {code} syncing {t['folder_id'][:18]}…", file=sys.stderr)
-        status, nfiles = rclone_sync(t["folder_id"], dest)
+        print(f"[{i}/{len(download_list)}] {code} syncing {t['target_kind']} {t['folder_id'][:18]}…", file=sys.stderr)
+        status, nfiles = rclone_sync(t["folder_id"], dest, t.get("target_kind") or "folder")
         entry = {
             "resource_code": code,
-            "resource_kind": "folder",
+            "resource_kind": t.get("target_kind") or "folder",
             "resource_id": t["folder_id"],
             "source_url": t["url"],
             "access_status": "public",

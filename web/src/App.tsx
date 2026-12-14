@@ -1,7 +1,10 @@
+import { attachSenate2r, additionLabel } from "./senate2r";
+import { supportingLink, isPending, reasonKey, reasonLabel } from "./pendingReasons";
 import { FormEvent, useCallback, useEffect, useMemo, useState } from "react";
 import { ALLOC_OPTIONS, countAllocOptions, matchesAllocFilter } from "./allocFilter";
 import AboutView from "./AboutView";
 import PendingView from "./PendingView";
+import SenateInsertionsView from "./SenateInsertionsView";
 import SheetsExplorerView from "./SheetsExplorerView";
 import StatsView from "./StatsView";
 import type {
@@ -11,6 +14,7 @@ import type {
   FacilityRecord,
   MatchedFile,
   ResourcesCatalog,
+  SenateInsertionsDoc,
   ValidationRecord,
   ValidationStatus,
 } from "./types";
@@ -58,9 +62,9 @@ function validationBadge(v?: ValidationRecord): { label: string; cls: string } |
   if (!v?.status) return null;
   switch (v.status) {
     case "verified":
-      return { label: "Verified", cls: "ok" };
+      return { label: "Scientific Expert Reviewed", cls: "ok" };
     case "incomplete":
-      return { label: "Incomplete", cls: "warn" };
+      return { label: "Incomplete Docs", cls: "warn" };
     case "needs_followup":
       return { label: "Follow-up", cls: "purple" };
     case "mismatch":
@@ -86,12 +90,13 @@ const CHECKLIST_ITEMS: Array<{ key: keyof ValidationRecord["checklist"]; label: 
   { key: "manpower", label: "Manpower Availability" },
 ];
 
-type TabKey = "explorer" | "pending" | "sheets" | "stats" | "about";
+type TabKey = "explorer" | "pending" | "sheets" | "senate-insertions" | "stats" | "about";
 
 function tabFromPath(pathname: string): TabKey {
   const clean = pathname.replace(/\/+$/, "").toLowerCase();
   if (clean === "/pending") return "pending";
   if (clean === "/sheets" || clean === "/sheets-explorer") return "sheets";
+  if (clean === "/senate-insertions" || clean === "/insertions") return "senate-insertions";
   if (clean === "/statistics" || clean === "/stats") return "stats";
   if (clean === "/about") return "about";
   return "explorer";
@@ -100,6 +105,7 @@ function tabFromPath(pathname: string): TabKey {
 function pathForTab(tab: TabKey): string {
   if (tab === "pending") return "/pending";
   if (tab === "sheets") return "/sheets";
+  if (tab === "senate-insertions") return "/senate-insertions";
   if (tab === "stats") return "/statistics";
   if (tab === "about") return "/about";
   return "/";
@@ -111,7 +117,7 @@ function readExplorerParams() {
     search: sp.get("q") || "",
     region: sp.get("region") || "all",
     budget: sp.get("budget") || "all",
-    download: sp.get("download") || "downloaded",
+    download: sp.get("download") || (sp.get("alloc")?.includes("senate_2r") || sp.get("facility")?.startsWith("senate_2r_a3:") ? "all" : "downloaded"),
     validation: sp.get("validation") || "all",
     alloc: sp.get("alloc") || "all",
     facility: sp.get("facility") || null,
@@ -119,6 +125,7 @@ function readExplorerParams() {
 }
 
 export default function App() {
+  const [insertions, setInsertions] = useState<SenateInsertionsDoc | null>(null);
   const [catalog, setCatalog] = useState<FacilitiesCatalog | null>(null);
   const [resources, setResources] = useState<ResourcesCatalog | null>(null);
   const [validations, setValidations] = useState<Record<string, ValidationRecord>>({});
@@ -174,7 +181,7 @@ export default function App() {
       if (q) sp.set("q", q);
       if (reg !== "all") sp.set("region", reg);
       if (bud !== "all") sp.set("budget", bud);
-      if (dl !== "downloaded") sp.set("download", dl);
+      if (dl !== "downloaded" || allocFilter.includes("senate_2r")) sp.set("download", dl);
       if (val !== "all") sp.set("validation", val);
       if (allocFilter !== "all") sp.set("alloc", allocFilter);
       if (fac) sp.set("facility", fac);
@@ -240,53 +247,29 @@ export default function App() {
       fetch("/api/movements")
         .then((r) => (r.ok ? r.json() : null))
         .catch(() => null),
+      fetch("/api/senate-insertions").then(r => r.ok ? r.json() : null).catch(() => null),
     ])
-      .then(([facData, resData, valData, authData, movData]) => {
-        // Attach Senate 2R (Annex A-3) net-change amounts onto facility budgets
-        // so Pending / Explorer alloc filters can use the 2R stage.
-        if (movData?.facility_movements && facData?.facilities) {
-          type MovRow = {
-            facility_code?: string | null;
-            status?: string;
-            r2_php?: number | Record<string, number> | null;
-          };
-          const byFac = new Map<string, { total: number; status: string }>();
-          for (const row of movData.facility_movements as MovRow[]) {
-            const code = row.facility_code;
-            if (!code) continue;
-            const raw = row.r2_php;
-            const total =
-              typeof raw === "number"
-                ? raw
-                : raw && typeof raw === "object"
-                  ? Object.values(raw).reduce((s, v) => s + (Number(v) || 0), 0)
-                  : 0;
-            const prev = byFac.get(code);
-            if (!prev || Math.abs(total) >= Math.abs(prev.total)) {
-              byFac.set(code, { total, status: row.status || "" });
-            }
+      .then(([facData, resData, valData, authData, movData, additions]) => {
+        attachSenate2r(facData, movData?.facility_movements ?? [], additions);
+        setInsertions(additions);
+        // Annex A-2 signs the Rodriguez infrastructure amendment as a deduction.
+        // Keep the source workbook intact and correct only the known discrepant row.
+        const hospital = facData.facilities.find((f: FacilityRecord) =>
+          f.facility === "Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium" &&
+          f.budget.senate_total === 100_000_000
+        );
+        if (hospital && hospital.budget_line_items.length === 1) {
+          const amendment = hospital.budget_line_items[0].senate;
+          if (amendment.infra === amendment.total && amendment.total === 100_000_000) {
+            hospital.budget.senate_total = amendment.infra = amendment.total = -100_000_000;
           }
-          facData.facilities = facData.facilities.map((f: FacilityRecord) => {
-            const mv = byFac.get(f.facility_code);
-            if (!mv) return f;
-            return {
-              ...f,
-              budget: {
-                ...f.budget,
-                senate_2r_total: mv.total,
-                senate_2r_status: mv.status || null,
-              },
-            };
-          });
         }
+        // The standalone tabs use the same signed amounts and document status as React.
+        Object.assign(window, { hfepData: { catalog: facData, movements: movData, isPending, reasonKey, reasonLabel } });
         setCatalog(facData);
         setResources(resData);
         setValidations(valData || {});
         setUser(authData?.user ?? null);
-        if (!initialParams.facility) {
-          const firstDl = facData.facilities.find((f: FacilityRecord) => f.download.downloaded);
-          setSelectedCode((firstDl || facData.facilities[0])?.facility_code ?? null);
-        }
       })
       .catch((e) => setError(String(e)));
   }, []);
@@ -326,35 +309,12 @@ export default function App() {
         return false;
       }
       if (!matchesAllocFilter(f, allocFilter)) return false;
-      if (
-        downloadFilter === "downloaded" &&
-        (!f.download.downloaded || f.download.remote_updated)
-      ) {
-        return false;
-      }
+      if (downloadFilter === "linked" && isPending(f)) return false;
+      if (downloadFilter === "downloaded" && !f.download.downloaded) return false;
       if (downloadFilter === "needs_review" && !f.download.needs_review) return false;
-      if (
-        downloadFilter === "pending" &&
-        f.download.downloaded &&
-        !f.download.remote_updated &&
-        f.download.reason !== "remote_updated"
-      ) {
-        return false;
-      }
-      if (
-        [
-          "remote_updated",
-          "view_only_no_download",
-          "auth_required",
-          "empty_public_folder",
-          "no_url",
-          "not_found",
-        ].includes(downloadFilter) &&
-        f.download.reason !== downloadFilter &&
-        !(downloadFilter === "remote_updated" && f.download.remote_updated)
-      ) {
-        return false;
-      }
+      if (downloadFilter === "pending" && !isPending(f)) return false;
+      if (!["all", "pending", "linked", "downloaded", "needs_review"].includes(downloadFilter) &&
+          (!isPending(f) || (reasonKey(f) !== downloadFilter && f.download.reason !== downloadFilter))) return false;
 
       const v = validations[f.facility_code];
       if (validationFilter === "unreviewed" && v?.status) return false;
@@ -369,6 +329,7 @@ export default function App() {
         const hay = [
           f.facility_code,
           f.facility,
+          f.addition?.annex_name,
           f.region,
           f.province,
           f.category,
@@ -392,6 +353,12 @@ export default function App() {
     allocFilter,
   ]);
 
+  useEffect(() => {
+    if (catalog && activeTab === "explorer" && !filtered.some(f => f.facility_code === selectedCode)) {
+      setSelectedCode(filtered[0]?.facility_code ?? null);
+    }
+  }, [activeTab, selectedCode, filtered, catalog]);
+
   const allocCounts = useMemo(
     () => countAllocOptions(catalog?.facilities || []),
     [catalog]
@@ -402,6 +369,7 @@ export default function App() {
     return catalog.facilities.find((f) => f.facility_code === selectedCode) ?? null;
   }, [catalog, selectedCode]);
 
+  const docsLink = selected && supportingLink(selected);
   const activeResource = selected ? resourceByCode.get(selected.resource.resource_code) : undefined;
 
   useEffect(() => {
@@ -566,7 +534,7 @@ export default function App() {
         <div className="brand">
           <h1>HFEP 2027 — Facilities Explorer &amp; Validator</h1>
           <div className="subtitle">
-            SQLite-backed local reviewer · NEP vs HREP-GAB + downloaded PDFs
+            NEP · House GAB · Senate CR and second reading · Supporting documents
           </div>
         </div>
         <div className="topbar-right">
@@ -590,6 +558,12 @@ export default function App() {
               Sheets
             </button>
             <button
+              className={`nav-tab ${activeTab === "senate-insertions" ? "active" : ""}`}
+              onClick={() => setActiveTab("senate-insertions")}
+            >
+              Senate Insertions
+            </button>
+            <button
               className={`nav-tab ${activeTab === "stats" ? "active" : ""}`}
               onClick={() => setActiveTab("stats")}
             >
@@ -604,10 +578,14 @@ export default function App() {
           </div>
           <div className="kpis">
             <div className="kpi">
-              <span className="label">Facilities</span>
+              <span className="label">Review records</span>
               <span className="val">{catalog.counts.total_facilities}</span>
             </div>
-            <div className="kpi ok">
+            <div className="kpi ok" title="Drive, Docs or registry spreadsheet link attached. Access permissions are unverified.">
+              <span className="label">With accessible supporting docs</span>
+              <span className="val">{catalog.counts.linked_facilities}</span>
+            </div>
+            <div className="kpi">
               <span className="label">Downloaded</span>
               <span className="val">{catalog.counts.downloaded_facilities}</span>
             </div>
@@ -652,6 +630,7 @@ export default function App() {
         </div>
       </header>
 
+      {!insertions && <div role="alert">Senate insertion data unavailable. Review counts exclude annex-only records.</div>}
       {activeTab === "about" ? (
         <AboutView catalog={catalog} resources={resources} />
       ) : activeTab === "pending" ? (
@@ -661,6 +640,9 @@ export default function App() {
             setDownloadFilter("all");
             setRegionFilter("all");
             setValidationFilter("all");
+            setSearch("");
+            setBudgetStatusFilter("all");
+            setAllocFilter("all");
             setSelectedCode(fcode);
             setActiveTab("explorer");
           }}
@@ -672,6 +654,22 @@ export default function App() {
             setDownloadFilter("all");
             setRegionFilter("all");
             setValidationFilter("all");
+            setSearch("");
+            setBudgetStatusFilter("all");
+            setAllocFilter("all");
+            setSelectedCode(fcode);
+            setActiveTab("explorer");
+          }}
+        />
+      ) : activeTab === "senate-insertions" ? (
+        <SenateInsertionsView doc={insertions} catalog={catalog}
+          onSelectFacility={(fcode) => {
+            setDownloadFilter("all");
+            setRegionFilter("all");
+            setValidationFilter("all");
+            setSearch("");
+            setBudgetStatusFilter("all");
+            setAllocFilter("all");
             setSelectedCode(fcode);
             setActiveTab("explorer");
           }}
@@ -682,10 +680,13 @@ export default function App() {
           resources={resources}
           validations={validations}
           onJumpToFilter={({ region, download, validation, alloc }) => {
-            if (region !== undefined) setRegionFilter(region);
-            if (download !== undefined) setDownloadFilter(download);
-            if (validation !== undefined) setValidationFilter(validation);
-            if (alloc !== undefined) setAllocFilter(alloc);
+            setSearch("");
+            setBudgetStatusFilter("all");
+            setSelectedCode(null);
+            setRegionFilter(region ?? "all");
+            setDownloadFilter(download ?? "all");
+            setValidationFilter(validation ?? "all");
+            setAllocFilter(alloc ?? "all");
             setActiveTab("explorer");
           }}
         />
@@ -699,16 +700,14 @@ export default function App() {
           onChange={(e) => setSearch(e.target.value)}
         />
         <select value={downloadFilter} onChange={(e) => setDownloadFilter(e.target.value)}>
-          <option value="all">All facilities ({catalog.counts.total_facilities})</option>
+          <option value="all">All records ({catalog.counts.total_facilities})</option>
+          <option value="linked">With accessible supporting docs ({catalog.counts.linked_facilities})</option>
           <option value="downloaded">Downloaded ({catalog.counts.downloaded_facilities})</option>
           <option value="needs_review">Needs match review ({catalog.counts.needs_review})</option>
           <option value="pending">Pending ({catalog.counts.pending_facilities})</option>
-          <option value="remote_updated">Pending: remote updated (sync needed)</option>
-          <option value="view_only_no_download">Pending: view-only (no download)</option>
-          <option value="auth_required">Pending: auth_required</option>
-          <option value="empty_public_folder">Pending: empty folder</option>
-          <option value="no_url">Pending: no_url</option>
-          <option value="not_found">Pending: not_found</option>
+          {Object.entries(catalog.counts.pending_reasons ?? {}).map(([key, count]) => (
+            <option key={key} value={key}>{reasonLabel(key).label} ({count})</option>
+          ))}
         </select>
         <select value={regionFilter} onChange={(e) => setRegionFilter(e.target.value)}>
           <option value="all">All regions</option>
@@ -730,12 +729,15 @@ export default function App() {
         <select value={validationFilter} onChange={(e) => setValidationFilter(e.target.value)}>
           <option value="all">All validations</option>
           <option value="unreviewed">Unreviewed</option>
-          <option value="verified">Verified</option>
-          <option value="incomplete">Incomplete</option>
+          <option value="verified">Scientific Expert Reviewed</option>
+          <option value="incomplete">Incomplete Docs</option>
           <option value="needs_followup">Follow-up</option>
           <option value="mismatch">Mismatch</option>
         </select>
-        <select value={allocFilter} onChange={(e) => setAllocFilter(e.target.value)}>
+        <select value={allocFilter} onChange={(e) => {
+          setAllocFilter(e.target.value);
+          if (e.target.value.includes("senate_2r") && downloadFilter === "downloaded") setDownloadFilter("all");
+        }}>
           {ALLOC_OPTIONS.map((opt) => (
             <option key={opt.key} value={opt.key}>
               {opt.label} ({allocCounts[opt.key]})
@@ -761,25 +763,27 @@ export default function App() {
                 >
                   <div className="fac-row-top">
                     <span className="code-tag">
-                      {f.facility_code} · {f.resource.resource_code}
+                      {f.facility_code}{f.resource.resource_code !== f.facility_code && " · " + f.resource.resource_code}
                     </span>
                     <div className="badges">
                       {vBadge && <span className={`badge ${vBadge.cls}`}>{vBadge.label}</span>}
                       {f.download.needs_review && <span className="badge warn">Review</span>}
-                      {f.download.downloaded ? (
-                        <span className="badge ok">{f.download.file_count} files</span>
+                      {f.download.downloaded && <span className="badge ok">{f.download.file_count} files</span>}
+                      {!isPending(f) ? (
+                        <span className="badge accent">Link attached</span>
                       ) : (
-                        <span className="badge neutral">{f.download.reason}</span>
+                        <span className="badge neutral">{reasonLabel(reasonKey(f)).label}</span>
                       )}
                     </div>
                   </div>
                   <div className="fac-name">{f.facility}</div>
+                  {f.addition && <span className="badge purple">{additionLabel(f.addition)} · {fmtPhp(f.addition.total_php)}</span>}
                   <div className="fac-meta">
                     <span>
                       {f.region} / {f.province}
                     </span>
                     <span>
-                      NEP {fmtPhp(f.budget.nep_total)} · GAB {fmtPhp(f.budget.gab_total)} · Sen{" "}
+                      NEP {fmtPhp(f.budget.nep_total)} · GAB {fmtPhp(f.budget.gab_total)} · SCR Δ{" "}
                       {fmtPhp(f.budget.senate_total)}
                     </span>
                   </div>
@@ -800,8 +804,9 @@ export default function App() {
                   <div>
                     <div className="badges">
                       <span className="code-tag">{selected.facility_code}</span>
-                      <span className="code-tag">· {selected.resource.resource_code}</span>
+                      {selected.resource.resource_code !== selected.facility_code && <span className="code-tag">· {selected.resource.resource_code}</span>}
                       <span className="badge neutral">{selected.resource.resource_kind}</span>
+                      {selected.addition && <span className="badge purple">{additionLabel(selected.addition)}</span>}
                       {selected.budget.statuses.map((st) => (
                         <span key={st} className={`badge ${budgetBadgeClass(st)}`}>
                           {st}
@@ -825,7 +830,7 @@ export default function App() {
                   </div>
 
                   <div className="detail-actions">
-                    {selected.sheet_support?.sheet_url && (
+                    {selected.sheet_support?.sheet_url && selected.sheet_support.sheet_url !== docsLink && (
                       <a
                         className="btn primary"
                         href={selected.sheet_support.sheet_url}
@@ -840,14 +845,19 @@ export default function App() {
                         Google Sheet ↗
                       </a>
                     )}
-                    {selected.resource.canonical_url && (
+                    {docsLink && (
+                      <a className="btn primary" href={docsLink} target="_blank" rel="noreferrer">
+                        Supporting docs ↗
+                      </a>
+                    )}
+                    {selected.resource.canonical_url && selected.resource.canonical_url !== docsLink && (
                       <a
                         className="btn"
                         href={selected.resource.canonical_url}
                         target="_blank"
                         rel="noreferrer"
                       >
-                        Drive Link ↗
+                        Primary source ↗
                       </a>
                     )}
                     {selected.download.zip_path && (
@@ -865,14 +875,22 @@ export default function App() {
 
               <section className="card">
                 <h2>Budget (PHP)</h2>
-                <table className="mini">
+                {selected.addition && <p>
+                  Annex A-3 · page {selected.addition.r2_page} · {selected.addition.annex_name}
+                  {selected.addition.fuzzy && <strong> · Fuzzy match, verify facility</strong>}
+                  <br />Added line {fmtPhp(selected.addition.total_php)} · Infrastructure {fmtPhp(selected.addition.infra_php)} · Equipment {fmtPhp(selected.addition.equipment_php)} · Vehicles {fmtPhp(selected.addition.motor_vehicle_php)}
+                </p>}
+                <p>Facility totals · Changes from House GAB · SCR {fmtPhp(selected.budget.senate_total)}
+                  {selected.budget.senate_2r_total != null && <> · 2R {fmtPhp(selected.budget.senate_2r_total)} ({selected.budget.senate_2r_status})</>}
+                </p>
+                {selected.budget_line_items.length > 0 && <table className="mini">
                   <thead>
                     <tr>
                       <th>Component</th>
                       <th>NEP</th>
                       <th>GAB</th>
                       <th>Δ</th>
-                      <th>Sen</th>
+                      <th>SCR Δ</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -916,7 +934,7 @@ export default function App() {
                       </>
                     )}
                   </tbody>
-                </table>
+                </table>}
               </section>
 
               <section className="card">
@@ -943,7 +961,7 @@ export default function App() {
 
                 {!selected.download.downloaded ? (
                   <div className="empty-state">
-                    Not downloaded locally (reason: <strong>{selected.download.reason}</strong>).
+                    {docsLink ? "Link attached. No local copy downloaded." : reasonLabel(reasonKey(selected)).label}
                   </div>
                 ) : displayedFiles.length === 0 ? (
                   <div className="empty-state">
@@ -1024,7 +1042,7 @@ export default function App() {
                 <div className="validator-row">
                   {(
                     [
-                      ["verified", "Verified", "active-ok"],
+                      ["verified", "Scientific Expert Reviewed", "active-ok"],
                       ["incomplete", "Incomplete Docs", "active-warn"],
                       ["needs_followup", "Needs Follow-up", "active-purple"],
                       ["mismatch", "Link Mismatch", "active-bad"],
@@ -1090,7 +1108,7 @@ export default function App() {
                     <div className="empty-state">
                       {selected.download.downloaded
                         ? "Select a document from the middle column to preview it here."
-                        : `No local files to preview (${selected.download.reason}).`}
+                        : "No local files to preview."}
                     </div>
                   ) : (
                     <>

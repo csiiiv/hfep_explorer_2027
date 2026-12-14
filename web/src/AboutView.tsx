@@ -6,9 +6,9 @@ interface AboutViewProps {
 }
 
 export default function AboutView({ catalog, resources }: AboutViewProps) {
-  const totalResources = resources?.resources.length ?? 318;
+  const totalResources = resources?.resources.length ?? "—";
   const downloadedResources =
-    resources?.resources.filter((r) => (r.subfolders?.length || 0) > 0).length ?? 180;
+    resources?.resources.filter((r) => (r.subfolders?.length || 0) > 0).length ?? "—";
 
   return (
     <div className="stats-page" style={{ maxWidth: 960, margin: "0 auto", width: "100%" }}>
@@ -38,13 +38,17 @@ export default function AboutView({ catalog, resources }: AboutViewProps) {
             <li>
               <strong>Senate Annex A-2 PDF:</strong> cross-checked against{" "}
               <code>Annex A-2 DOH Health Facilities Enhancement Program (HFEP).pdf</code> (174
-              facilities, ₱5.49B grand total).
+              amendment entries, ₱5.49B grand total).
             </li>
             <li>
-              <strong>Documentary Requirements:</strong> deduplicated 758 rows into{" "}
-              <strong>{totalResources}</strong> unique Google Drive / Docs resources (
-              <code>RES-####</code>); downloaded <strong>{downloadedResources}</strong> accessible
-              resources locally via authenticated <code>rclone</code>.
+              <strong>Senate second reading.</strong> Annex A-3 records signed changes to
+              House GAB. Movements compares them with Annex A-2. Senate Insertions identifies
+              additions and separates annex entries without a reliable facility match.
+            </li>
+            <li>
+              <strong>Supporting documents.</strong> The primary inventory contains {totalResources} resources,
+              including {downloadedResources} with local subfolders. CHD registry sheets provide additional
+              document links, including hyperlinks recovered from labeled cells.
             </li>
           </ul>
         </section>
@@ -54,10 +58,14 @@ export default function AboutView({ catalog, resources }: AboutViewProps) {
           <table className="mini">
             <tbody>
               <tr>
-                <td>Total Facilities</td>
+                <td>Total records including 2R insertions</td>
                 <td>
                   <strong>{catalog.counts.total_facilities}</strong>
                 </td>
+              </tr>
+              <tr>
+                <td>With accessible supporting docs</td>
+                <td><strong>{catalog.counts.linked_facilities}</strong></td>
               </tr>
               <tr>
                 <td>Downloaded (local files)</td>
@@ -66,7 +74,7 @@ export default function AboutView({ catalog, resources }: AboutViewProps) {
                 </td>
               </tr>
               <tr>
-                <td>Pending (auth / empty / missing)</td>
+                <td>Pending (no supporting link)</td>
                 <td>
                   <strong>{catalog.counts.pending_facilities}</strong>
                 </td>
@@ -102,8 +110,12 @@ export default function AboutView({ catalog, resources }: AboutViewProps) {
             toggle in Explorer to inspect both auto-matched subfolders and the full resource bundle.
           </li>
           <li>
-            <strong>Pending Sources:</strong> Most pending facilities (463 of 494) reference
-            access-restricted Google Sheets (<code>auth_required</code>) that require owner sharing.
+            <strong>Document coverage.</strong> {catalog.counts.sheet_matched} records matched a CHD row.
+            The review list includes {catalog.counts.pending_reasons?.annex_only_unmatched ?? 0} annex-only insertions awaiting supporting documents.
+            Sheet downloads supplied local files for {catalog.counts.promoted_via_sheet_docs} records.
+            A Drive, Docs or registry spreadsheet link counts as accessible even if it requires
+            sign-in. Only records without any such link are pending. Downloads and validation are tracked separately.
+            Data Coverage focuses on positive SCR allocations. Statistics includes the full catalog.
           </li>
         </ul>
       </section>

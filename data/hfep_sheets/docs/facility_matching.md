@@ -87,3 +87,7 @@ Facilities with downloaded sheet-docs folders are promoted out of pending:
 - Before: 494 pending
 - Promoted: 72 (1,118 files)
 - After: **422 pending** / **335 downloaded**
+
+## Link probes (2026-12-13)
+
+The latest probes classify 48 pending facilities as ready for download and 52 as blocked or empty. Two links remain unresolved. The other 320 records lack a sheet match, a confident match or a recorded document reference. See the [pending reason breakdown](../../../docs/pending_reasons.md).

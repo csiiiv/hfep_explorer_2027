@@ -583,8 +583,18 @@ def main() -> None:
                 'scr_php': r['scr_total'],
                 'r2_php': r['r2_total'],
                 'delta_php': r['delta_total'],
+                # Component-level (project) breakdowns for the 2R amendment.
+                # Null when this movement row aggregates multiple annex rows
+                # (umbrella split), so sums stay conservative and honest.
+                'r2_infra_php': (r['r2_php']['infrastructure']
+                                 if isinstance(r.get('r2_php'), dict) else None),
+                'r2_equipment_php': (r['r2_php']['medical_equipment']
+                                     if isinstance(r.get('r2_php'), dict) else None),
+                'r2_motor_vehicle_php': (r['r2_php']['motor_vehicle']
+                                         if isinstance(r.get('r2_php'), dict) else None),
                 'scr_page': r.get('scr_page'),
                 'r2_page': r.get('r2_page'),
+                **({'r2_id': r['r2_id']} if r['status'] == 'added' else {}),
             })
         print(f"[stage-export] per-facility join: {join_stats['matched']} matched, "
               f"{join_stats['annex_only']} annex-only")

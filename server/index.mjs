@@ -7,6 +7,7 @@
  *   - /api/facilities, /api/resources
  *   - /api/validations (GET, POST auth-gated), /api/validations/export.csv
  *   - /api/audit-logs (GET, optional ?facility_code=FAC-XXXX&limit=50)
+ *   - /api/movements (GET), /api/senate-insertions (GET)
  *   - /local-files/* (streams downloads/ PDFs, images, ZIPs)
  *   - Optional static web/dist when SERVE_STATIC=1
  */
@@ -23,6 +24,7 @@ const REPO_ROOT = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(REPO_ROOT, "data");
 const JSON_DIR = path.join(DATA_DIR, "json");
 const DOWNLOADS_DIR = path.join(REPO_ROOT, "downloads");
+const SENATE_DIR = path.join(DATA_DIR, "senate_2nd_reading");
 const DB_PATH = path.join(DATA_DIR, "hfep_validator.sqlite");
 const LEGACY_VALIDATIONS_JSON = path.join(JSON_DIR, "validations.json");
 
@@ -41,6 +43,7 @@ const MIME_TYPES = {
   ".webp": "image/webp",
   ".svg": "image/svg+xml",
   ".txt": "text/plain; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
   ".csv": "text/csv; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".zip": "application/zip",
@@ -412,6 +415,18 @@ const server = http.createServer(async (req, res) => {
       return fs.createReadStream(p).pipe(res);
     }
 
+    // --- Senate 2R insertions (2R-only lines: not in NEP / House GAB / SCR) ---
+    if (urlPath === "/api/senate-insertions" && method === "GET") {
+      const p = path.join(JSON_DIR, "senate_insertions.json");
+      if (!fs.existsSync(p)) {
+        return sendJson(res, 404, {
+          error: "senate_insertions.json not found — run senate_2nd_reading/scripts/collate_senate_insertions.py",
+        });
+      }
+      res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+      return fs.createReadStream(p).pipe(res);
+    }
+
     // --- Validations routes ---
     if (urlPath === "/api/validations" && method === "GET") {
       return sendJson(res, 200, getAllValidationsMap());
@@ -480,6 +495,14 @@ const server = http.createServer(async (req, res) => {
       const facPath = path.join(JSON_DIR, "facilities_catalog.json");
       const facs = fs.existsSync(facPath) ? JSON.parse(fs.readFileSync(facPath, "utf-8")).facilities : [];
       const facByCode = new Map(facs.map((f) => [f.facility_code, f]));
+      const annexPath = path.join(JSON_DIR, "senate_insertions.json");
+      if (fs.existsSync(annexPath)) {
+        for (const row of JSON.parse(fs.readFileSync(annexPath, "utf-8")).insertions) {
+          if (row.r2_id) facByCode.set(row.r2_id, {
+            facility: row.annex_name, region: row.region, province: row.province,
+          });
+        }
+      }
 
       const headers = [
         "facility_code",
@@ -568,11 +591,22 @@ const server = http.createServer(async (req, res) => {
         res.writeHead(400);
         return res.end("Bad path encoding");
       }
-      const stripped = rel.startsWith("downloads/") ? rel.slice("downloads/".length) : rel;
-      const resolved = path.resolve(DOWNLOADS_DIR, stripped);
-      if (!resolved.startsWith(DOWNLOADS_DIR + path.sep)) {
-        res.writeHead(403);
-        return res.end("Forbidden");
+      // Two roots are exposed: downloads/** (Drive artifacts) and
+      // data/senate_2nd_reading/** (annex-pack PDFs + collation reports).
+      let resolved = null;
+      if (rel.startsWith("data/senate_2nd_reading/")) {
+        resolved = path.resolve(REPO_ROOT, rel);
+        if (!resolved.startsWith(SENATE_DIR + path.sep)) {
+          res.writeHead(403);
+          return res.end("Forbidden");
+        }
+      } else {
+        const stripped = rel.startsWith("downloads/") ? rel.slice("downloads/".length) : rel;
+        resolved = path.resolve(DOWNLOADS_DIR, stripped);
+        if (!resolved.startsWith(DOWNLOADS_DIR + path.sep)) {
+          res.writeHead(403);
+          return res.end("Forbidden");
+        }
       }
       if (!fs.existsSync(resolved) || !fs.statSync(resolved).isFile()) {
         res.writeHead(404);

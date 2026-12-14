@@ -1,0 +1,5 @@
+resource_code,resource_kind,access_status,decision,changes,remote_count,remote_bytes
+RES-0210,spreadsheet,auth_required,view_only_denied,download disabled by owner,,
+RES-0211,spreadsheet,auth_required,view_only_denied,download disabled by owner,,
+RES-0212,spreadsheet,auth_required,view_only_denied,download disabled by owner,,
+RES-0213,spreadsheet,auth_required,view_only_denied,download disabled by owner,,

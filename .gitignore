@@ -12,3 +12,4 @@ web/node_modules/
 web/dist/
 data/Senate_report_data/
 
+web/tsconfig.tsbuildinfo
